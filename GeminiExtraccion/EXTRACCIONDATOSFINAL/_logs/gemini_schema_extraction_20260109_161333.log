@@ -1,0 +1,294 @@
+2026-01-09 16:13:33,829 | INFO | [chery] Procesando modelo: ARRIZO 5 PRO
+2026-01-09 16:13:33,830 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:14:17,223 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:14:17,224 | INFO | [chery] OK 43.39s
+2026-01-09 16:14:17,224 | INFO | [chery] Procesando modelo: NEW TIGGO 4
+2026-01-09 16:14:17,225 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:15:17,630 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:15:17,635 | INFO | [chery] OK 60.41s
+2026-01-09 16:15:17,636 | INFO | [chery] Procesando modelo: NEW TIGGO 7 PRO
+2026-01-09 16:15:17,636 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:16:13,139 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:16:13,144 | INFO | [chery] OK 55.51s
+2026-01-09 16:16:13,144 | INFO | [chery] Procesando modelo: NEW TIGGO 8 PRO MAX
+2026-01-09 16:16:13,146 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:16:58,373 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:16:58,374 | INFO | [chery] OK 45.23s
+2026-01-09 16:16:58,375 | INFO | [chery] Procesando modelo: NEW TIGGO 8 PRO
+2026-01-09 16:16:58,375 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:17:57,861 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:17:57,863 | INFO | [chery] OK 59.49s
+2026-01-09 16:17:57,864 | INFO | [chery] Procesando modelo: TIGGO 2 PRO
+2026-01-09 16:17:57,864 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:18:56,318 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:18:56,320 | INFO | [chery] OK 58.46s
+2026-01-09 16:18:56,322 | INFO | [chery] Procesando modelo: TIGGO 8 PRO HYBRID
+2026-01-09 16:18:56,323 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:19:40,002 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:19:40,006 | INFO | [chery] OK 43.68s
+2026-01-09 16:19:40,006 | INFO | [chery] Procesando modelo: TIGGO 9
+2026-01-09 16:19:40,006 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:20:25,328 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:20:25,330 | INFO | [chery] OK 45.32s
+2026-01-09 16:20:25,332 | INFO | [chery] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\chery\chery_extraccion_datosV4_p2.json
+2026-01-09 16:20:25,344 | INFO | [Chevrolet] Procesando modelo: CAPTIVA XL
+2026-01-09 16:20:25,344 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:21:29,476 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:21:29,478 | INFO | [Chevrolet] OK 64.13s
+2026-01-09 16:21:29,478 | INFO | [Chevrolet] Procesando modelo: COLORADO
+2026-01-09 16:21:29,479 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:22:12,106 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:22:12,108 | INFO | [Chevrolet] OK 42.63s
+2026-01-09 16:22:12,108 | INFO | [Chevrolet] Procesando modelo: GROOVE
+2026-01-09 16:22:12,109 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:23:12,383 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:23:12,385 | INFO | [Chevrolet] OK 60.28s
+2026-01-09 16:23:12,385 | INFO | [Chevrolet] Procesando modelo: MONTANA
+2026-01-09 16:23:12,386 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:24:12,553 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:24:12,557 | INFO | [Chevrolet] OK 60.17s
+2026-01-09 16:24:12,557 | INFO | [Chevrolet] Procesando modelo: Suburban
+2026-01-09 16:24:12,558 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:24:55,124 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:24:55,129 | INFO | [Chevrolet] OK 42.57s
+2026-01-09 16:24:55,129 | INFO | [Chevrolet] Procesando modelo: Tahoe
+2026-01-09 16:24:55,130 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:25:42,582 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:25:42,584 | INFO | [Chevrolet] OK 47.45s
+2026-01-09 16:25:42,585 | INFO | [Chevrolet] Procesando modelo: Traverse
+2026-01-09 16:25:42,585 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:26:27,492 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:26:27,494 | INFO | [Chevrolet] OK 44.91s
+2026-01-09 16:26:27,495 | INFO | [Chevrolet] Procesando modelo: SAIL SEDAN
+2026-01-09 16:26:27,495 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:27:25,651 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:27:25,655 | INFO | [Chevrolet] OK 58.16s
+2026-01-09 16:27:25,656 | INFO | [Chevrolet] Procesando modelo: ONIX SEDAN
+2026-01-09 16:27:25,656 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:28:19,303 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:28:19,306 | INFO | [Chevrolet] OK 53.65s
+2026-01-09 16:28:19,306 | INFO | [Chevrolet] Procesando modelo: SILVERADO
+2026-01-09 16:28:19,307 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:29:01,032 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:29:01,034 | INFO | [Chevrolet] OK 41.73s
+2026-01-09 16:29:01,034 | INFO | [Chevrolet] Procesando modelo: TRACKER
+2026-01-09 16:29:01,035 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:30:12,842 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:30:12,844 | INFO | [Chevrolet] OK 71.81s
+2026-01-09 16:30:12,846 | INFO | [Chevrolet] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\Chevrolet\Chevrolet_extraccion_datosV4_p2.json
+2026-01-09 16:30:12,856 | INFO | [DFSK] Procesando modelo: Glory 500
+2026-01-09 16:30:12,857 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:31:18,877 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:31:18,880 | INFO | [DFSK] OK 66.02s
+2026-01-09 16:31:18,881 | INFO | [DFSK] Procesando modelo: Glory 600
+2026-01-09 16:31:18,882 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:31:55,577 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:31:55,580 | INFO | [DFSK] OK 36.70s
+2026-01-09 16:31:55,580 | INFO | [DFSK] Procesando modelo: GLORY 560
+2026-01-09 16:31:55,580 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:32:26,448 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:32:26,451 | INFO | [DFSK] OK 30.87s
+2026-01-09 16:32:26,451 | INFO | [DFSK] Procesando modelo: GLORY 580 PLUS
+2026-01-09 16:32:26,452 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:33:05,798 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:33:05,800 | INFO | [DFSK] OK 39.35s
+2026-01-09 16:33:05,801 | INFO | [DFSK] Procesando modelo: IX5 SPORT SUV
+2026-01-09 16:33:05,802 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:33:56,675 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:33:56,678 | INFO | [DFSK] OK 50.88s
+2026-01-09 16:33:56,679 | INFO | [DFSK] Procesando modelo: PICK UP D1
+2026-01-09 16:33:56,679 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:34:56,772 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:34:56,774 | INFO | [DFSK] OK 60.09s
+2026-01-09 16:34:56,775 | INFO | [DFSK] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\DFSK\DFSK_extraccion_datosV4_p2.json
+2026-01-09 16:34:56,790 | INFO | [FORD] Procesando modelo: Nueva Territory
+2026-01-09 16:34:56,791 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:35:45,387 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:35:45,388 | INFO | [FORD] OK 48.60s
+2026-01-09 16:35:45,389 | INFO | [FORD] Procesando modelo: New Ford Expedition
+2026-01-09 16:35:45,389 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:36:20,228 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:36:20,230 | INFO | [FORD] OK 34.84s
+2026-01-09 16:36:20,232 | INFO | [FORD] Procesando modelo: Nuevo Mustang
+2026-01-09 16:36:20,232 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:37:09,227 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:37:09,231 | INFO | [FORD] OK 49.00s
+2026-01-09 16:37:09,232 | INFO | [FORD] Procesando modelo: Nueva F-150 Raptor
+2026-01-09 16:37:09,233 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:37:48,857 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:37:48,861 | INFO | [FORD] OK 39.63s
+2026-01-09 16:37:48,861 | INFO | [FORD] Procesando modelo: Nueva Maverick
+2026-01-09 16:37:48,862 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:39:11,682 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:39:11,686 | INFO | [FORD] OK 82.82s
+2026-01-09 16:39:11,687 | INFO | [FORD] Procesando modelo: Nueva Ford Bronco Sport
+2026-01-09 16:39:11,687 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:40:13,712 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:40:13,716 | INFO | [FORD] OK 62.03s
+2026-01-09 16:40:13,717 | INFO | [FORD] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\FORD\FORD_extraccion_datosV4_p2.json
+2026-01-09 16:40:13,732 | INFO | [geely] Procesando modelo: Cityray
+2026-01-09 16:40:13,733 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:41:09,089 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:41:09,092 | INFO | [geely] OK 55.36s
+2026-01-09 16:41:09,092 | INFO | [geely] Procesando modelo: Emgrand
+2026-01-09 16:41:09,093 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:42:00,672 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:42:00,674 | INFO | [geely] OK 51.58s
+2026-01-09 16:42:00,675 | INFO | [geely] Procesando modelo: GX3 PRO
+2026-01-09 16:42:00,675 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:42:57,415 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:42:57,416 | INFO | [geely] OK 56.74s
+2026-01-09 16:42:57,416 | INFO | [geely] Procesando modelo: Okavango
+2026-01-09 16:42:57,416 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:43:32,529 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:43:32,534 | INFO | [geely] OK 35.12s
+2026-01-09 16:43:32,534 | INFO | [geely] Procesando modelo: STARRAY
+2026-01-09 16:43:32,535 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:44:25,038 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:44:25,039 | INFO | [geely] OK 52.50s
+2026-01-09 16:44:25,040 | INFO | [geely] Procesando modelo: Okavango MILD HYBRID
+2026-01-09 16:44:25,040 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:45:05,945 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:45:05,947 | INFO | [geely] OK 40.91s
+2026-01-09 16:45:05,950 | INFO | [geely] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\geely\geely_extraccion_datosV4_p2.json
+2026-01-09 16:45:05,970 | INFO | [Hyundai] Procesando modelo: ACCENT
+2026-01-09 16:45:05,971 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:46:11,749 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:46:11,751 | INFO | [Hyundai] OK 65.78s
+2026-01-09 16:46:11,751 | INFO | [Hyundai] Procesando modelo: Grand i10 Sedán FL
+2026-01-09 16:46:11,752 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:47:10,432 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:47:10,434 | INFO | [Hyundai] OK 58.68s
+2026-01-09 16:47:10,435 | INFO | [Hyundai] Procesando modelo: IONIQ 5
+2026-01-09 16:47:10,435 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:48:01,948 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:48:01,951 | INFO | [Hyundai] OK 51.52s
+2026-01-09 16:48:01,951 | INFO | [Hyundai] Procesando modelo: KONA ELECTRIC
+2026-01-09 16:48:01,952 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:48:56,169 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:48:56,170 | INFO | [Hyundai] OK 54.22s
+2026-01-09 16:48:56,170 | INFO | [Hyundai] Procesando modelo: KONA HEV SX2
+2026-01-09 16:48:56,170 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:49:32,363 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:49:32,365 | INFO | [Hyundai] OK 36.19s
+2026-01-09 16:49:32,365 | INFO | [Hyundai] Procesando modelo: PALISADE PE
+2026-01-09 16:49:32,366 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:50:09,925 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:50:09,926 | INFO | [Hyundai] OK 37.56s
+2026-01-09 16:50:09,928 | INFO | [Hyundai] Procesando modelo: SANTA FE MX5
+2026-01-09 16:50:09,928 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:51:19,809 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:51:19,811 | INFO | [Hyundai] OK 69.88s
+2026-01-09 16:51:19,812 | INFO | [Hyundai] Procesando modelo: VENUE FL
+2026-01-09 16:51:19,813 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:52:08,108 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:52:08,110 | INFO | [Hyundai] OK 48.30s
+2026-01-09 16:52:08,111 | INFO | [Hyundai] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\Hyundai\Hyundai_extraccion_datosV4_p2.json
+2026-01-09 16:52:08,114 | INFO | [JAC] Procesando modelo: e-30X
+2026-01-09 16:52:08,115 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:52:52,329 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:52:52,331 | INFO | [JAC] OK 44.22s
+2026-01-09 16:52:52,332 | INFO | [JAC] Procesando modelo: e-JS1
+2026-01-09 16:52:52,332 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:53:18,703 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:53:18,704 | INFO | [JAC] OK 26.37s
+2026-01-09 16:53:18,704 | INFO | [JAC] Procesando modelo: e-JS4
+2026-01-09 16:53:18,705 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:53:54,272 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:53:54,276 | INFO | [JAC] OK 35.57s
+2026-01-09 16:53:54,276 | INFO | [JAC] Procesando modelo: e-T8
+2026-01-09 16:53:54,277 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:54:31,043 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:54:31,047 | INFO | [JAC] OK 36.77s
+2026-01-09 16:54:31,047 | INFO | [JAC] Procesando modelo: JS2
+2026-01-09 16:54:31,047 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:55:22,528 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:55:22,531 | INFO | [JAC] OK 51.48s
+2026-01-09 16:55:22,532 | INFO | [JAC] Procesando modelo: JS3
+2026-01-09 16:55:22,532 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:56:28,557 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:56:28,559 | INFO | [JAC] OK 66.03s
+2026-01-09 16:56:28,560 | INFO | [JAC] Procesando modelo: JS4
+2026-01-09 16:56:28,561 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:57:30,245 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:57:30,247 | INFO | [JAC] OK 61.69s
+2026-01-09 16:57:30,247 | INFO | [JAC] Procesando modelo: JS6
+2026-01-09 16:57:30,248 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:58:30,491 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:58:30,494 | INFO | [JAC] OK 60.25s
+2026-01-09 16:58:30,494 | INFO | [JAC] Procesando modelo: JS8 PRO
+2026-01-09 16:58:30,495 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:58:32,275 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-01-09 16:58:32,282 | ERROR | Traceback (most recent call last):
+  File "d:\EuroMotors\GeminiPDF\vertexExtraerDatosJSONV4_p2.py", line 171, in llamar_gemini
+    response = client.models.generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 5230, in generate_content
+    response = self._generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 4012, in _generate_content
+    response = self._api_client.request(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1388, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1224, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1201, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 121, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 146, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+
+2026-01-09 16:58:32,282 | ERROR | [JAC] Error intento 1/2 | 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-01-09 16:58:32,283 | INFO | [JAC] Esperando 45s antes de retry...
+2026-01-09 16:59:17,293 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:00:10,344 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:00:10,348 | INFO | [JAC] OK 53.05s
+2026-01-09 17:00:10,348 | INFO | [JAC] Procesando modelo: JS8
+2026-01-09 17:00:10,349 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:01:25,804 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:01:25,806 | INFO | [JAC] OK 75.46s
+2026-01-09 17:01:25,807 | INFO | [JAC] Procesando modelo: REFINE
+2026-01-09 17:01:25,807 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:02:34,502 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:02:34,506 | INFO | [JAC] OK 68.70s
+2026-01-09 17:02:34,506 | INFO | [JAC] Procesando modelo: T8 2.5
+2026-01-09 17:02:34,506 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:03:13,379 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:03:13,381 | INFO | [JAC] OK 38.87s
+2026-01-09 17:03:13,382 | INFO | [JAC] Procesando modelo: T8 PRO AUTOMÁTICA
+2026-01-09 17:03:13,382 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:04:14,346 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:04:14,348 | INFO | [JAC] OK 60.97s
+2026-01-09 17:04:14,349 | INFO | [JAC] Procesando modelo: T8 PRO
+2026-01-09 17:04:14,349 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:05:13,275 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:05:13,277 | INFO | [JAC] OK 58.93s
+2026-01-09 17:05:13,277 | INFO | [JAC] Procesando modelo: T8
+2026-01-09 17:05:13,277 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:06:20,074 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:06:20,076 | INFO | [JAC] OK 66.80s
+2026-01-09 17:06:20,077 | INFO | [JAC] Procesando modelo: T9
+2026-01-09 17:06:20,078 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:07:16,136 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:07:16,139 | INFO | [JAC] OK 56.06s
+2026-01-09 17:07:16,139 | INFO | [JAC] Procesando modelo: X200
+2026-01-09 17:07:16,140 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 17:07:53,849 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 17:07:53,851 | INFO | [JAC] OK 37.71s
+2026-01-09 17:07:53,853 | INFO | [JAC] Archivo generado -> D:\EuroMotors\GeminiPDF\EXTRACCIONDATOSFINAL\JAC\JAC_extraccion_datosV4_p2.json
+2026-01-09 17:07:53,856 | INFO | [Jetour] Procesando modelo: Dashing
+2026-01-09 17:07:53,857 | INFO | AFC is enabled with max remote calls: 10.

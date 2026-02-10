@@ -1,0 +1,1692 @@
+[
+  {
+    "marca": "CHERY",
+    "modelo": "ARRIZO 5 PRO",
+    "versiones": [
+      {
+        "nombre": "1.5 MT FULL",
+        "categorias": {
+          "MODELO": {
+            "Versión": "1.5 MT FULL",
+            "Código": "UYMAEOOE625U3PG"
+          },
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea /DOHC/16 válvulas",
+            "Combustible/Alimentación": "Gasolina / MPFI / DVVT",
+            "Cilindrada (cc)": "1,499",
+            "Potencia motor (HP @ rpm)": "115 @ 6,150",
+            "Potencia motor (kW @ rpm)": "85 @ 6,150",
+            "Torque (Nm /rpm)": "143/4,000",
+            "Norma de emisiones": "Euro V"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/N° de velocidades": "Mecánica de 5 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "205/ 55R16",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia hidráulica (HPS)"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "Independiente McPherson",
+            "Suspensión trasera": "Semi- Independiente eje de torsión"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,558/ 1,814 /1,487",
+            "Distancia entre ejes (mm)": "2,650",
+            "Distancia del piso a la carrocería (mm)": "129",
+            "Capacidad de tanque combustible (L)": "48L",
+            "Capacidad de maletera (litros)": "430",
+            "Peso bruto (kg)": "1,649",
+            "Carga útil (kg)": "375",
+            "N° de asientos": "5"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Llave con chip y mando a distancia": "SI",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura",
+            "Aire acondicionado digital": "SI",
+            "Tablero de instrumentos 3.5\"": "SI",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Tela",
+            "Asiento de conductor regulable": "Manual - 4 direcciones",
+            "Asiento de copiloto regulable": "Manual - 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Espejo retrovisor antireflejo": "SI",
+            "Tapasol con espejo para copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Parlantes*": "4",
+            "Sistema multimedia Chery Link": "Android Auto & Apple Car play",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "8\"",
+            "Entrada USB": "1 delantero"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Follow me home": "SI",
+            "Faros delanteros": "Halógeno",
+            "Faros posteriores": "LED",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "Halógeno",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Manual",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Cámara de retroceso (con líneas de guía)": "SI",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Seguro de puertas para niños": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Sistema Inmovilizador de motor anti-robos": "SI",
+            "Sistema Inmovilizador de carrocería anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_arrizo-5-pro_1-5-mt-full__501d0d9d__17717-arrizo5pro_02012024.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "NEW TIGGO 4",
+    "versiones": [
+      {
+        "nombre": "1.5 MT FULL",
+        "categorias": {
+          "MODELO": {
+            "Código": "UYT7150TM25U3QI / UYT7150TM25U3QJ"
+          },
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea/ DOHC/16 válvulas",
+            "Combustible/Alimentación": "Gasolina / MPFI/ DVVT",
+            "Cilindrada (cc)": "1,499",
+            "Potencia motor (HP @ rpm)": "114 @ 6150",
+            "Potencia motor (kW @ rpm)": "85 @ 6150",
+            "Torque (Nm /rpm)": "143/4000",
+            "Norma de emisiones": "Euro 6"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "Mecánica de 5 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "215/60R17",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "Independiente McPherson",
+            "Suspensión trasera": "Barra de torsion"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,320 / 1,831 / 1,652",
+            "Distancia entre ejes (mm)": "2,610",
+            "Distancia del piso a la carrocería (mm)": "160",
+            "Capacidad de tanque combustible (L)": "51L",
+            "Capacidad de maletera (litros)": "340 - 1,100",
+            "Peso bruto (kg)": "1747",
+            "Carga útil (kg)": "404",
+            "N° de asientos": "5"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido - Keyless Start": "SI",
+            "Llave inteligente - Keyless Entry": "SI",
+            "Freno de mano eléctrico (EPB) + Autohold": "SI",
+            "Portacelular antideslizante": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable en altura": "SI",
+            "Volante forrado en cuero": "SI",
+            "Tablero de instrumentos LCD": "SI",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Aire acondicionado digital": "SI",
+            "Salidas de aire acondicionado 2da fila": "NO",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Eco cuero",
+            "Asiento de conductor regulable": "Manual 6 direcciones",
+            "Asiento de copiloto regulable": "Manual 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "NO",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "4 Parlantes + 2 Tweeters": "SI",
+            "Pantalla multimedia LCD": "10.25\"",
+            "Sistema multimedia Chery Link": "Android & Apple Car play con conexión inalámbrica",
+            "Entrada USB tipo A (2) + tipo C (1)": "SI",
+            "Bluetooth + Radio": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros LED": "SI",
+            "Luces LED diurna DRL": "SI",
+            "Neblineros posteriores": "SI",
+            "Antena de aleta de tiburon": "SI",
+            "Regulador de altura de faros": "Eléctrico",
+            "Espejos retrovisores ajustables": "Manual",
+            "Espejos retrovisores abatibles": "SI",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Sistema de asistencia de arranque en pendientes (HAC)": "SI",
+            "Sistema de asistencia de descenso en pendientes (HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Cámara de retroceso con líneas de guía": "SI",
+            "Sensores traseros": "SI",
+            "Cinturones delanteros de 3 puntos pretensionados": "SI",
+            "Cinturones traseros de 3 puntos": "SI",
+            "Alarma de límite de velocidad": "SI",
+            "Recordatorio de cinturon de seguridad de piloto y copiloto": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Bloqueo de puertas para niños": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100,000 km",
+            "Garantía de motor de por vida(ver condiciones en web)": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 CVT FULL",
+        "categorias": {
+          "MODELO": {
+            "Código": "UYT7150TK25U3QG / UYT7150TK25U3QH"
+          },
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea/ DOHC/16 válvulas",
+            "Combustible/Alimentación": "Gasolina / MPFI/ DVVT",
+            "Cilindrada (cc)": "1,499",
+            "Potencia motor (HP @ rpm)": "114 @ 6150",
+            "Potencia motor (kW @ rpm)": "85 @ 6150",
+            "Torque (Nm /rpm)": "143/4000",
+            "Norma de emisiones": "Euro 6"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "Automática CVT + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "215/60R17",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "Independiente McPherson",
+            "Suspensión trasera": "Barra de torsion"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,320 / 1,831 / 1,652",
+            "Distancia entre ejes (mm)": "2,610",
+            "Distancia del piso a la carrocería (mm)": "160",
+            "Capacidad de tanque combustible (L)": "51L",
+            "Capacidad de maletera (litros)": "340 - 1,100",
+            "Peso bruto (kg)": "1701",
+            "Carga útil (kg)": "397",
+            "N° de asientos": "5"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido - Keyless Start": "SI",
+            "Llave inteligente - Keyless Entry": "SI",
+            "Freno de mano eléctrico (EPB) + Autohold": "SI",
+            "Portacelular antideslizante": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable en altura": "SI",
+            "Volante forrado en cuero": "SI",
+            "Tablero de instrumentos LCD": "SI",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Aire acondicionado digital": "SI",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Eco cuero",
+            "Asiento de conductor regulable": "Manual 6 direcciones",
+            "Asiento de copiloto regulable": "Manual 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "4 Parlantes + 2 Tweeters": "SI",
+            "Pantalla multimedia LCD": "10.25\"",
+            "Sistema multimedia Chery Link": "Android & Apple Car play con conexión inalámbrica",
+            "Entrada USB tipo A (2) + tipo C (1)": "SI",
+            "Bluetooth + Radio": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros LED": "SI",
+            "Luces LED diurna DRL": "SI",
+            "Neblineros posteriores": "SI",
+            "Antena de aleta de tiburon": "SI",
+            "Regulador de altura de faros": "Eléctrico",
+            "Espejos retrovisores ajustables": "Manual",
+            "Espejos retrovisores abatibles": "SI",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Sistema de asistencia de arranque en pendientes (HAC)": "SI",
+            "Sistema de asistencia de descenso en pendientes (HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Cámara de retroceso con líneas de guía": "SI",
+            "Sensores traseros": "SI",
+            "Cinturones delanteros de 3 puntos pretensionados": "SI",
+            "Cinturones traseros de 3 puntos": "SI",
+            "Alarma de límite de velocidad": "SI",
+            "Recordatorio de cinturon de seguridad de piloto y copiloto": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Bloqueo de puertas para niños": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100,000 km",
+            "Garantía de motor de por vida(ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_new-tiggo-4_1-5-mt-full__c7ff5202__25294-ft_16062025_newtiggo4_v2.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "NEW TIGGO 7 PRO",
+    "versiones": [
+      {
+        "nombre": "1.5T CVT COM",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea/ DOHC/16 válvulas",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / MPFI",
+            "Cilindrada (cc)": "1.498",
+            "Potencia motor (HP @ rpm)": "145 @ 5500",
+            "Torque (Nm /rpm)": "210/1750-4000"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "CVT de 9 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "225/60 R18",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión Delantera": "Independiente McPherson",
+            "Suspensión Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,500/1,842/1,705",
+            "Distancia entre ejes (mm)": "2,670",
+            "Distancia del piso a la carrocería (mm)": "160",
+            "Capacidad de tanque combustible (L)": "51 L",
+            "Capacidad de maletera (litros)": "475 -1500L",
+            "Peso bruto (kg)": "1,905",
+            "Carga útil (kg)": "375",
+            "N° de asientos": "5"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido - Keyless Start": "SI",
+            "Llave inteligente - Keyless Entry": "SI",
+            "Encendido de motor a distancia": "SI",
+            "Conducción modo Eco/Sport": "SI",
+            "Freno de mano eléctrico (EPB) + Autohold": "SI",
+            "Maletera con apertura autonoma": "NO",
+            "Portacelular antideslizante": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental multicolor": "NO",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "SI",
+            "Panel de aire acondicionado": "Digital 8”",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Tablero de instrumentos": "LCD 12.3”",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Eco cuero",
+            "Asiento de conductor regulable": "Manual - 6 direcciones",
+            "Asiento de copiloto regulable": "Manual - 4 direcciones",
+            "Asiento de conductor con ajuste lumbar": "NO",
+            "Asientos con memoria": "NO",
+            "Asientos delanteros con calefacción y ventilación": "NO",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI",
+            "Cobertor de maletera": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio": "6 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "12.3”",
+            "Sistema multimedia Chery Link conexión inalámbrica": "Android & Apple Car play",
+            "Cargador inalámbrico alta potencia": "NO",
+            "Entrada USB Tipo A (2) + entrada tipo C (1)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "LED",
+            "Faros neblineros delanteros": "SI",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "NO",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI",
+            "Lunas ocurecidas": "NO"
+          },
+          "SEGURIDAD": {
+            "Alarma": "SI",
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia ESS": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Sistema de asistencia de arranque en pendientes (HAC)": "SI",
+            "Sistema de asistencia de descenso en pendientes (HDC)": "SI",
+            "Filtro de aire N95": "SI",
+            "Cámara de retroceso": "SI",
+            "Sensores traseros": "SI",
+            "Sensores delanteros": "NO",
+            "Sistema antipinch": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Indicador de mantenimiento": "SI",
+            "Limitador de velocidad": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Sistema Inmovilizador anti-robos IMMO": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "CONDUCCIÓN INTELIGENTE (ADAS)": {
+            "Sistema de Aviso de Salida de Carril (LDW)": "NO",
+            "Sistema de Aviso de Puntos Ciegos (BSD)": "NO",
+            "Alerta de colisión durante apertura de puertas (DOW)": "NO",
+            "Alerta de colisión posterior (RCW)": "NO",
+            "Asistente de tráfico cruzado posterior (RTCA)": "NO",
+            "Asistencia de permanencia en el carril (LKA)": "NO",
+            "Control crucero adaptativo (ACC)": "NO",
+            "Alerta de colisión frontal (FCW)": "NO",
+            "Frenado de emergencia (AEB)": "NO"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "1.5T CVT PREMIUM",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea/ DOHC/16 válvulas",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / MPFI",
+            "Cilindrada (cc)": "1.498",
+            "Potencia motor (HP @ rpm)": "145 @ 5500",
+            "Torque (Nm /rpm)": "210/1750-4000"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "CVT de 9 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "225/60 R18",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión Delantera": "Independiente McPherson",
+            "Suspensión Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,500/1,842/1,705",
+            "Distancia entre ejes (mm)": "2,670",
+            "Distancia del piso a la carrocería (mm)": "160",
+            "Capacidad de tanque combustible (L)": "51 L",
+            "Capacidad de maletera (litros)": "475 -1500L",
+            "Peso bruto (kg)": "1,888",
+            "Carga útil (kg)": "423",
+            "N° de asientos": "5"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido - Keyless Start": "SI",
+            "Llave inteligente - Keyless Entry": "SI",
+            "Encendido de motor a distancia": "SI",
+            "Conducción modo Eco/Sport": "SI",
+            "Freno de mano eléctrico (EPB) + Autohold": "SI",
+            "Maletera con apertura autonoma": "SI",
+            "Portacelular antideslizante": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental multicolor": "SI",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "SI",
+            "Panel de aire acondicionado": "Digital 8”",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Tablero de instrumentos": "LCD 12.3”",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Eco cuero",
+            "Asiento de conductor regulable": "Eléctrico - 6 direcciones",
+            "Asiento de copiloto regulable": "Eléctrico - 4 direcciones",
+            "Asiento de conductor con ajuste lumbar": "SI",
+            "Asientos con memoria": "SI",
+            "Asientos delanteros con calefacción y ventilación": "SI",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI",
+            "Cobertor de maletera": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio": "8 parlantes Sony",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "12.3”",
+            "Sistema multimedia Chery Link conexión inalámbrica": "Android & Apple Car play",
+            "Cargador inalámbrico alta potencia": "50w",
+            "Entrada USB Tipo A (2) + entrada tipo C (1)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "LED",
+            "Faros neblineros delanteros": "SI",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "Panorámico",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI",
+            "Lunas ocurecidas": "SI"
+          },
+          "SEGURIDAD": {
+            "Alarma": "SI",
+            "Cierre centralizado": "Automático",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia ESS": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Sistema de asistencia de arranque en pendientes (HAC)": "SI",
+            "Sistema de asistencia de descenso en pendientes (HDC)": "SI",
+            "Filtro de aire N95": "SI",
+            "Cámara de retroceso": "360°",
+            "Sensores traseros": "SI",
+            "Sensores delanteros": "SI",
+            "Sistema antipinch": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Indicador de mantenimiento": "SI",
+            "Limitador de velocidad": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Sistema Inmovilizador anti-robos IMMO": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "CONDUCCIÓN INTELIGENTE (ADAS)": {
+            "Sistema de Aviso de Salida de Carril (LDW)": "SI",
+            "Sistema de Aviso de Puntos Ciegos (BSD)": "SI",
+            "Alerta de colisión durante apertura de puertas (DOW)": "SI",
+            "Alerta de colisión posterior (RCW)": "SI",
+            "Asistente de tráfico cruzado posterior (RTCA)": "SI",
+            "Asistencia de permanencia en el carril (LKA)": "SI",
+            "Control crucero adaptativo (ACC)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Frenado de emergencia (AEB)": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_new-tiggo-7-pro_1-5t-cvt-com__5cb324c0__37463-ft_newtiggo7pro_16072025.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "NEW TIGGO 8 PRO MAX",
+    "versiones": [
+      {
+        "nombre": "2.0T DCT AWD SUPREME",
+        "categorias": {
+          "MODELO": {
+            "Código": "UYT6470BF25U3M7"
+          },
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea / DOHC /16 válvulas",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / GDI",
+            "Cilindrada (cc)": "1,998",
+            "Potencia motor (HP @ rpm)": "245 @ 5500",
+            "Torque (Nm /rpm)": "375/(2000-4000)",
+            "Norma de emisiones": "Euro VI"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "DCT de 7 velocidades + retroceso",
+            "Tracción": "AWD"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "235/50 R19",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente McPherson",
+            "Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4720 / 1860 / 1705",
+            "Distancia entre ejes (mm)": "2,708",
+            "Capacidad de tanque combustible (L)": "57 L",
+            "Capacidad de maletera (ml)": "889-1930",
+            "Peso bruto (kg)": "2,208",
+            "Carga útil (kg)": "461",
+            "N° de asientos": "7"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido": "SI",
+            "Llave inteligente": "SI",
+            "Encendido remoto de motor": "SI",
+            "Autohold + Freno eléctrico (EPB)": "SI",
+            "Maletera con apertura autonoma": "SI",
+            "Modo de conducción": "SI",
+            "Head-Up Display System": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental multicolor": "SI",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad con calentador",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "AQS System + purificador",
+            "Panel de aire acondicionado": "Digital",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Salidas de aire acondicionado 3ra fila con control independiente": "SI",
+            "Tablero de instrumentos": "LCD 12.3\"",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico con antipinch": "SI",
+            "Asientos tapizados": "Eco cuero Premium",
+            "Asiento de conductor regulable": "Eléctrico - 6 direcciones",
+            "Asiento de conductor con memoria": "SI",
+            "Asiento de copiloto regulable": "Eléctrico - 4 direcciones + boss key",
+            "Asientos delanteros con ventilación y calefacción": "SI",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio Premium Sony": "10 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "12.3\"",
+            "Sistema multimedia Chery Link con conexión inalámbrica": "Android & Apple Car play",
+            "Sistema de asistencia de voz offline": "Español",
+            "Cargador inalámbrico": "SI",
+            "Entrada USB (2) + entrada tipo C (2)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Faros traseros": "LED",
+            "Faros delanteros con sistema AFS": "SI",
+            "Luces LED diurna": "SI",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores con memoria": "SI",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "Panorámico",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags delanteros": "2",
+            "Airbags laterales": "4 (1ra y 2da fila)",
+            "Airbags de cortina": "2",
+            "Airbags de rodilla": "1 (piloto)",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia (ESS)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Asistencia en pendiente y descenso (HAC+HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Cámara de retroceso": "540°",
+            "Sensores delanteros": "SI",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Limitador de velocidad": "SI",
+            "Cierre centralizado automático": "SI",
+            "Alarma anti-robos": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Sistema de grabación de manejo": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "SISTEMAS DE ASISTENCIA A LA CONDUCCIÓN (ADAS)": {
+            "Sistema de Aviso de Salida de Carril (LDW)": "SI",
+            "Asistencia de permanencia en el carril (LKA)": "SI",
+            "Sistema de Aviso de Puntos Ciegos ( BSD )": "SI",
+            "Asistente de tráfico cruzado posterior (RTCA)": "SI",
+            "Volante multifunción + control crucero adaptativo (ACC)": "SI",
+            "Asistencia de crucero integrado (ICA)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Frenado de emergencia (AEB)": "SI",
+            "Asistente de atasco en el tráfico (TJA)": "SI",
+            "Control de luz alta inteligente (IHC)": "SI",
+            "Advertencia de apertura de puerta (DOW)": "SI",
+            "Alerta de colisión posterior (RCW)": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "7 años ó 200,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_new-tiggo-8-pro-max_2-0t-dct-awd-supreme__67a0f740__42406-ft_t8promax_17022025.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "NEW TIGGO 8 PRO",
+    "versiones": [
+      {
+        "nombre": "1.6T DCT COM",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea / DOHC /16 válvulas",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / DVVT/ Inyección directa GDI",
+            "Cilindrada (cc)": "1597 cc",
+            "Potencia motor (HP @ rpm)": "183 @ 5500",
+            "Torque (Nm /rpm)": "275/(2000-4000)",
+            "Norma de emisiones": "Euro VI"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "DCT de 7 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "235/55 R18",
+            "Aros de aleación": "Aros full 18\"",
+            "Neumático de repuesto": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente McPherson",
+            "Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,720 / 1,860 / 1,705",
+            "Distancia entre ejes (mm)": "2,708",
+            "Capacidad de tanque combustible (L)": "51 L",
+            "Capacidad de maletera (ml)": "889-1930",
+            "Peso bruto (kg)": "2,155",
+            "Carga útil (kg)": "473",
+            "N° de asientos": "7"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido": "SI",
+            "Llave inteligente": "SI",
+            "Encendido remoto de motor": "SI",
+            "Autohold + Freno eléctrico (EPB)": "SI",
+            "Maletera con apertura inteligente": "SI",
+            "Modo de conducción": "Eco, Normal, Sport"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental LED": "1ra fila",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "SI",
+            "Panel de aire acondicionado": "Digital",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Salidas de aire acondicionado 3ra fila con control independiente": "NO",
+            "Tablero de instrumentos": "LCD 12.3”",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico con antipinch": "SI",
+            "Asientos tapizados": "Ecocuero Premium",
+            "Asiento de conductor regulable": "Eléctrico - 6 direcciones",
+            "Asiento de copiloto regulable": "Manual - 4 direcciones",
+            "Asiento de copiloto regulable con botones auxiliares": "NO",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio Premium Sony*": "8 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Widescreen control center": "24.6\"",
+            "Sistema multimedia Chery Link con conexión inalámbrica": "Android & Apple Car play",
+            "Sistema de asistencia de voz offline": "Español",
+            "Cargador inalámbrico": "NO",
+            "Entrada USB (2) + entrada tipo C (2)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Faros traseros": "LED",
+            "Luces LED diurna": "SI",
+            "Faros neblineros delanteros": "NO",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores con memoria": "NO",
+            "Espejos retrovisores abatibles": "Manual",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "NO",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI",
+            "Lunas oscurecidas": "NO"
+          },
+          "SEGURIDAD": {
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia (ESS)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Asistencia en pendiente y descenso (HAC+HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Cámara de retroceso": "540°",
+            "Sensores delanteros": "NO",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Limitador de velocidad": "SI",
+            "Cierre centralizado automático": "SI",
+            "Alarma anti-robos": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "SISTEMAS DE ASISTENCIA A LA CONDUCCIÓN (ADAS)": {
+            "Control Crucero Adaptativo (ACC)": "NO",
+            "Asistencia de crucero integrado (ICA)": "NO",
+            "Advertencia de Salida de carril (LDW)": "NO",
+            "Asistencia para mantenerse en el carril (LKA)": "NO",
+            "Alerta de colisión frontal (FCW)": "NO",
+            "Frenado automático de emergencia (AEB)": "NO",
+            "Detector de punto ciego (BSD)": "NO",
+            "Asistencia de cruzado posterior (RCTA)": "NO",
+            "Asistente de atasco de tráfico (TJA)": "NO",
+            "Control de luz alta inteligente (IHC)": "NO",
+            "Sistema Start – Stop Automático": "NO"
+          },
+          "ACCESORIOS": {
+            "Cobertor de maletera": "NO"
+          },
+          "GARANTÍA": {
+            "Garantía": "7 años ó 200,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "1.6T DCT PREMIUM",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea / DOHC /16 válvulas",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / DVVT/ Inyección directa GDI",
+            "Cilindrada (cc)": "1597 cc",
+            "Potencia motor (HP @ rpm)": "183 @ 5500",
+            "Torque (Nm /rpm)": "275/(2000-4000)",
+            "Norma de emisiones": "Euro VI"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "DCT de 7 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "235/55 R18",
+            "Aros de aleación": "Aros deluxe 18\"",
+            "Neumático de repuesto": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente McPherson",
+            "Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,720 / 1,860 / 1,705",
+            "Distancia entre ejes (mm)": "2,708",
+            "Capacidad de tanque combustible (L)": "51 L",
+            "Capacidad de maletera (ml)": "889-1930",
+            "Peso bruto (kg)": "2,155",
+            "Carga útil (kg)": "473",
+            "N° de asientos": "7"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido": "SI",
+            "Llave inteligente": "SI",
+            "Encendido remoto de motor": "SI",
+            "Autohold + Freno eléctrico (EPB)": "SI",
+            "Maletera con apertura inteligente": "SI",
+            "Modo de conducción": "Eco, Normal, Sport"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental LED": "1ra y 2da fila",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "SI",
+            "Panel de aire acondicionado": "Digital",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Salidas de aire acondicionado 3ra fila con control independiente": "SI",
+            "Tablero de instrumentos": "LCD 12.3”",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico con antipinch": "SI",
+            "Asientos tapizados": "Ecocuero Premium",
+            "Asiento de conductor regulable": "Eléctrico - 6 direcciones",
+            "Asiento de copiloto regulable": "Eléctrico - 4 direcciones",
+            "Asiento de copiloto regulable con botones auxiliares": "SI",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio Premium Sony*": "8 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Widescreen control center": "24.6\"",
+            "Sistema multimedia Chery Link con conexión inalámbrica": "Android & Apple Car play",
+            "Sistema de asistencia de voz offline": "Español",
+            "Cargador inalámbrico": "50W",
+            "Entrada USB (2) + entrada tipo C (2)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Faros traseros": "LED",
+            "Luces LED diurna": "SI",
+            "Faros neblineros delanteros": "SI",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores con memoria": "SI",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "Panorámico",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI",
+            "Lunas oscurecidas": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia (ESS)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Asistencia en pendiente y descenso (HAC+HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Cámara de retroceso": "540°",
+            "Sensores delanteros": "SI",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Limitador de velocidad": "SI",
+            "Cierre centralizado automático": "SI",
+            "Alarma anti-robos": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "SISTEMAS DE ASISTENCIA A LA CONDUCCIÓN (ADAS)": {
+            "Control Crucero Adaptativo (ACC)": "SI",
+            "Asistencia de crucero integrado (ICA)": "SI",
+            "Advertencia de Salida de carril (LDW)": "SI",
+            "Asistencia para mantenerse en el carril (LKA)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Frenado automático de emergencia (AEB)": "SI",
+            "Detector de punto ciego (BSD)": "SI",
+            "Asistencia de cruzado posterior (RCTA)": "SI",
+            "Asistente de atasco de tráfico (TJA)": "SI",
+            "Control de luz alta inteligente (IHC)": "SI",
+            "Sistema Start – Stop Automático": "SI"
+          },
+          "ACCESORIOS": {
+            "Cobertor de maletera": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "7 años ó 200,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_new-tiggo-8-pro_1-6t-7dct-com__e8ebd993__44765-ft_newt8pro_17022025.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "TIGGO 2 PRO",
+    "versiones": [
+      {
+        "nombre": "1.5 MT PLUS",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea DOHC / 16 válvulas / DVVT",
+            "Combustible/Alimentación": "Gasolina / MPFI",
+            "Cilindrada (cc)": "1,497",
+            "Potencia motor (HP @ rpm)": "111 @ 6150",
+            "Torque (Nm /rpm)": "143 @ 4,000",
+            "Norma de emisiones": "Euro VI"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "Mecánica de 5 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "205/55R16",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia hidráulica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "McPherson",
+            "Suspensión trasera": "Semi independiente eje de torsión"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,200 / 1,760 / 1,570",
+            "Distancia entre ejes (mm)": "2,555",
+            "Distancia del piso a la carrocería (mm)": "165",
+            "Capacidad de tanque combustible (gal)": "13.2",
+            "Capacidad de maletera (litros)": "420",
+            "Peso bruto (kg)": "1660",
+            "Carga útil (kg)": "431",
+            "N° de asientos": "5"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Botón de encendido": "NO",
+            "Llave con chip y mando a distancia": "SI",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado": "SI",
+            "Panel de aire acondicionado": "Manual",
+            "Tablero de instrumentos": "Regular",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Tela y eco cuero",
+            "Asiento de conductor regulable": "Manual - 6 direcciones",
+            "Asiento de copiloto regulable": "Manual - 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Espejo retrovisor antireflejo": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Parlantes": "4",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "9\"",
+            "Sistema multimedia Chery Link": "Android & Apple Car play",
+            "Entrada USB": "1 delantero"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Faros delanteros": "Halógeno",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "Halógeno",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Manual",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Arranque en pendiente (HAC)": "SI",
+            "Cámara de retroceso": "SI",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100.000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 CVT FULL FL",
+        "categorias": {
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea/ SOHC/ 16 válvulas",
+            "Combustible/Alimentación": "Gasolina / MPFI",
+            "Cilindrada (cc)": "1,497",
+            "Potencia motor (HP @ rpm)": "108 @ 6,000",
+            "Torque (Nm /rpm)": "140 @ 3,000",
+            "Norma de emisiones": "Euro VI"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "CVT de 9 velocidades + retroceso",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "205/55R16",
+            "Llanta de repuesto": "SI",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia hidráulica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "McPherson",
+            "Suspensión trasera": "Semi independiente eje de torsión"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,200 / 1,760 / 1,570",
+            "Distancia entre ejes (mm)": "2,555",
+            "Distancia del piso a la carrocería (mm)": "165",
+            "Capacidad de tanque combustible (gal)": "13.2",
+            "Capacidad de maletera (litros)": "420",
+            "Peso bruto (kg)": "1660",
+            "Carga útil (kg)": "400",
+            "N° de asientos": "5"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Botón de encendido": "SI",
+            "Llave con chip y mando a distancia": "SI",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado": "SI",
+            "Panel de aire acondicionado": "Manual",
+            "Tablero de instrumentos": "Regular",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Tela y eco cuero",
+            "Asiento de conductor regulable": "Manual - 6 direcciones",
+            "Asiento de copiloto regulable": "Manual - 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Espejo retrovisor antireflejo": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Parlantes": "4",
+            "Bluetooth + Radio": "SI",
+            "Pantalla multimedia LCD": "9\"",
+            "Sistema multimedia Chery Link": "Android & Apple Car play",
+            "Entrada USB": "1 delantero"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Faros delanteros": "Halógeno",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "Halógeno",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Manual",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Arranque en pendiente (HAC)": "SI",
+            "Cámara de retroceso": "SI",
+            "Sensores traseros": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "5 años ó 100.000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_tiggo-2-pro_1-5-mt-plus__7dc84a2b__29068-ficha_tiggo2pro_23012025.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "TIGGO 8 PRO HYBRID",
+    "versiones": [
+      {
+        "nombre": "1.5T PHEV FULL",
+        "categorias": {
+          "MODELO": {
+            "Versión": "1.5T PHEV FULL",
+            "Código": "UYT64701224U07G"
+          },
+          "MOTOR DE COMBUSTIÓN": {
+            "Descripción motor": "4 cilindros en línea / DOHC /16 válvulas",
+            "Combustible / Alimentación": "Gasolina / Turbocompresor con Intercooler / GDI",
+            "Cilindrada (cc)": "1,498",
+            "Norma de emisiones": "Euro VI"
+          },
+          "MOTOR ELÉCTRICO": {
+            "Tipo de motor": "Motor dual sincronizado con imanes permanentes",
+            "Tipo y capacidad de batería": "Litio 19,27 kWh",
+            "Tipo de carga": "Tipo 2 - Mennekes"
+          },
+          "DESEMPEÑO": {
+            "Potencia motor máxima combinada (HP)": "322 HP (145 Gas + 177 Elect.)",
+            "Torque máximo combinado (Nm / rpm)": "510 (210 Gas + 315 Elect.)",
+            "Autonomía modo EV": "100 km",
+            "Aceleración 0-100 km": "7 s",
+            "Modo de conducción": "Normal y Sport"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "Automática DHT (Dedicated Hybrid Transmission)",
+            "Tracción": "4x2 Delantera"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "235/55 R18",
+            "Aros de aleación": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica"
+          },
+          "SUSPENSIÓN": {
+            "Suspensión delantera": "Independiente McPherson",
+            "Suspensión trasera": "Independiente"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,722 / 1,860 / 1,705",
+            "Distancia entre ejes (mm)": "2,710",
+            "Distancia del piso a la carrocería (mm)": "145",
+            "Capacidad de tanque combustible (gal)": "13.5",
+            "Capacidad de maletera (litros)": "889 - 1930 L",
+            "Peso bruto (kg)": "2,323",
+            "Carga útil (kg)": "554",
+            "N° de asientos": "7"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Botón de encendido": "SI",
+            "Llave inteligente": "SI",
+            "Encendido remoto de motor": "SI",
+            "Autohold + Freno eléctrico (EPB)": "SI",
+            "Maletera con apertura autonoma": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental multicolor": "SI",
+            "Volante regulable": "Altura y profundidad",
+            "Volante forrado en cuero": "SI",
+            "Panel de aire acondicionado bizona": "LCD 8\"",
+            "Salidas de aire acondicionado 2da fila con regulación": "SI",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico": "SI",
+            "Asientos tapizados": "Eco cuero",
+            "Asiento de conductor regulable y con memoria": "Eléctrico - 6 direcciones",
+            "Asiento de copiloto regulable": "Eléctrico - 4 direcciones",
+            "Asientos posteriores abatibles": "SI",
+            "Calentador de asientos delanteros": "SI",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio Premium Sony": "8 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Widescreen control center": "24.6\"",
+            "Sistema multimedia Chery Link": "Android & Apple Car play",
+            "Cargador inalámbrico": "SI",
+            "Entrada USB": "2 delantero + 1 trasero"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Luces LED diurna": "SI",
+            "Luces direccionales": "LED",
+            "Regulador de altura de faros": "SI",
+            "Detector de lluvia": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "Panorámico",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI"
+          },
+          "SEGURIDAD": {
+            "Alarma": "SI",
+            "Cierre centralizado": "SI",
+            "Airbags delanteros": "2",
+            "Airbags laterales": "2",
+            "Airbags de cortina": "2",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia (ESS)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Asistencia en pendiente y descenso (HAC+HDC)": "SI",
+            "Cámara de retroceso": "360°",
+            "Sensores delanteros": "SI",
+            "Sensores traseros": "SI",
+            "Sistema antipinch": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI",
+            "Filtro de aire N95": "SI"
+          },
+          "SISTEMAS DE ASISTENCIA A LA CONDUCCIÓN (ADAS)": {
+            "Sistema de Aviso de Salida de Carril (LDW)": "SI",
+            "Asistencia de permanencia en el carril (LKA)": "SI",
+            "Sistema de Aviso de Puntos Ciegos ( BSD )": "SI",
+            "Asistente de tráfico cruzado posterior (RTCA)": "SI",
+            "Volante multifunción + control crucero adaptativo (ACC)": "SI",
+            "Asistencia de crucero integrado (ICA)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Frenado de emergencia (AEB)": "SI",
+            "Asistente de atasco en el tráfico (TJA)": "SI",
+            "Control de luz alta inteligente (IHC)": "SI",
+            "Reconocimiento de señales de tráfico (TSR)": "SI",
+            "Advertencia de apertura de puerta (DOW)": "SI",
+            "Alerta de colisión posterior (RCW)": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía de batería": "8 años o 120,000 km",
+            "Garantía de componentes": "7 años ó 200,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          },
+          "ACCESORIOS INCLUIDOS": {
+            "Cargadores": "Cargador portatil 3.5kw + cargador doméstico marca Tellus 7kw"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_tiggo-8-pro-hybrid_1-5t-dht-full-phev__36aa0290__23362-ft_t8prohybrid_17022025.pdf"
+  },
+  {
+    "marca": "CHERY",
+    "modelo": "TIGGO 9",
+    "versiones": [
+      {
+        "nombre": "2.0T AT AWD PREMIUM",
+        "categorias": {
+          "MODELO": {
+            "Versión": "2.0T AT AWD PREMIUM",
+            "Código": "UYT6480VZ26U3V0"
+          },
+          "MOTOR": {
+            "Descripción motor": "4 cilindros en línea",
+            "Combustible/Alimentación": "Gasolina / Turbocompresor con Intercooler / DVVT/ Inyección directa GDI",
+            "Cilindrada (cc)": "1998 cc",
+            "Potencia motor (HP @ rpm)": "245 @ 5500",
+            "Torque (Nm /rpm)": "390/(1750-4000)",
+            "Norma de emisiones": "Euro 6"
+          },
+          "TRANSMISIÓN": {
+            "Tipo/Nª de velocidades": "AT de 8 velocidades + retroceso",
+            "Tracción": "4x4 AWD"
+          },
+          "RUEDAS": {
+            "Medida de neumáticos": "245/50 R20",
+            "Aros de aleación": "Aros deluxe 20\"",
+            "Neumático de repuesto": "SI"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Asistencia eléctrica (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente McPherson",
+            "Trasera": "Independiente multi-link"
+          },
+          "FRENOS": {
+            "Delantero": "Disco ventilado",
+            "Posterior": "Disco sólido"
+          },
+          "DIMENSIONES, CAPACIDADES Y PESOS": {
+            "Largo/Ancho/Alto (mm)": "4,810 / 1,925 / 1,741",
+            "Distancia entre ejes (mm)": "2,800",
+            "Capacidad de tanque combustible (L)": "65 L",
+            "Capacidad de maletera (ml)": "889-1930",
+            "Peso bruto (kg)": "2,487",
+            "Carga útil (kg)": "588",
+            "N° de asientos": "7"
+          },
+          "CONFORT Y CONVENIENCIA": {
+            "Manijas de apertura invisible": "SI",
+            "Botón de encendido - Keyless Start": "SI",
+            "Llave inteligente - Keyless Entry": "SI",
+            "Asistencia Start - Stop": "SI",
+            "Encendido remoto de motor": "SI",
+            "Autohold + Freno eléctrico (EPB)": "SI",
+            "Maletera con apertura inteligente": "SI",
+            "Modo de conducción": "Eco, Normal, Sport, Snow, Mud, Sand, Off road",
+            "Head-Up Display System": "SI"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Luz ambiental LED": "1ra y 2da fila",
+            "Volante multifunción + control crucero": "SI",
+            "Volante regulable": "Altura y profundidad con calentador",
+            "Volante forrado en cuero": "SI",
+            "Aire acondicionado bizona": "AQS System + purificador",
+            "Panel de aire acondicionado": "En la pantalla multimedia",
+            "Salidas de aire acondicionado 2da fila": "SI",
+            "Salidas de aire acondicionado 3ra fila con control independiente": "SI",
+            "Tablero de instrumentos": "LCD 10.25\"",
+            "Trip Computer (consumo instantáneo)": "SI",
+            "Alza vidrios eléctrico con antipinch": "SI",
+            "Asientos tapizados": "Ecocuero Premium",
+            "Asiento de conductor regulable": "Eléctrico - 8 direcciones",
+            "Asiento de conductor con memoria": "SI",
+            "Asiento de conductor con ajuste lumbar": "SI",
+            "Asiento de copiloto regulable": "Eléctrico - 4 direcciones + boss key",
+            "Asiento de copiloto regulable con botones auxiliares": "SI",
+            "Asientos delanteros con calefacción": "SI",
+            "Asientos delanteros con ventilación y calefacción": "SI",
+            "Asientos delanteros con masajeador": "SI",
+            "Asientos posteriores abatibles": "Eléctrico con one touch",
+            "Consola con apoyabrazos y posavasos 1ra fila": "SI",
+            "Consola con apoyabrazos y posavasos 2da fila": "SI",
+            "Consola delantera con refrigeración": "SI",
+            "Espejo retrovisor antireflejo con portalentes": "SI",
+            "Tapasol con espejo para piloto y copiloto": "SI"
+          },
+          "CONECTIVIDAD": {
+            "Sistema de audio Premium Sony*": "14 parlantes",
+            "Bluetooth + Radio": "SI",
+            "Widescreen control center": "15.6\"",
+            "Sistema multimedia Chery Link con conexión inalámbrica": "Android & Apple Car play",
+            "Sistema de asistencia de voz offline": "Español",
+            "Cargador inalámbrico": "50W",
+            "Entrada USB tipo A (2) + tipo C (2)": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Sistema Follow me home": "SI",
+            "Faros delanteros": "LED",
+            "Faros traseros": "LED",
+            "Faros delanteros con sistema AFS": "SI",
+            "Luces LED diurna": "SI",
+            "Faros neblineros delanteros": "SI",
+            "Regulador de altura de faros": "SI",
+            "Espejos retrovisores ajustables": "Eléctrico",
+            "Espejos retrovisores con memoria": "SI",
+            "Espejos retrovisores abatibles": "Eléctrico",
+            "Espejos retrovisores con calefacción": "SI",
+            "Sunroof": "Panorámico",
+            "Desbloqueo de puertas a distancia": "SI",
+            "Maletera con apertura a distancia": "SI",
+            "Maletera iluminada": "SI",
+            "Desempañador de luna delantera y posterior": "SI",
+            "Barras portaequipajes": "SI",
+            "Lunas oscurecidas": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags delanteros": "2",
+            "Airbag delantero central": "1",
+            "Airbag delantero de rodilla piloto": "1",
+            "Airbags laterales 1ra fila": "2",
+            "Airbags laterales 2da fila": "2",
+            "Airbags de cortina": "2",
+            "Sistema de frenos ABS + EBD": "SI",
+            "Control de estabilidad (ESP)": "SI",
+            "Sistema de frenado de emergencia (EBA)": "SI",
+            "Señal de freno de emergencia (ESS)": "SI",
+            "Sistema de aumento de presión sobre freno (BAS)": "SI",
+            "Sistema de frenos (BOS)": "SI",
+            "Control de tracción (TCS)": "SI",
+            "Asistencia en pendiente y descenso (HAC+HDC)": "SI",
+            "Monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Frenado de emergencia (AEB)": "SI",
+            "Cámara de retroceso": "540°",
+            "Sensores delanteros": "SI",
+            "Sensores traseros": "SI",
+            "Sensores laterales": "SI",
+            "Sistema de anclaje para silla de niños ISOFIX": "SI",
+            "Indicador de puertas cerradas": "SI",
+            "Cinturon de seguridad de tres puntos": "SI",
+            "Recordatorio de cinturon de seguridad de piloto": "SI",
+            "Recordatorio de cinturon de seguridad de copiloto": "SI",
+            "Limitador de velocidad": "SI",
+            "Cierre centralizado automático": "SI",
+            "Alarma anti-robos": "SI",
+            "Sistema Inmovilizador anti-robos": "SI",
+            "Sistema de grabación de manejo": "SI",
+            "Barras laterales de impacto de alta resistencia": "SI",
+            "Carrocería con zona de deformación programada": "SI",
+            "Parachoques con sistema de absorción de impactos": "SI"
+          },
+          "SISTEMAS DE ASISTENCIA A LA CONDUCCIÓN (ADAS)": {
+            "Sistema de Aviso de Puntos Ciegos ( BSD )": "SI",
+            "Sistema de Aviso de Salida de Carril (LDW)": "SI",
+            "Asistencia de permanencia en el carril (LKA)": "SI",
+            "Asistente de Emergencia para Mantener el Carril (ELK)": "SI",
+            "Asistente de tráfico cruzado posterior (RTCA)": "SI",
+            "Control crucero adaptativo (ACC)": "SI",
+            "Asistencia de crucero integrado (ICA)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de colisión posterior (RCW)": "SI",
+            "Asistente de atasco en el tráfico (TJA)": "SI",
+            "Control de luz alta inteligente (IHC)": "SI",
+            "Advertencia de apertura de puerta (DOW)": "SI",
+            "Sistema de parqueo autónomo (APA)": "SI",
+            "Sistema de monitoreo de manejo (DMS)": "SI"
+          },
+          "GARANTÍA": {
+            "Garantía": "7 años ó 200,000 km",
+            "Garantía de motor de por vida (ver condiciones en web)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "chery_tiggo-9_2-0t-at-awd-premium__dff64fd0__65589-tiggo9.pdf"
+  }
+]

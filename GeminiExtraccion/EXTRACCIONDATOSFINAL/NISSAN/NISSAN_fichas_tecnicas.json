@@ -1,0 +1,3325 @@
+[
+  {
+    "marca": "NISSAN",
+    "modelo": "PATHFINDER",
+    "versiones": [
+      {
+        "nombre": "Advance AT 4WD-i",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor y disposición de cilindros": "VQ35DD - V6",
+            "Cilindrada (cc)": "3.5L",
+            "Potencia (HP/rpm)": "270 @ 6,400",
+            "Torque (Nm)": "340 @ 4,800",
+            "Tipo de combustible": "Gasolina",
+            "Transmisión": "Automática de 9 velocidades",
+            "Suspensión delantera": "Mcpherson",
+            "Suspensión trasera Independente": "Multilink",
+            "Frenos delanteros & traseros": "Discos ventilados",
+            "Tipo de dirección": "Electricamente asistida",
+            "Tracción": "4WD-inteligente"
+          },
+          "DIMENSIONES": {
+            "Largo (mm)": "5.004",
+            "Ancho (mm)": "1.978",
+            "Alto (mm)": "1.800",
+            "Distancia al suelo (mm)": "180",
+            "Distancia entre ejes (mm)": "2.900",
+            "Capacidad del tanque de combustible (litros)": "70",
+            "Medida de neumáticos": "255/50 R20",
+            "Peso neto (kg)": "2.085",
+            "Peso bruto vehicular (kg)": "2.750",
+            "Carga útil (kg)": "665",
+            "No. de pasajeros": "8"
+          },
+          "SEGURIDAD": {
+            "Bolsas de aire frontales": "SI",
+            "Bolsas de aire laterales": "SI",
+            "Bolsas de aire de cortina": "SI",
+            "Bolsa de aire de rodilla (conductor)": "SI",
+            "Sistema de frenos ABS, EBD, BA": "SI",
+            "Alarma con inmovilizador": "SI",
+            "Control de estabilidad (VDC)": "SI",
+            "Anclaje para silla para de (Sistema ISOFIX)": "SI",
+            "Sistema de ascenso en pendientes (HSA)": "SI",
+            "Sistema de monitoreo de presión de neumáticos": "SI",
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevención de cambio de carril (LDP)": "SI",
+            "Frenado de emergencia frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de punto piego (BSW)": "SI",
+            "Alerta de tráco cruzado trasero (CTA)": "SI",
+            "Asistente de luz en carretera (HBA)": "SI",
+            "Sensores delanteros y retroceso": "SI",
+            "Sistema de descenso de pendientes (HDC)": "SI",
+            "Monitor de visión periferica (AVM) + detector de objetos en movimiento (MOD)": "SI"
+          },
+          "INTERIOR": {
+            "Aire acondicionado automático tri-zona": "SI",
+            "Llave inteligente con sensor, botón de encendido remoto y apertura de maletera": "SI",
+            "Puerta de maletera eléctrica con apertura vía sensor de movimiento": "SI",
+            "Conectividad Apple CarPlay & Android Auto": "SI",
+            "Puertos USB Tipo A (x2) & C (x2)": "SI",
+            "Controles en el volante audio, teléfono y velocidad crucero": "SI",
+            "Volante forrado en cuero": "SI",
+            "Paddle Shifter + Modo Manual": "SI",
+            "Palanca de cambios forrada en cuero": "SI",
+            "Ventanas electricas de un solo toque con apertura remota": "SI",
+            "Freno de estacionamiento electrónico + Auto Hold": "SI",
+            "Asiento del conductor con ajuste eléctrico + ajuste lumbar": "SI",
+            "Calefacción de asientos 1era fila": "SI",
+            "Segunda fila de asientos abatible 60:40": "SI",
+            "Tacometro y velocimetro análogo con pantalla de 7\"": "SI",
+            "Tacometro y velocimetro digital con pantalla de 12.3\"": "NO",
+            "Sistema de audio con pantalla de 8\"": "SI",
+            "Sistema de audio con pantalla de 9\"": "NO",
+            "Sistema de sonido BOSE®": "SI",
+            "Parlantes x12": "SI",
+            "Proyector \"Head Up Display\" (HUD)": "NO",
+            "Espejo retrovisor electrocrómico": "SI",
+            "Espejo retrovisor inteligente": "NO",
+            "Cargador inalámbrico": "SI",
+            "Luces de ambientación": "NO",
+            "Volante con ajuste manual de altura y profundidad": "SI",
+            "Volante con ajuste eléctrico de altura y profundidad + memoria de posición": "NO",
+            "Tapizado de asientos en tela": "NO",
+            "Tapizado de asientos en cuero": "SI",
+            "Tapizado de asientos en cuero Nappa": "NO",
+            "Asiento del conductor con ajuste eléctrico": "SI",
+            "Asiento del acompañante con ajuste eléctrico": "NO",
+            "Climatizador de asientos 1era fila": "SI"
+          },
+          "EXTERIOR": {
+            "Aros de aluminio": "20\"",
+            "Sunroof panorámico con apertura automática": "NO",
+            "Neumático de repuesto temporal y kit de reparación": "SI",
+            "Faros delanteros LED con encendido automático": "SI",
+            "Faros de niebla LED": "SI",
+            "Faros traseros LED": "SI",
+            "Rieles en techo": "SI",
+            "Espejos exteriores con ajuste eléctrico": "SI",
+            "Espejos exteriores con calefacción": "SI",
+            "Espejos abatibles eléctricamente": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "Exclusive AT 4WD-i",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor y disposición de cilindros": "VQ35DD - V6",
+            "Cilindrada (cc)": "3.5L",
+            "Potencia (HP/rpm)": "270 @ 6,400",
+            "Torque (Nm)": "340 @ 4,800",
+            "Tipo de combustible": "Gasolina",
+            "Transmisión": "Automática de 9 velocidades",
+            "Suspensión delantera": "Mcpherson",
+            "Suspensión trasera Independente": "Multilink",
+            "Frenos delanteros & traseros": "Discos ventilados",
+            "Tipo de dirección": "Electricamente asistida",
+            "Tracción": "4WD-inteligente"
+          },
+          "DIMENSIONES": {
+            "Largo (mm)": "5.004",
+            "Ancho (mm)": "1.978",
+            "Alto (mm)": "1.800",
+            "Distancia al suelo (mm)": "180",
+            "Distancia entre ejes (mm)": "2.900",
+            "Capacidad del tanque de combustible (litros)": "70",
+            "Medida de neumáticos": "255/50 R20",
+            "Peso neto (kg)": "2.108",
+            "Peso bruto vehicular (kg)": "2.750",
+            "Carga útil (kg)": "642",
+            "No. de pasajeros": "8"
+          },
+          "SEGURIDAD": {
+            "Bolsas de aire frontales": "SI",
+            "Bolsas de aire laterales": "SI",
+            "Bolsas de aire de cortina": "SI",
+            "Bolsa de aire de rodilla (conductor)": "SI",
+            "Sistema de frenos ABS, EBD, BA": "SI",
+            "Alarma con inmovilizador": "SI",
+            "Control de estabilidad (VDC)": "SI",
+            "Anclaje para silla para de (Sistema ISOFIX)": "SI",
+            "Sistema de ascenso en pendientes (HSA)": "SI",
+            "Sistema de monitoreo de presión de neumáticos": "SI",
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevención de cambio de carril (LDP)": "SI",
+            "Frenado de emergencia frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de punto piego (BSW)": "SI",
+            "Alerta de tráco cruzado trasero (CTA)": "SI",
+            "Asistente de luz en carretera (HBA)": "SI",
+            "Sensores delanteros y retroceso": "SI",
+            "Sistema de descenso de pendientes (HDC)": "SI",
+            "Monitor de visión periferica (AVM) + detector de objetos en movimiento (MOD)": "SI"
+          },
+          "INTERIOR": {
+            "Aire acondicionado automático tri-zona": "SI",
+            "Llave inteligente con sensor, botón de encendido remoto y apertura de maletera": "SI",
+            "Puerta de maletera eléctrica con apertura vía sensor de movimiento": "SI",
+            "Conectividad Apple CarPlay & Android Auto": "SI",
+            "Puertos USB Tipo A (x2) & C (x2)": "SI",
+            "Controles en el volante audio, teléfono y velocidad crucero": "SI",
+            "Volante forrado en cuero": "SI",
+            "Paddle Shifter + Modo Manual": "SI",
+            "Palanca de cambios forrada en cuero": "SI",
+            "Ventanas electricas de un solo toque con apertura remota": "SI",
+            "Freno de estacionamiento electrónico + Auto Hold": "SI",
+            "Asiento del conductor con ajuste eléctrico + ajuste lumbar": "SI",
+            "Calefacción de asientos 1era fila": "SI",
+            "Segunda fila de asientos abatible 60:40": "SI",
+            "Tacometro y velocimetro análogo con pantalla de 7\"": "NO",
+            "Tacometro y velocimetro digital con pantalla de 12.3\"": "SI",
+            "Sistema de audio con pantalla de 8\"": "NO",
+            "Sistema de audio con pantalla de 9\"": "SI",
+            "Sistema de sonido BOSE®": "SI",
+            "Parlantes x12": "SI",
+            "Proyector \"Head Up Display\" (HUD)": "SI",
+            "Espejo retrovisor electrocrómico": "NO",
+            "Espejo retrovisor inteligente": "SI",
+            "Cargador inalámbrico": "SI",
+            "Luces de ambientación": "SI",
+            "Volante con ajuste manual de altura y profundidad": "NO",
+            "Volante con ajuste eléctrico de altura y profundidad + memoria de posición": "SI",
+            "Tapizado de asientos en tela": "NO",
+            "Tapizado de asientos en cuero": "NO",
+            "Tapizado de asientos en cuero Nappa": "SI",
+            "Asiento del conductor con ajuste eléctrico": "SI",
+            "Asiento del acompañante con ajuste eléctrico": "SI",
+            "Climatizador de asientos 1era fila": "SI"
+          },
+          "EXTERIOR": {
+            "Aros de aluminio": "20\"",
+            "Sunroof panorámico con apertura automática": "SI",
+            "Neumático de repuesto temporal y kit de reparación": "SI",
+            "Faros delanteros LED con encendido automático": "SI",
+            "Faros de niebla LED": "SI",
+            "Faros traseros LED": "SI",
+            "Rieles en techo": "SI",
+            "Espejos exteriores con ajuste eléctrico": "SI",
+            "Espejos exteriores con calefacción": "SI",
+            "Espejos abatibles eléctricamente": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT-NUEVA-PATHFINDER.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "X-TRAIL",
+    "versiones": [
+      {
+        "nombre": "SENSE CVT",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Cilindrada (cc)": "2.5L",
+            "Potencia (HP/rpm)": "181 HP / 6,000 rpm",
+            "Torque (NM/rpm)": "245 NM",
+            "Frenos (discos)": "Delanteros y traseros: Ventilados",
+            "Tipo de transmisión": "XTRONIC CVT C/ Modo Manual",
+            "Tracción": "2WD",
+            "Número de pasajeros": "7"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes": "2,705 mm",
+            "Largo": "4,680 mm",
+            "Ancho": "1,840 mm",
+            "Altura": "1,695 mm",
+            "Capacidad de tanque combustible": "55L"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Citurones de seguridad de 3 puntos": "SI",
+            "ABS + BA": "SI",
+            "ISO-FIX": "SI",
+            "Control dinámico vehícular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de límite de velocidad (ASL)": "SI",
+            "Cámara de visión trasera": "SI",
+            "Asistente de descensos (DCS)": "NO",
+            "Sistema de monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Airbags frontales, conductor y pasajero (2)": "SI",
+            "Control dinamico vehicular (VDC)": "SI",
+            "Sensores de estacionamiento 4 frontales, 4 traseros": "SI",
+            "Cámara visión trasera": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevención de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "SI",
+            "Monitor de visión periférica (AVM) + detector de objetos en movimiento (MOD) prevención de cambio de carril (LDP)": "NO"
+          },
+          "COMFORT INTERIOR": {
+            "Filas de asientos": "3",
+            "Ajuste asiento copiloto: Manual (Deslizable y reclinable)": "SI",
+            "Asientos traseros Abatibles 40/20/40 (segunda fila)": "SI",
+            "Modos de manejo": "SI",
+            "Paddel Shifters": "SI",
+            "Botón de encendido y apagado de motor (Push Engine Start) con nueva llave inteligente (I-KEY)": "SI",
+            "Puertos USB tipo A y C": "SI",
+            "Aire acondicionado manual": "SI",
+            "Aire acondicionado automático de doble zona": "NO",
+            "Aire acondicionado automático de triple zona": "NO",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura)": "SI",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura) + ajuste lumbar eléctrico": "NO",
+            "Ajustes de asiento piloto: eléctrico (deslizable, reclinable, altura, inclinación, lumbar)": "NO",
+            "Asientos en tela": "SI",
+            "Asientos en cuero sintético": "NO",
+            "Tacómetro y velocímetro análogo con pantalla de 7\"": "SI",
+            "Tacómetro y velocímetro digital con pantalla 12.3\"": "NO",
+            "Volante en Uretano": "SI",
+            "Volante en cuero sintético": "NO",
+            "Pantalla \"Head Up\" (HUD) 10.8\"": "NO",
+            "Cargador inalámbrico para celular": "NO",
+            "Espejo retrovisor interior antidestello manual": "SI",
+            "Espejo retrovisor interior antidestello automático": "NO",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "NO"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "A-IVI ST3.1 con pantalla de 8\" + 4 bocinas": "SI",
+            "A-IVI ST3.1 con pantalla de 8\" + 6 bocinas": "NO",
+            "A-IVI ST3.1 NAVI con pantalla 12.3\" + BOSE + 10 bocinas": "NO"
+          },
+          "EXTERIOR": {
+            "Spoiler trasero + luz de freno LED": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático + luces diurnas LED": "SI",
+            "Faros traseros LED + Direccional (LED)": "SI",
+            "Limpia parabrisas automático variable, intermitente y con sensor de velocidad": "NO",
+            "Techo panorámico de cristal fijo con cortina eléctrica": "NO",
+            "Neumáticos": "235/65 R17",
+            "Aros de aluminio": "17\""
+          },
+          "NISSAN INTELIGENT MOBILITY (NIM)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Asistente de cambio de carril (LDP)": "SI",
+            "Alerta de colision predictiva (P-FCW)": "SI",
+            "Asistencia de Frenado de emergencia frontal (FEB)": "SI",
+            "Alerta de punto ciego (BSW)": "SI",
+            "Alerta de traco cruzado trasero (CTA)": "SI",
+            "Alerta de atencion al conductor (DAA)": "SI",
+            "Monitor de visión periférica en 360° (AVM) + Detector de objetos en movimiento (MOD)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "ADVANCE CVT",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Cilindrada (cc)": "2.5L",
+            "Potencia (HP/rpm)": "181 HP / 6,000 rpm",
+            "Torque (NM/rpm)": "245 NM",
+            "Frenos (discos)": "Delanteros y traseros: Ventilados",
+            "Tipo de transmisión": "XTRONIC CVT C/ Modo Manual",
+            "Tracción": "2WD",
+            "Número de pasajeros": "7"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes": "2,705 mm",
+            "Largo": "4,680 mm",
+            "Ancho": "1,840 mm",
+            "Altura": "1,695 mm",
+            "Capacidad de tanque combustible": "55L"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Citurones de seguridad de 3 puntos": "SI",
+            "ABS + BA": "SI",
+            "ISO-FIX": "SI",
+            "Control dinámico vehícular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de límite de velocidad (ASL)": "SI",
+            "Cámara de visión trasera": "SI",
+            "Asistente de descensos (DCS)": "NO",
+            "Sistema de monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Airbags frontales, conductor y pasajero (2)": "SI",
+            "Control dinamico vehicular (VDC)": "SI",
+            "Sensores de estacionamiento 4 frontales, 4 traseros": "SI",
+            "Cámara visión trasera": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevención de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "SI",
+            "Monitor de visión periférica (AVM) + detector de objetos en movimiento (MOD) prevención de cambio de carril (LDP)": "NO"
+          },
+          "COMFORT INTERIOR": {
+            "Filas de asientos": "3",
+            "Ajuste asiento copiloto: Manual (Deslizable y reclinable)": "SI",
+            "Asientos traseros Abatibles 40/20/40 (segunda fila)": "SI",
+            "Modos de manejo": "SI",
+            "Paddel Shifters": "SI",
+            "Botón de encendido y apagado de motor (Push Engine Start) con nueva llave inteligente (I-KEY)": "SI",
+            "Puertos USB tipo A y C": "SI",
+            "Aire acondicionado manual": "NO",
+            "Aire acondicionado automático de doble zona": "SI",
+            "Aire acondicionado automático de triple zona": "NO",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura)": "NO",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura) + ajuste lumbar eléctrico": "SI",
+            "Ajustes de asiento piloto: eléctrico (deslizable, reclinable, altura, inclinación, lumbar)": "NO",
+            "Asientos en tela": "SI",
+            "Asientos en cuero sintético": "NO",
+            "Tacómetro y velocímetro análogo con pantalla de 7\"": "SI",
+            "Tacómetro y velocímetro digital con pantalla 12.3\"": "NO",
+            "Volante en Uretano": "NO",
+            "Volante en cuero sintético": "SI",
+            "Pantalla \"Head Up\" (HUD) 10.8\"": "NO",
+            "Cargador inalámbrico para celular": "NO",
+            "Espejo retrovisor interior antidestello manual": "NO",
+            "Espejo retrovisor interior antidestello automático": "NO",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "NO"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "A-IVI ST3.1 con pantalla de 8\" + 4 bocinas": "NO",
+            "A-IVI ST3.1 con pantalla de 8\" + 6 bocinas": "SI",
+            "A-IVI ST3.1 NAVI con pantalla 12.3\" + BOSE + 10 bocinas": "NO"
+          },
+          "EXTERIOR": {
+            "Spoiler trasero + luz de freno LED": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático + luces diurnas LED": "SI",
+            "Faros traseros LED + Direccional (LED)": "SI",
+            "Limpia parabrisas automático variable, intermitente y con sensor de velocidad": "NO",
+            "Techo panorámico de cristal fijo con cortina eléctrica": "SI",
+            "Neumáticos": "235/60 R18",
+            "Aros de aluminio": "18\""
+          },
+          "NISSAN INTELIGENT MOBILITY (NIM)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Asistente de cambio de carril (LDP)": "SI",
+            "Alerta de colision predictiva (P-FCW)": "SI",
+            "Asistencia de Frenado de emergencia frontal (FEB)": "SI",
+            "Alerta de punto ciego (BSW)": "SI",
+            "Alerta de traco cruzado trasero (CTA)": "SI",
+            "Alerta de atencion al conductor (DAA)": "SI",
+            "Monitor de visión periférica en 360° (AVM) + Detector de objetos en movimiento (MOD)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "EXCLUSIVE CVT AWD",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Cilindrada (cc)": "2.5L",
+            "Potencia (HP/rpm)": "181 HP / 6,000 rpm",
+            "Torque (NM/rpm)": "245 NM",
+            "Frenos (discos)": "Delanteros y traseros: Ventilados",
+            "Tipo de transmisión": "XTRONIC CVT C/ Modo Manual",
+            "Tracción": "AWD",
+            "Número de pasajeros": "7"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes": "2,705 mm",
+            "Largo": "4,680 mm",
+            "Ancho": "1,840 mm",
+            "Altura": "1,695 mm",
+            "Capacidad de tanque combustible": "55L"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Citurones de seguridad de 3 puntos": "SI",
+            "ABS + BA": "SI",
+            "ISO-FIX": "SI",
+            "Control dinámico vehícular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de límite de velocidad (ASL)": "SI",
+            "Cámara de visión trasera": "NO",
+            "Asistente de descensos (DCS)": "SI",
+            "Sistema de monitoreo de presión de neumáticos (TPMS)": "SI",
+            "Airbags frontales, conductor y pasajero (2)": "SI",
+            "Control dinamico vehicular (VDC)": "SI",
+            "Sensores de estacionamiento 4 frontales, 4 traseros": "SI",
+            "Cámara visión trasera": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevención de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "SI",
+            "Monitor de visión periférica (AVM) + detector de objetos en movimiento (MOD) prevención de cambio de carril (LDP)": "SI"
+          },
+          "COMFORT INTERIOR": {
+            "Filas de asientos": "3",
+            "Ajuste asiento copiloto: Manual (Deslizable y reclinable)": "SI",
+            "Asientos traseros Abatibles 40/20/40 (segunda fila)": "SI",
+            "Modos de manejo": "SI",
+            "Paddel Shifters": "SI",
+            "Botón de encendido y apagado de motor (Push Engine Start) con nueva llave inteligente (I-KEY)": "SI",
+            "Puertos USB tipo A y C": "SI",
+            "Aire acondicionado manual": "NO",
+            "Aire acondicionado automático de doble zona": "NO",
+            "Aire acondicionado automático de triple zona": "SI",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura)": "NO",
+            "Ajuste de asiento piloto: manual (deslizable, reclinable, altura) + ajuste lumbar eléctrico": "NO",
+            "Ajustes de asiento piloto: eléctrico (deslizable, reclinable, altura, inclinación, lumbar)": "SI",
+            "Asientos en tela": "NO",
+            "Asientos en cuero sintético": "SI",
+            "Tacómetro y velocímetro análogo con pantalla de 7\"": "NO",
+            "Tacómetro y velocímetro digital con pantalla 12.3\"": "SI",
+            "Volante en Uretano": "NO",
+            "Volante en cuero sintético": "SI",
+            "Pantalla \"Head Up\" (HUD) 10.8\"": "SI",
+            "Cargador inalámbrico para celular": "SI",
+            "Espejo retrovisor interior antidestello manual": "NO",
+            "Espejo retrovisor interior antidestello automático": "SI",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "SI"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "A-IVI ST3.1 con pantalla de 8\" + 4 bocinas": "NO",
+            "A-IVI ST3.1 con pantalla de 8\" + 6 bocinas": "NO",
+            "A-IVI ST3.1 NAVI con pantalla 12.3\" + BOSE + 10 bocinas": "SI"
+          },
+          "EXTERIOR": {
+            "Spoiler trasero + luz de freno LED": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático + luces diurnas LED": "SI",
+            "Faros traseros LED + Direccional (LED)": "SI",
+            "Limpia parabrisas automático variable, intermitente y con sensor de velocidad": "SI",
+            "Techo panorámico de cristal fijo con cortina eléctrica": "SI",
+            "Neumáticos": "235/55 R19",
+            "Aros de aluminio": "19\""
+          },
+          "NISSAN INTELIGENT MOBILITY (NIM)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Asistente de cambio de carril (LDP)": "SI",
+            "Alerta de colision predictiva (P-FCW)": "SI",
+            "Asistencia de Frenado de emergencia frontal (FEB)": "SI",
+            "Alerta de punto ciego (BSW)": "SI",
+            "Alerta de traco cruzado trasero (CTA)": "SI",
+            "Alerta de atencion al conductor (DAA)": "SI",
+            "Monitor de visión periférica en 360° (AVM) + Detector de objetos en movimiento (MOD)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT-NUEVA-X-TRAIL.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "QASHQAI",
+    "versiones": [
+      {
+        "nombre": "SENSE MT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "HR13",
+            "Tren de válvulas": "16 válvulas / 4 cilindros",
+            "Desplazamiento (cc)": "1,332",
+            "Potencia (HP / rpm)": "147 / 5.500",
+            "Torque (Nm / rpm)": "249 / 4.600",
+            "Sistema de inducción / tipo": "Turbo cargado",
+            "Capacidad estanque combustible (Lts)": "55",
+            "Suspensión delantera": "Macpherson",
+            "Suspensión trasera": "Multi-link",
+            "Sistema de dirección": "Electricamente asistida (EPS)",
+            "Sistema de frenado": "Discos ventilados frontales y traseros",
+            "Asistente de frenado": "ABS, EBD",
+            "Tren de transmision": "Tracción delantera",
+            "Tipo de transmision": "Manual de 6 velocidades (MT)",
+            "Peso en vacío (min. / max.) Kg": "1,383-1,386",
+            "Peso bruto vehicular (GVWR) Kg": "1,935"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (mm)": "2,665",
+            "Largo total (mm)": "4,425",
+            "Ancho total (mm)": "1,835",
+            "Altura total (mm)": "1,625",
+            "Despeje al suelo (mm)": "200",
+            "Numero de pasajeros": "5",
+            "Capacidad maletero (Lts)": "430"
+          },
+          "COMFORT INTERIOR": {
+            "Control de velocidad (ASC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Freno de mano Electrónico (E-PKB) con funcion \"Auto Hold\"": "SI",
+            "Vidrios delanteros y traseros de un solo toque (One Touch)": "SI",
+            "Boton de encendido y apagado de motor (Push Engine Start)": "SI",
+            "Llave inteligente (i-Key) con sensor de proximidad": "SI",
+            "Modos de manejo: Normal, Eco, Sport": "SI",
+            "Asientos traseros Abatibles 60/40": "SI",
+            "Consola central con apoyabrazos": "SI",
+            "Tomacorriente de 12V: 2 (1 en tablero y 1 en maletero)": "SI",
+            "Tomacorriente USB: 2 (1 Tipo \"A\" y 1 Tipo \"C\") para asientos traseros": "SI",
+            "Retrovisor interior anti deslumbrante manual": "SI",
+            "Retrovisor interior anti deslumbrante automático": "NO",
+            "Tacometro y Velocimetro Análogo con pantalla de 7\"": "SI",
+            "Tacometro y Velocimetro Digital con pantalla de 12.3\"": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de limite de velocidad (ASL)": "NO",
+            "Volante de Uretano": "SI",
+            "Volante de cuero sintetico": "NO",
+            "Palanca de cambios de Uretano": "SI",
+            "Palanca de cambios de cuero sintetico": "NO",
+            "Palanca de velocidades en resina": "NO",
+            "Paddel Shifter": "NO",
+            "Modos de manejo Normal, Eco, Sport, Off-road": "NO",
+            "Pantalla \"Head Up\" (HUD)": "NO",
+            "Asientos en tela": "SI",
+            "Asientos en cuero sintetico y tela": "NO",
+            "Ajuste de asientos delanteros: Conductor: Manual (Deslizable, reclinable, altura), Pasajero: Manual (Deslizable y reclinable)": "SI",
+            "Ajustes de asientos delanteros: Conductor: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar), Pasajero: Manual (Deslizable, reclinable, altura, lumbar) + Bolsa trasera para ambos": "NO",
+            "Asientos calefactables conductor y Pasajero delantero": "NO",
+            "Aire acondicionado manual": "SI",
+            "Aire acondicionado automático de doble zona": "NO",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "NO"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "Pantalla táctil de 8\" + 4 bocinas": "SI",
+            "Pantalla táctil de 8\" + 6 Bocinas": "NO",
+            "Pantalla táctil de 12.3\" + 10 bocinas": "NO",
+            "Sistema de sonido Premium BOSE®": "NO"
+          },
+          "EXTERIOR": {
+            "Aros": "18\" Aluminio",
+            "Neumaticos": "235/55R18",
+            "Neumático de repuesto temporal 17\" Acero (215/65 R17)": "SI",
+            "Cristal trasero con desempañante": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático, ajuste de altura + faros diurnos LED": "SI",
+            "Faros neblineros LED": "NO",
+            "Faros direccionales LED": "NO",
+            "Faros traseros LED": "SI",
+            "Direccionales en espejos exteriores": "SI",
+            "Rieles en el techo": "SI",
+            "Limpia parabrisas Automático variable, intermitente y con sensor de velocidad": "NO",
+            "Techo panoramico de cristal fijo con cortina eléctrica": "NO"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensores de estacionamiento 4 frontales y 4 traseros": "SI",
+            "Cierre de puertas para niños (Child Lock)": "SI",
+            "ISOFIX": "SI",
+            "Inmobilizador y alarma": "SI",
+            "Cinturones de seguridad frontales y traseros de 3 puntos con limitador y pretensionador": "SI",
+            "Cinturones de seguridad Frontales con ajuste de altura": "SI",
+            "Cámara de vision trasera": "SI",
+            "Sistema de monitoreo de presion de neumaticos (TPMS)": "NO"
+          },
+          "NISSAN INTELLIGENT MOBILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "NO",
+            "Prevencion de cambio de carril (LDP)": "NO",
+            "Alerta de colisión predictiva (P-FCW)": "NO",
+            "Frenado de Emergencia Frontal (FEB)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "NO",
+            "Alerta de atencion del conductor (DAA)": "NO",
+            "Monitor de vision periferica (AVM) + Detector de objetos en movimiento (MOD)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "ADVANCE CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "HR13",
+            "Tren de válvulas": "16 válvulas / 4 cilindros",
+            "Desplazamiento (cc)": "1,332",
+            "Potencia (HP / rpm)": "147 / 5.500",
+            "Torque (Nm / rpm)": "249 / 4.600",
+            "Sistema de inducción / tipo": "Turbo cargado",
+            "Capacidad estanque combustible (Lts)": "55",
+            "Suspensión delantera": "Macpherson",
+            "Suspensión trasera": "Multi-link",
+            "Sistema de dirección": "Electricamente asistida (EPS)",
+            "Sistema de frenado": "Discos ventilados frontales y traseros",
+            "Asistente de frenado": "ABS, EBD",
+            "Tren de transmision": "Tracción delantera",
+            "Tipo de transmision": "Continuamente variable con modo manual (CVT)",
+            "Peso en vacío (min. / max.) Kg": "1,469-1,500",
+            "Peso bruto vehicular (GVWR) Kg": "1,985"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (mm)": "2,665",
+            "Largo total (mm)": "4,425",
+            "Ancho total (mm)": "1,835",
+            "Altura total (mm)": "1,625",
+            "Despeje al suelo (mm)": "200",
+            "Numero de pasajeros": "5",
+            "Capacidad maletero (Lts)": "430"
+          },
+          "COMFORT INTERIOR": {
+            "Control de velocidad (ASC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Freno de mano Electrónico (E-PKB) con funcion \"Auto Hold\"": "SI",
+            "Vidrios delanteros y traseros de un solo toque (One Touch)": "SI",
+            "Boton de encendido y apagado de motor (Push Engine Start)": "SI",
+            "Llave inteligente (i-Key) con sensor de proximidad": "SI",
+            "Modos de manejo: Normal, Eco, Sport": "SI",
+            "Asientos traseros Abatibles 60/40": "SI",
+            "Consola central con apoyabrazos": "SI",
+            "Tomacorriente de 12V: 2 (1 en tablero y 1 en maletero)": "SI",
+            "Tomacorriente USB: 2 (1 Tipo \"A\" y 1 Tipo \"C\") para asientos traseros": "SI",
+            "Retrovisor interior anti deslumbrante manual": "SI",
+            "Retrovisor interior anti deslumbrante automático": "NO",
+            "Tacometro y Velocimetro Análogo con pantalla de 7\"": "SI",
+            "Tacometro y Velocimetro Digital con pantalla de 12.3\"": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Volante de Uretano": "NO",
+            "Volante de cuero sintetico": "SI",
+            "Palanca de cambios de Uretano": "NO",
+            "Palanca de cambios de cuero sintetico": "SI",
+            "Palanca de velocidades en resina": "SI",
+            "Paddel Shifter": "SI",
+            "Modos de manejo Normal, Eco, Sport, Off-road": "NO",
+            "Pantalla \"Head Up\" (HUD)": "NO",
+            "Asientos en tela": "SI",
+            "Asientos en cuero sintetico y tela": "NO",
+            "Ajuste de asientos delanteros: Conductor: Manual (Deslizable, reclinable, altura), Pasajero: Manual (Deslizable y reclinable)": "SI",
+            "Ajustes de asientos delanteros: Conductor: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar), Pasajero: Manual (Deslizable, reclinable, altura, lumbar) + Bolsa trasera para ambos": "NO",
+            "Asientos calefactables conductor y Pasajero delantero": "NO",
+            "Aire acondicionado manual": "NO",
+            "Aire acondicionado automático de doble zona": "SI",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "NO"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "Pantalla táctil de 8\" + 4 bocinas": "NO",
+            "Pantalla táctil de 8\" + 6 Bocinas": "SI",
+            "Pantalla táctil de 12.3\" + 10 bocinas": "NO",
+            "Sistema de sonido Premium BOSE®": "NO"
+          },
+          "EXTERIOR": {
+            "Aros": "18\" Aluminio",
+            "Neumaticos": "235/55R18",
+            "Neumático de repuesto temporal 17\" Acero (215/65 R17)": "SI",
+            "Cristal trasero con desempañante": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático, ajuste de altura + faros diurnos LED": "SI",
+            "Faros neblineros LED": "SI",
+            "Faros direccionales LED": "SI",
+            "Faros traseros LED": "SI",
+            "Direccionales en espejos exteriores": "SI",
+            "Rieles en el techo": "SI",
+            "Limpia parabrisas Automático variable, intermitente y con sensor de velocidad": "SI",
+            "Techo panoramico de cristal fijo con cortina eléctrica": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensores de estacionamiento 4 frontales y 4 traseros": "SI",
+            "Cierre de puertas para niños (Child Lock)": "SI",
+            "ISOFIX": "SI",
+            "Inmobilizador y alarma": "SI",
+            "Cinturones de seguridad frontales y traseros de 3 puntos con limitador y pretensionador": "SI",
+            "Cinturones de seguridad Frontales con ajuste de altura": "SI",
+            "Cámara de vision trasera": "SI",
+            "Sistema de monitoreo de presion de neumaticos (TPMS)": "SI"
+          },
+          "NISSAN INTELLIGENT MOBILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevencion de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "SI",
+            "Alerta de atencion del conductor (DAA)": "SI",
+            "Monitor de vision periferica (AVM) + Detector de objetos en movimiento (MOD)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "EXCLUSIVE CVT AWD",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "HR13",
+            "Tren de válvulas": "16 válvulas / 4 cilindros",
+            "Desplazamiento (cc)": "1,332",
+            "Potencia (HP / rpm)": "147 / 5.500",
+            "Torque (Nm / rpm)": "249 / 4.600",
+            "Sistema de inducción / tipo": "Turbo cargado",
+            "Capacidad estanque combustible (Lts)": "55",
+            "Suspensión delantera": "Macpherson",
+            "Suspensión trasera": "Multi-link",
+            "Sistema de dirección": "Electricamente asistida (EPS)",
+            "Sistema de frenado": "Discos ventilados frontales y traseros",
+            "Asistente de frenado": "ABS, EBD",
+            "Tren de transmision": "Tracción AWD",
+            "Tipo de transmision": "Continuamente variable con modo manual (CVT)",
+            "Peso en vacío (min. / max.) Kg": "1,565-1,571",
+            "Peso bruto vehicular (GVWR) Kg": "2,040"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (mm)": "2,665",
+            "Largo total (mm)": "4,425",
+            "Ancho total (mm)": "1,835",
+            "Altura total (mm)": "1,625",
+            "Despeje al suelo (mm)": "200",
+            "Numero de pasajeros": "5",
+            "Capacidad maletero (Lts)": "430"
+          },
+          "COMFORT INTERIOR": {
+            "Control de velocidad (ASC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Freno de mano Electrónico (E-PKB) con funcion \"Auto Hold\"": "SI",
+            "Vidrios delanteros y traseros de un solo toque (One Touch)": "SI",
+            "Boton de encendido y apagado de motor (Push Engine Start)": "SI",
+            "Llave inteligente (i-Key) con sensor de proximidad": "SI",
+            "Modos de manejo: Normal, Eco, Sport": "SI",
+            "Asientos traseros Abatibles 60/40": "SI",
+            "Consola central con apoyabrazos": "SI",
+            "Tomacorriente de 12V: 2 (1 en tablero y 1 en maletero)": "SI",
+            "Tomacorriente USB: 2 (1 Tipo \"A\" y 1 Tipo \"C\") para asientos traseros": "SI",
+            "Retrovisor interior anti deslumbrante manual": "NO",
+            "Retrovisor interior anti deslumbrante automático": "SI",
+            "Tacometro y Velocimetro Análogo con pantalla de 7\"": "NO",
+            "Tacometro y Velocimetro Digital con pantalla de 12.3\"": "SI",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Volante de Uretano": "NO",
+            "Volante de cuero sintetico": "SI",
+            "Palanca de cambios de Uretano": "NO",
+            "Palanca de cambios de cuero sintetico": "SI",
+            "Palanca de velocidades en resina": "SI",
+            "Paddel Shifter": "SI",
+            "Modos de manejo Normal, Eco, Sport, Off-road": "SI",
+            "Pantalla \"Head Up\" (HUD)": "SI",
+            "Asientos en tela": "NO",
+            "Asientos en cuero sintetico y tela": "SI",
+            "Ajuste de asientos delanteros: Conductor: Manual (Deslizable, reclinable, altura), Pasajero: Manual (Deslizable y reclinable)": "NO",
+            "Ajustes de asientos delanteros: Conductor: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar), Pasajero: Manual (Deslizable, reclinable, altura, lumbar) + Bolsa trasera para ambos": "SI",
+            "Asientos calefactables conductor y Pasajero delantero": "SI",
+            "Aire acondicionado manual": "NO",
+            "Aire acondicionado automático de doble zona": "SI",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "SI"
+          },
+          "INTERIOR (SISTEMA DE AUDIO)": {
+            "Pantalla táctil de 8\" + 4 bocinas": "NO",
+            "Pantalla táctil de 8\" + 6 Bocinas": "NO",
+            "Pantalla táctil de 12.3\" + 10 bocinas": "SI",
+            "Sistema de sonido Premium BOSE®": "SI"
+          },
+          "EXTERIOR": {
+            "Aros": "20\" Aluminio",
+            "Neumaticos": "235/45R20",
+            "Neumático de repuesto temporal 17\" Acero (215/65 R17)": "SI",
+            "Cristal trasero con desempañante": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Faros delanteros LED con encendido automático, ajuste de altura + faros diurnos LED": "SI",
+            "Faros neblineros LED": "SI",
+            "Faros direccionales LED": "SI",
+            "Faros traseros LED": "SI",
+            "Direccionales en espejos exteriores": "SI",
+            "Rieles en el techo": "SI",
+            "Limpia parabrisas Automático variable, intermitente y con sensor de velocidad": "SI",
+            "Techo panoramico de cristal fijo con cortina eléctrica": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensores de estacionamiento 4 frontales y 4 traseros": "SI",
+            "Cierre de puertas para niños (Child Lock)": "SI",
+            "ISOFIX": "SI",
+            "Inmobilizador y alarma": "SI",
+            "Cinturones de seguridad frontales y traseros de 3 puntos con limitador y pretensionador": "SI",
+            "Cinturones de seguridad Frontales con ajuste de altura": "SI",
+            "Cámara de vision trasera": "NO",
+            "Sistema de monitoreo de presion de neumaticos (TPMS)": "SI"
+          },
+          "NISSAN INTELLIGENT MOBILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevencion de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado trasero (CTA)": "SI",
+            "Alerta de atencion del conductor (DAA)": "SI",
+            "Monitor de vision periferica (AVM) + Detector de objetos en movimiento (MOD)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT-NUEVA-QASHQAI_M.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "NISSAN KICKS PLAY",
+    "versiones": [
+      {
+        "nombre": "SENSE MT",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Motor": "1.6",
+            "Potencia (Hp / rpm)": "118 / 6.300",
+            "Torque (Nm / rpm)": "15.2 / 4.000",
+            "Relación de compresión": "10.8: 1",
+            "Norma de emisiones": "Euro IV"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Eléctricamente asistida (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente tipo Mc Pherson con barra estabilizadora",
+            "Trasera": "Barra de torsión"
+          },
+          "FRENOS": {
+            "Delanteros": "Discos",
+            "Traseros": "Tambor",
+            "Asistente de Frenado (BA)": "SI",
+            "Sistema antibloqueo de frenos (ABS)": "SI",
+            "Distribución electrónica de frenado (EBD)": "SI"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "4.309",
+            "Ancho (mm)": "1.760",
+            "Distancia entre ejes (mm)": "2.620"
+          },
+          "CAPACIDADES": {
+            "Número de pasajeros": "5",
+            "Capacidad maletero (L)": "432",
+            "Capacidad tanque combustible (L)": "41"
+          },
+          "INTERIOR": {
+            "Aire acondicionado manual": "SI",
+            "Elevalunas eléctricos con sistema one touch piloto": "SI",
+            "Apertura remota combustible": "SI",
+            "Apoya cabezas delanteros ajustables en altura": "SI",
+            "Apoya cabezas asientos traseros ajustables en altura (x3)": "SI",
+            "Asiento regulable en altura(piloto)": "SI",
+            "Asientos traseros abatibles 60/40": "SI",
+            "Cierre centralizado con comando a distancia": "SI",
+            "Controles en volante de audio y llamadas": "SI",
+            "Desempañador en parabrisas trasero": "SI",
+            "Posavasos delanteros": "SI",
+            "Tacómetro": "SI",
+            "Tomacorriente de 12v +USB": "SI",
+            "Espejo de vanidad": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Volante regulable en altura y profundidad": "SI",
+            "Sistema de audio con 4 parlantes": "SI",
+            "Cobertor de carga": "SI",
+            "Luz de salón": "SI",
+            "Apoyabrazos delantero": "NO",
+            "Asientos tapizados en tela": "SI",
+            "Asientos tapizados en tela con costura de puntada única": "NO",
+            "Volante forrado en cuero": "NO",
+            "Asistente de conducción con pantalla 7” digital (TFT)": "NO",
+            "Radio con pantalla táctil de 7\" con funcionalidad Carplay & Android Auto": "SI",
+            "Radio con pantalla táctil de 8\" con funcionalidad Carplay & Android Auto": "NO"
+          },
+          "EXTERIOR": {
+            "Antena tipo aleta de tiburón": "SI",
+            "Espejos exteriores color carrocería": "SI",
+            "Espejos exteriores eléctricos abatibles manualmente": "SI",
+            "Faros delanteros halógenas": "SI",
+            "Limpiaparabrisas delantero intermitente de velocidad variable": "SI",
+            "Limpiaparabrisas trasero": "SI",
+            "Rieles de techo": "SI",
+            "Spoiler trasero": "SI",
+            "Luces traseras LED": "SI",
+            "Espejos exteriores con luz direccional integrada": "NO",
+            "Encendido automático de luces": "NO",
+            "Neblineros delanteros LED": "NO"
+          },
+          "SEGURIDAD": {
+            "Sistema de Frenado Antibloqueo (ABS), Distribución Eléctronico de Frenado (EBD) y Asistencia de Frenado (BA)": "SI",
+            "Airbags frontales, laterales y tipo cortina": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensor de estacionamiento trasero": "SI",
+            "Anclaje ISOFIX": "SI",
+            "Cinturones de seguridad delanteros de 3 puntas con pretensores y limitador de carga regulables en altura": "SI",
+            "Llave inteligente (I-KEY) y botón de encendido": "SI",
+            "Cinturones de seguridad traseros de 3 puntas (x3)": "SI",
+            "Inmovilizador y alarma de pánico": "SI",
+            "Control inteligente de trazo": "SI",
+            "Control inteligente de marcha": "SI",
+            "Freno inteligente de motor": "SI",
+            "Monitor de presión de neumáticos (TPMS)": "SI",
+            "Control de velocidad crucero(ASCD)": "SI",
+            "Cámara de visión trasera": "SI"
+          },
+          "RUEDAS": {
+            "Aros": "16\" Aleación",
+            "Neumáticos": "205/60 R16",
+            "Neumático de repuesto": "16\" Acero"
+          },
+          "PESO Y DIMENSIONES": {
+            "Peso bruto (GVWR) (Kg)": "1.540",
+            "Peso neto (min./max.) (Kg)": "1.130",
+            "Alto (mm)": "1.610"
+          },
+          "TRANSMISIÓN": {
+            "Tipo de Tracción": "4x2 Delantera",
+            "Tipo de transmisión": "MT 5 velocidades"
+          }
+        }
+      },
+      {
+        "nombre": "ADVANCE MT",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Motor": "1.6",
+            "Potencia (Hp / rpm)": "118 / 6.300",
+            "Torque (Nm / rpm)": "15.2 / 4.000",
+            "Relación de compresión": "10.8: 1",
+            "Norma de emisiones": "Euro IV"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Eléctricamente asistida (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente tipo Mc Pherson con barra estabilizadora",
+            "Trasera": "Barra de torsión"
+          },
+          "FRENOS": {
+            "Delanteros": "Discos",
+            "Traseros": "Tambor",
+            "Asistente de Frenado (BA)": "SI",
+            "Sistema antibloqueo de frenos (ABS)": "SI",
+            "Distribución electrónica de frenado (EBD)": "SI"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "4.309",
+            "Ancho (mm)": "1.760",
+            "Distancia entre ejes (mm)": "2.620"
+          },
+          "CAPACIDADES": {
+            "Número de pasajeros": "5",
+            "Capacidad maletero (L)": "432",
+            "Capacidad tanque combustible (L)": "41"
+          },
+          "INTERIOR": {
+            "Aire acondicionado manual": "SI",
+            "Elevalunas eléctricos con sistema one touch piloto": "SI",
+            "Apertura remota combustible": "SI",
+            "Apoya cabezas delanteros ajustables en altura": "SI",
+            "Apoya cabezas asientos traseros ajustables en altura (x3)": "SI",
+            "Asiento regulable en altura(piloto)": "SI",
+            "Asientos traseros abatibles 60/40": "SI",
+            "Cierre centralizado con comando a distancia": "SI",
+            "Controles en volante de audio y llamadas": "SI",
+            "Desempañador en parabrisas trasero": "SI",
+            "Posavasos delanteros": "SI",
+            "Tacómetro": "SI",
+            "Tomacorriente de 12v +USB": "SI",
+            "Espejo de vanidad": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Volante regulable en altura y profundidad": "SI",
+            "Sistema de audio con 4 parlantes": "SI",
+            "Cobertor de carga": "SI",
+            "Luz de salón": "SI",
+            "Apoyabrazos delantero": "SI",
+            "Asientos tapizados en tela": "NO",
+            "Asientos tapizados en tela con costura de puntada única": "SI",
+            "Volante forrado en cuero": "SI",
+            "Asistente de conducción con pantalla 7” digital (TFT)": "SI",
+            "Radio con pantalla táctil de 7\" con funcionalidad Carplay & Android Auto": "NO",
+            "Radio con pantalla táctil de 8\" con funcionalidad Carplay & Android Auto": "SI"
+          },
+          "EXTERIOR": {
+            "Antena tipo aleta de tiburón": "SI",
+            "Espejos exteriores color carrocería": "SI",
+            "Espejos exteriores eléctricos abatibles manualmente": "SI",
+            "Faros delanteros halógenas": "SI",
+            "Limpiaparabrisas delantero intermitente de velocidad variable": "SI",
+            "Limpiaparabrisas trasero": "SI",
+            "Rieles de techo": "SI",
+            "Spoiler trasero": "SI",
+            "Luces traseras LED": "SI",
+            "Espejos exteriores con luz direccional integrada": "SI",
+            "Encendido automático de luces": "SI",
+            "Neblineros delanteros LED": "SI"
+          },
+          "SEGURIDAD": {
+            "Sistema de Frenado Antibloqueo (ABS), Distribución Eléctronico de Frenado (EBD) y Asistencia de Frenado (BA)": "SI",
+            "Airbags frontales, laterales y tipo cortina": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensor de estacionamiento trasero": "SI",
+            "Anclaje ISOFIX": "SI",
+            "Cinturones de seguridad delanteros de 3 puntas con pretensores y limitador de carga regulables en altura": "SI",
+            "Llave inteligente (I-KEY) y botón de encendido": "SI",
+            "Cinturones de seguridad traseros de 3 puntas (x3)": "SI",
+            "Inmovilizador y alarma de pánico": "SI",
+            "Control inteligente de trazo": "SI",
+            "Control inteligente de marcha": "SI",
+            "Freno inteligente de motor": "SI",
+            "Monitor de presión de neumáticos (TPMS)": "SI",
+            "Control de velocidad crucero(ASCD)": "NO",
+            "Cámara de visión trasera": "SI"
+          },
+          "RUEDAS": {
+            "Aros": "17\" Aleación",
+            "Neumáticos": "205/55 R17",
+            "Neumático de repuesto": "16\" Acero"
+          },
+          "PESO Y DIMENSIONES": {
+            "Peso bruto (GVWR) (Kg)": "1540",
+            "Peso neto (min./max.) (Kg)": "1129",
+            "Alto (mm)": "1.612"
+          },
+          "TRANSMISIÓN": {
+            "Tipo de Tracción": "4x2 Delantera",
+            "Tipo de transmisión": "MT 5 velocidades"
+          }
+        }
+      },
+      {
+        "nombre": "ADVANCE CVT",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Motor": "1.6",
+            "Potencia (Hp / rpm)": "118 / 6.300",
+            "Torque (Nm / rpm)": "15.2 / 4.000",
+            "Relación de compresión": "10.8: 1",
+            "Norma de emisiones": "Euro IV"
+          },
+          "DIRECCIÓN": {
+            "Tipo de dirección": "Eléctricamente asistida (EPS)"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Independiente tipo Mc Pherson con barra estabilizadora",
+            "Trasera": "Barra de torsión"
+          },
+          "FRENOS": {
+            "Delanteros": "Discos",
+            "Traseros": "Tambor",
+            "Asistente de Frenado (BA)": "SI",
+            "Sistema antibloqueo de frenos (ABS)": "SI",
+            "Distribución electrónica de frenado (EBD)": "SI"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "4.309",
+            "Ancho (mm)": "1.760",
+            "Distancia entre ejes (mm)": "2.620"
+          },
+          "CAPACIDADES": {
+            "Número de pasajeros": "5",
+            "Capacidad maletero (L)": "432",
+            "Capacidad tanque combustible (L)": "41"
+          },
+          "INTERIOR": {
+            "Aire acondicionado manual": "SI",
+            "Elevalunas eléctricos con sistema one touch piloto": "SI",
+            "Apertura remota combustible": "SI",
+            "Apoya cabezas delanteros ajustables en altura": "SI",
+            "Apoya cabezas asientos traseros ajustables en altura (x3)": "SI",
+            "Asiento regulable en altura(piloto)": "SI",
+            "Asientos traseros abatibles 60/40": "SI",
+            "Cierre centralizado con comando a distancia": "SI",
+            "Controles en volante de audio y llamadas": "SI",
+            "Desempañador en parabrisas trasero": "SI",
+            "Posavasos delanteros": "SI",
+            "Tacómetro": "SI",
+            "Tomacorriente de 12v +USB": "SI",
+            "Espejo de vanidad": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Volante regulable en altura y profundidad": "SI",
+            "Sistema de audio con 4 parlantes": "SI",
+            "Cobertor de carga": "SI",
+            "Luz de salón": "SI",
+            "Apoyabrazos delantero": "SI",
+            "Asientos tapizados en tela": "NO",
+            "Asientos tapizados en tela con costura de puntada única": "SI",
+            "Volante forrado en cuero": "SI",
+            "Asistente de conducción con pantalla 7” digital (TFT)": "SI",
+            "Radio con pantalla táctil de 7\" con funcionalidad Carplay & Android Auto": "NO",
+            "Radio con pantalla táctil de 8\" con funcionalidad Carplay & Android Auto": "SI"
+          },
+          "EXTERIOR": {
+            "Antena tipo aleta de tiburón": "SI",
+            "Espejos exteriores color carrocería": "SI",
+            "Espejos exteriores eléctricos abatibles manualmente": "SI",
+            "Faros delanteros halógenas": "SI",
+            "Limpiaparabrisas delantero intermitente de velocidad variable": "SI",
+            "Limpiaparabrisas trasero": "SI",
+            "Rieles de techo": "SI",
+            "Spoiler trasero": "SI",
+            "Luces traseras LED": "SI",
+            "Espejos exteriores con luz direccional integrada": "SI",
+            "Encendido automático de luces": "SI",
+            "Neblineros delanteros LED": "SI"
+          },
+          "SEGURIDAD": {
+            "Sistema de Frenado Antibloqueo (ABS), Distribución Eléctronico de Frenado (EBD) y Asistencia de Frenado (BA)": "SI",
+            "Airbags frontales, laterales y tipo cortina": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Sensor de estacionamiento trasero": "SI",
+            "Anclaje ISOFIX": "SI",
+            "Cinturones de seguridad delanteros de 3 puntas con pretensores y limitador de carga regulables en altura": "SI",
+            "Llave inteligente (I-KEY) y botón de encendido": "SI",
+            "Cinturones de seguridad traseros de 3 puntas (x3)": "SI",
+            "Inmovilizador y alarma de pánico": "SI",
+            "Control inteligente de trazo": "SI",
+            "Control inteligente de marcha": "SI",
+            "Freno inteligente de motor": "SI",
+            "Monitor de presión de neumáticos (TPMS)": "SI",
+            "Control de velocidad crucero(ASCD)": "SI",
+            "Cámara de visión trasera": "SI"
+          },
+          "RUEDAS": {
+            "Aros": "17\" Aleación",
+            "Neumáticos": "205/55 R17",
+            "Neumático de repuesto": "16\" Acero"
+          },
+          "PESO Y DIMENSIONES": {
+            "Peso bruto (GVWR) (Kg)": "1580",
+            "Peso neto (min./max.) (Kg)": "1152",
+            "Alto (mm)": "1.612"
+          },
+          "TRANSMISIÓN": {
+            "Tipo de Tracción": "4x2 Delantera",
+            "Tipo de transmisión": "CVT (Continua variable)"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT-Nuevo-Kicks.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "NUEVA PATROL MY23",
+    "versiones": [
+      {
+        "nombre": "LE 5.6L V8 AT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Desplazamiento (L)": "5,6",
+            "Disposición de cilindros": "V8 / 32 Válvulas",
+            "Tipo": "VK56VD",
+            "Potencia (hp / rpm)": "400 / 5,800",
+            "Torque máximo (kg m / rpm)": "57 / 4,000",
+            "Relación de compresión": "11.2 : 1",
+            "Combustible": "Gasolina",
+            "Transmisión": "7 AT con modo manual",
+            "Relación final": "3,36",
+            "Tracción": "4 x 4",
+            "Suspensión Delantera / Trasera": "Independiente de doble horquilla con barra estabilizadora",
+            "Suspensión Tipo": "Suspensión Controlada (Hydraulic Body Motion Control System - BHMC)",
+            "Frenos Delanteros / Traseros": "Disco Ventilado ( Delantero y Traseros)",
+            "Dirección Tipo": "Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5,270",
+            "Ancho (mm)": "2,265",
+            "Alto (mm)": "1,940",
+            "Distancia entre ejes (mm)": "3,075",
+            "Peso neto vehicular (kg)": "2,741",
+            "Peso bruto vehicular (kg)": "3,500"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Material de aros": "Aleación",
+            "Medida de aros": "20\"",
+            "Tipo de neumáticos": "All Season",
+            "Medida de neumáticos": "275 / 60 R20",
+            "Rueda de repuesto": "Tamaño regular con rin de aleación"
+          },
+          "CAPACIDAD": {
+            "Puertas": "5",
+            "Capacidad de pasajeros": "8 (incluyendo conductor)",
+            "Capacidad del tanque de combustible (L)": "98",
+            "Capacidad del Arrastre (ton)": "3,8"
+          },
+          "EQUIPO INTERIOR": {
+            "Asientos forrados en cuero con climatizador para conductor y pasajero delantero": "SI",
+            "Conductor: Ajuste Eléctrico (Deslizable, Reclinable, Altura) Con Soporte Lumbar": "SI",
+            "Memoria de posición de asiento del conductor, espejos laterales y timón conectada con la llave inteligente (I-key)": "SI",
+            "Pasajero: Ajuste eléctrico (Deslizable, reclinable)": "SI",
+            "2da Fila: Asiento tipo banca, reclinable manualmente con descansabrazos (Plegado manual)": "SI",
+            "3ra Fila: 60/40 Reclinable y plegable manualmente": "SI",
+            "Timón forrado en cuero con ajuste eléctrico de altura y profundidad": "SI",
+            "Palanca forrada en cuero con modo manual": "SI",
+            "Lunas delanteras y traseras con apertura y cierre de un toque con anti-opresión": "SI",
+            "Desempañador trasero con temporizador": "SI",
+            "Espejo retrovisor interior con anti-deslumbrante automático y brújula": "SI",
+            "Espejos laterales al color de la carrocería con ajuste y plegado eléctrico": "SI",
+            "Espejos laterales con sincronización de reversa, memoria de posición y calefactables": "SI",
+            "Espejos laterales con luces de señalización de giro integradas": "SI",
+            "Toma corriente de 12 V": "3",
+            "Puerto USB para carga": "2",
+            "Limpiadores Frontales: variable, intermitente y sensible a la velocidad": "SI",
+            "Limpiador trasero intermitente": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Faros delanteros de LED con Nivelador Automático": "SI",
+            "Luces de conducción diurna de LED": "SI",
+            "Faros con sistema de encendido automático con retardo de salida": "SI",
+            "Neblineros Delanteros y Trasero de LED": "SI",
+            "Luces Traseras LED": "SI",
+            "Sunroof": "SI",
+            "Puerta trasera eléctrica con función \"Auto-Closure\"": "SI",
+            "Alerón trasero": "SI",
+            "Estribos laterales": "SI",
+            "Rieles de Techo": "SI",
+            "Manijas exteriores cromadas": "SI",
+            "Dispositivo de remolque (Incluye gancho)": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Llave Inteligente con botón de encendido de motor": "SI",
+            "Control de velocidad crucero (ASCD)": "SI",
+            "Timón con controles de (Audio + Control crucero+ Teléfono, + Navegar + Reconocmiento de voz)": "SI",
+            "Selector de Tracción SW (4L, 4H, Auto y Modo variable 4x4)": "SI",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Aire Acondicionado automático doble zona": "SI",
+            "Ducto de ventilación trasera": "SI",
+            "Monitor inteligente de visión 360° (I-AVM) con Detección de Objetos en Movimiento (MOD)": "SI",
+            "Sensores de Reversa": "SI",
+            "Sistema de audio con pantalla táctil de 12.3\" , BT con Apple Carplay, Android Auto y Navegador": "SI",
+            "Parlantes BOSE®": "13",
+            "Puertos USB (1 Tipo A y 1 Tipo C)": "SI",
+            "Cargador inalámbrico para teléfono": "SI"
+          },
+          "SEGURIDAD": {
+            "Cierre Centralizado de puertas con sensor de velocidad y sensor de apertura por accidente": "SI",
+            "Bolsas de aire frontales de doble etapa, laterales y de cortina": "SI",
+            "Cinturón de Seguridad de 3 Puntos (8 Asientos)": "SI",
+            "Sistema de anclaje para silla de niños (ISOFiX)": "SI",
+            "Inmovilizador y Alarma": "SI",
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Brake Assit (BA)": "SI",
+            "Control de estabilidad (VDC)": "SI",
+            "Freno Activo con Diferencial de Deslizamiento Limitado (B-LSD)": "SI",
+            "Control de Ascenso de Pendiente (HSA)": "SI",
+            "Control de Descenso de Pendientes (HDC)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI"
+          },
+          "COLOR EXTERIOR": {
+            "Plata": "K23",
+            "Gris Metálico": "KAD",
+            "Blanco": "QAC",
+            "Negro": "KH3"
+          },
+          "COLOR INTERIOR": {
+            "Negro": "V"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT-Patrol.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "X-TRAIL E-POWER",
+    "versiones": [
+      {
+        "nombre": "ADVANCE 3 Row AWD",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Motor eléctrico delantero": "150 kw",
+            "Motor eléctrico trasero": "100 kw",
+            "Potencia combinada (HP / rpm)": "205 HP @ 5,000 rpm",
+            "Torque combinado (NM / rpm)": "330 NM @ 3,505 rpm",
+            "Generador de energía": "Motor 1.5L Turbo",
+            "Combustible recomendado": "95 Octanos",
+            "Frenos (discos)": "Delanteros y traseros: Ventilados",
+            "Tipo de transmision": "Eléctrica e-Power",
+            "Tracción": "AWD e-Force",
+            "Llantas": "18\"",
+            "Neumaticos": "235/60 R18"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes": "2,705 mm",
+            "Largo": "4,645 mm",
+            "Ancho": "1,840 mm",
+            "Altura": "1,695 mm",
+            "Peso Neto (kg)": "1939",
+            "Peso Bruto (kg)": "2505",
+            "Capacidad de carga (kg)": "566",
+            "Filas de asientos": "3",
+            "Número de pasajeros": "7",
+            "Capacidad de maletero": "485L",
+            "Capacidad de tanque combustible": "55L"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Citurones de seguridad de 3 puntos": "SI",
+            "ABS + BA": "SI",
+            "ISO-FIX": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Camara de vision trasera": "SI",
+            "Sistema de monitoreo de presion de neumaticos (TPMS)": "SI"
+          },
+          "NISSAN INTELLIGEN MOBILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "e-Pedal STEP": "SI",
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevencion de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráco Cruzado trasero (CTA)": "SI",
+            "Monitor de vision periferica (AVM) + Detector de objetos en movimiento (MOD)": "NO"
+          },
+          "COMFORT INTERIOR": {
+            "Freno de mano Electrónico (E-PKB) con funcion \"Auto Hold\"": "SI",
+            "Ajuste asiento copiloto: Manual (Deslizable y reclinable)": "SI",
+            "Asientos traseros Abatibles 40/20/40 (segunda la)": "SI",
+            "Modos de manejo": "SI",
+            "Volante en cuero sintetico": "SI",
+            "Paddel Shifters": "SI",
+            "\"Boton de encendido y apagado de motor (Push Engine Start) ligado con la llave inteligente (I-KEY)\"": "SI",
+            "Espejo retrovisor interior antidestello automático": "SI",
+            "Puertos USB tipo A y C": "SI",
+            "Aire acondicionado automático de doble zona": "SI",
+            "Aire acondicionado automático de triple zona": "NO",
+            "Ajuste de asiento piloto: Manual (Deslizable, reclinable, altura, lumbar)": "SI",
+            "Ajustes de asiento piloto: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar)": "NO",
+            "Ajustes de asiento co-piloto: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar)": "NO",
+            "Asientos delanteros calefactables": "NO",
+            "Asientos en tela": "SI",
+            "Asientos en cuero sintetico": "NO",
+            "Iluminación de ambiente": "NO",
+            "Tacometro y Velocimetro Análogo con pantalla de 7\"": "SI",
+            "Tacometro y Velocimetro Digital con pantalla de 12.3\"": "NO",
+            "Pantalla \"Head Up\" (HUD)": "NO",
+            "Cargador inalámbrico para celular": "NO",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "NO",
+            "A-IVI ST3.1 con pantalla de 8\" + 6 Bocinas": "SI",
+            "A-IVI ST3.1 NAVI con pantalla 12.3\" + BOSE + 10 bocinas": "NO"
+          },
+          "EXTERIOR": {
+            "Spoiler trasero + luz de freno LED": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Vidrios traseros tintados": "SI",
+            "Faros delanteros LED con encendido automático + luces diurnas LED": "SI",
+            "Faros traseros LED + Direccional (LED)": "SI",
+            "Techo panoramico de cristal jo con cortina eléctrica": "SI",
+            "Limpia parabrisas Automático variable, intermitente y con sensor de velocidad": "NO",
+            "Kit de reparación de neumático": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "EXCLUSIVE 3 Row AWD",
+        "categorias": {
+          "ESPECIFICACIONES TÉCNICAS": {
+            "Motor eléctrico delantero": "150 kw",
+            "Motor eléctrico trasero": "100 kw",
+            "Potencia combinada (HP / rpm)": "205 HP @ 5,000 rpm",
+            "Torque combinado (NM / rpm)": "330 NM @ 3,505 rpm",
+            "Generador de energía": "Motor 1.5L Turbo",
+            "Combustible recomendado": "95 Octanos",
+            "Frenos (discos)": "Delanteros y traseros: Ventilados",
+            "Tipo de transmision": "Eléctrica e-Power",
+            "Tracción": "AWD e-Force",
+            "Llantas": "19\"",
+            "Neumaticos": "235/55 R19"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes": "2,705 mm",
+            "Largo": "4,645 mm",
+            "Ancho": "1,840 mm",
+            "Altura": "1,695 mm",
+            "Peso Neto (kg)": "1939",
+            "Peso Bruto (kg)": "2505",
+            "Capacidad de carga (kg)": "566",
+            "Filas de asientos": "3",
+            "Número de pasajeros": "7",
+            "Capacidad de maletero": "485L",
+            "Capacidad de tanque combustible": "55L"
+          },
+          "SEGURIDAD": {
+            "Airbags frontales conductor y pasajero (2)": "SI",
+            "Airbags laterales (2) y cortina (2)": "SI",
+            "Citurones de seguridad de 3 puntos": "SI",
+            "ABS + BA": "SI",
+            "ISO-FIX": "SI",
+            "Control dinámico vehicular (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "Control de Crucero Inteligente (ICC) y Ajuste de limite de velocidad (ASL)": "SI",
+            "Camara de vision trasera": "NO",
+            "Sistema de monitoreo de presion de neumaticos (TPMS)": "SI"
+          },
+          "NISSAN INTELLIGEN MOBILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "e-Pedal STEP": "SI",
+            "Alerta de abandono de carril (LDW)": "SI",
+            "Prevencion de cambio de carril (LDP)": "SI",
+            "Alerta de colisión predictiva (P-FCW)": "SI",
+            "Frenado de Emergencia Frontal (FEB) (Ciudad e Inter urbano)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráco Cruzado trasero (CTA)": "SI",
+            "Monitor de vision periferica (AVM) + Detector de objetos en movimiento (MOD)": "SI"
+          },
+          "COMFORT INTERIOR": {
+            "Freno de mano Electrónico (E-PKB) con funcion \"Auto Hold\"": "SI",
+            "Ajuste asiento copiloto: Manual (Deslizable y reclinable)": "SI",
+            "Asientos traseros Abatibles 40/20/40 (segunda la)": "SI",
+            "Modos de manejo": "SI",
+            "Volante en cuero sintetico": "SI",
+            "Paddel Shifters": "SI",
+            "\"Boton de encendido y apagado de motor (Push Engine Start) ligado con la llave inteligente (I-KEY)\"": "SI",
+            "Espejo retrovisor interior antidestello automático": "SI",
+            "Puertos USB tipo A y C": "SI",
+            "Aire acondicionado automático de doble zona": "NO",
+            "Aire acondicionado automático de triple zona": "SI",
+            "Ajuste de asiento piloto: Manual (Deslizable, reclinable, altura, lumbar)": "NO",
+            "Ajustes de asiento piloto: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar)": "SI",
+            "Ajustes de asiento co-piloto: Eléctrico (Deslizable, reclinable, altura, inclinación, lumbar)": "SI",
+            "Asientos delanteros calefactables": "SI",
+            "Asientos en tela": "NO",
+            "Asientos en cuero sintetico": "SI",
+            "Iluminación de ambiente": "SI",
+            "Tacometro y Velocimetro Análogo con pantalla de 7\"": "NO",
+            "Tacometro y Velocimetro Digital con pantalla de 12.3\"": "SI",
+            "Pantalla \"Head Up\" (HUD)": "SI",
+            "Cargador inalámbrico para celular": "SI",
+            "Apertura maletero eléctrico, cerrado automático y manos libres (Hands Free)": "SI",
+            "A-IVI ST3.1 con pantalla de 8\" + 6 Bocinas": "NO",
+            "A-IVI ST3.1 NAVI con pantalla 12.3\" + BOSE + 10 bocinas": "SI"
+          },
+          "EXTERIOR": {
+            "Spoiler trasero + luz de freno LED": "SI",
+            "Espejos retrovisores exteriores con ajuste eléctrico, plegables automáticos y calefactables": "SI",
+            "Vidrios traseros tintados": "SI",
+            "Faros delanteros LED con encendido automático + luces diurnas LED": "SI",
+            "Faros traseros LED + Direccional (LED)": "SI",
+            "Techo panoramico de cristal jo con cortina eléctrica": "SI",
+            "Limpia parabrisas Automático variable, intermitente y con sensor de velocidad": "SI",
+            "Kit de reparación de neumático": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "FT_X-TRAIL_E-POWER.pdf"
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "NEW FRONTIER",
+    "versiones": [
+      {
+        "nombre": "S 4x2 MT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "161 @ 3600",
+            "Torque (Kgf.m @ rpm)": "41 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "6MT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x2"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.803",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "206",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.855",
+            "Peso bruto vehicular (kg)": "2.990",
+            "Carga útil (kg)": "1.135"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "16\" Acero",
+            "Medida y Tipo de neumáticos": "205R16C - HT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "NO",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "SI",
+            "Timón forrado en cuero con ajuste de altura manual": "NO",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "NO"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Negra",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "SI",
+            "Parachoque trasero en color de la carrocería": "NO",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "SI",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "NO",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "SI",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "NO",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "Accesorio*",
+            "Apple Carplay & Android Auto": "NO",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "NO",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "NO",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "NO",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "Accesorio*"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "XE 4x2 MT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "161 @ 3600",
+            "Torque (Kgf.m @ rpm)": "41 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "6MT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x2"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.803",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "214",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.870",
+            "Peso bruto vehicular (kg)": "2.990",
+            "Carga útil (kg)": "1.120"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "17\" - Aleación",
+            "Medida y Tipo de neumáticos": "255/65R17 - AT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "SI",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "SI",
+            "Timón forrado en cuero con ajuste de altura manual": "NO",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "NO"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Cromada",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "NO",
+            "Parachoque trasero en color de la carrocería": "SI",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "SI",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "SI",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "SI",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "SI",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "NO",
+            "Apple Carplay & Android Auto": "SI",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "NO",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "NO",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "SI"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "S 4x4 MT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "161 @ 3600",
+            "Torque (Kgf.m @ rpm)": "41 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "6MT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x4"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.803",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "227",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.960",
+            "Peso bruto vehicular (kg)": "3.080",
+            "Carga útil (kg)": "1.120"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "17\" - Acero",
+            "Medida y Tipo de neumáticos": "255/65R17 - AT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "NO",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "SI",
+            "Timón forrado en cuero con ajuste de altura manual": "NO",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "SI"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Negra",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "SI",
+            "Parachoque trasero en color de la carrocería": "NO",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "SI",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "NO",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "SI",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "NO",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "Accesorio*",
+            "Apple Carplay & Android Auto": "NO",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "SI",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "Accesorio*"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "S 4x4 AT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "188 @ 3600",
+            "Torque (Kgf.m @ rpm)": "45.8 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "7AT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x4"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.803",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "227",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.950",
+            "Peso bruto vehicular (kg)": "3.080",
+            "Carga útil (kg)": "1.130"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "17\" - Acero",
+            "Medida y Tipo de neumáticos": "255/65R17 - AT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "NO",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "SI",
+            "Timón forrado en cuero con ajuste de altura manual": "NO",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "SI"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Negra",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "SI",
+            "Parachoque trasero en color de la carrocería": "NO",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "SI",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "NO",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "SI",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "NO",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "Accesorio*",
+            "Apple Carplay & Android Auto": "NO",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "SI",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "Accesorio*"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "XE 4x4 MT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "188 @ 3600",
+            "Torque (Kgf.m @ rpm)": "45.8 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "6MT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x4"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.822",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "227",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.960",
+            "Peso bruto vehicular (kg)": "3.080",
+            "Carga útil (kg)": "1.120"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "17\" - Aleación",
+            "Medida y Tipo de neumáticos": "255/65R17 - AT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "SI",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "NO",
+            "Timón forrado en cuero con ajuste de altura manual": "SI",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "SI"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Cromada",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "NO",
+            "Parachoque trasero en color de la carrocería": "SI",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "SI",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "NO",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "SI",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "NO",
+            "Apple Carplay & Android Auto": "SI",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "SI",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "SI"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "XE 4x4 AT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "188 @ 3600",
+            "Torque (Kgf.m @ rpm)": "45.8 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "7AT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x4"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.822",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "227",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "1.975",
+            "Peso bruto vehicular (kg)": "3.150",
+            "Carga útil (kg)": "1.175"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "17\" - Aleación",
+            "Medida y Tipo de neumáticos": "255/65R17 - AT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "SI",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "SI",
+            "Asientos de Cuero": "NO",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "NO",
+            "Asiento del conductor con ajuste de 6 posiciones": "SI",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "NO",
+            "Timón forrado en cuero con ajuste de altura manual": "SI",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "SI",
+            "Espejo retrovisor con antideslumbrante automático": "NO",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "SI"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "NO",
+            "Rieles en el techo": "NO",
+            "Estribos laterales": "NO",
+            "Parrilla Frontal": "Cromada",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "NO",
+            "Parachoque trasero en color de la carrocería": "SI",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "NO",
+            "Luces delanteras de Halógeno": "SI",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "NO",
+            "Luces diurnas de LED": "NO",
+            "Luz traseras de LED": "NO",
+            "Neblineros Frontales": "SI",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "Con sensor de lluvia",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "SI",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "NO",
+            "Apple Carplay & Android Auto": "SI",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "4",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "NO",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "SI",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI",
+            "Sensores de Retroceso": "NO",
+            "Cámara de Retroceso": "SI"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "NO",
+            "Frenado Inteligente de Emergencia (IEB)": "NO",
+            "Alerta Inteligente de Colisión Frontal IFCW": "NO",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "NO",
+            "Alerta de Mantenimiento de Carril (LDW)": "NO",
+            "Asistente de Luces Altas en Carretera (HBA)": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "LE 4x4 MT",
+        "categorias": {
+          "MOTOR": {
+            "Desplazamiento (L)": "2.5",
+            "Potencia (HP @ rpm)": "188 @ 3600",
+            "Torque (Kgf.m @ rpm)": "45.8 @ 2000",
+            "Combustible": "Diésel",
+            "Sistema de alimentación de combustible": "Common rail",
+            "Relación de compresión": "15:1"
+          },
+          "TRANSMISIÓN": {
+            "Tipo": "6MT"
+          },
+          "TRACCIÓN": {
+            "Tipo": "4x4"
+          },
+          "SUSPENSIÓN": {
+            "Delantera": "Doble Horquilla con barra estabilizadora",
+            "Trasera": "Multi-link con eje rígido con barra estabilizadora"
+          },
+          "FRENOS": {
+            "Delanteros / Traseros": "Disco Ventilado / Tambor"
+          },
+          "DIRECCIÓN": {
+            "Tipo": "Dirección Hidráulica"
+          },
+          "DIMENSIONES EXTERIORES": {
+            "Largo (mm)": "5.253",
+            "Ancho (mm)": "1.850",
+            "Alto (mm)": "1.857",
+            "Distancia entre ejes (mm)": "3.150",
+            "Trocha delantera / trasera (mm)": "1.550/1.550",
+            "Distancia al suelo (Al diferencial trasero) (mm)": "233",
+            "Tolva (Largo x Ancho x Alto ) (mm)": "1,521 x 1,559 x 502"
+          },
+          "PESO": {
+            "Peso neto vehicular (kg)": "2.000",
+            "Peso bruto vehicular (kg)": "3.080",
+            "Carga útil (kg)": "1.080"
+          },
+          "NEUMÁTICOS Y AROS": {
+            "Medida y Material de aros": "18\" - Aleación",
+            "Medida y Tipo de neumáticos": "255/60 R18 - HT"
+          },
+          "CAPACIDAD": {
+            "Capacidad de pasajeros": "5 (incluyendo conductor)",
+            "Capacidad de arrastre máxima (kg)": "3.500 (incluyendo remolque con freno)",
+            "Capacidad del tanque de combustible (L)/(gal)": "80 / 21.13"
+          },
+          "INTERIOR": {
+            "Aire acondicionado con ventilas delanteras y traseras": "SI",
+            "Aire acondicionado Automático": "SI",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asientos de Tela": "NO",
+            "Asientos de Cuero": "SI",
+            "Asiento del conductor eléctrico con ajuste de 8 posiciones": "SI",
+            "Asiento del conductor con ajuste de 6 posiciones": "NO",
+            "Ajustes del pasajero delantero con ajuste de 4 posiciones": "SI",
+            "Cierre centralizado de puertas con sensor de velocidad": "SI",
+            "Consola central con descansabrazos (con puerto USB-A y USB-C)": "SI",
+            "Tomacorrientes de 12V": "SI",
+            "Timón de uretano con ajuste de altura manual": "NO",
+            "Timón forrado en cuero con ajuste de altura manual": "SI",
+            "Vidrios eléctricos delanteros y traseros , \"One touch\" para el conductor": "SI",
+            "Espejo retrovisor con antideslumbrante manual": "NO",
+            "Espejo retrovisor con antideslumbrante automático": "SI",
+            "Selector Electrónico 4x4 (2H-4H-4L)": "SI"
+          },
+          "EXTERIOR": {
+            "Sistema Utility-Track": "SI",
+            "Rieles en el techo": "SI",
+            "Estribos laterales": "SI",
+            "Parrilla Frontal": "Cromada",
+            "Parachoque delantero de color de la carrocería": "SI",
+            "Parachoque trasero en color negro": "NO",
+            "Parachoque trasero en color de la carrocería": "SI",
+            "Espejos exteriores ajustables y abatibles manualmente, en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente y abatibles manualmente en color negro": "NO",
+            "Espejos exteriores ajustables eléctricamente con señal de giro color de la carrocería": "SI",
+            "Luces delanteras de Halógeno": "LED",
+            "Luces delanteras con encendido, apagado automático y Follow Me Home": "SI",
+            "Luces diurnas de LED": "SI",
+            "Luz traseras de LED": "SI",
+            "Neblineros Frontales": "LED",
+            "Limpiaparabrisas de 2 velocidades intermitente y variable": "Con sensor de lluvia",
+            "Desempañador trasero con temporizador": "SI",
+            "Protector de tolva espreado": "SI"
+          },
+          "CONFORT Y TECNOLOGÍA": {
+            "Sistema Multimedia Nissan Connect de 8\". AUX-USB-Bluetooth": "SI",
+            "Sistema de audio con pantalla táctil de 7\", AUX-USB-Bluetooth": "NO",
+            "Apple Carplay & Android Auto": "SI",
+            "Bluetooth con reconocimiento de voz": "SI",
+            "Número de parlantes": "6",
+            "Asistente de Conducción Digital (TFT) de 7\"": "SI",
+            "Función de apertura y cierre remoto en llave": "SI",
+            "Llave inteligente (iKey) con Botón de encendido": "SI",
+            "Control de velocidad crucero": "SI",
+            "Timón con control de Audio / Teléfono / Control de Velocidad Crucero": "SI"
+          },
+          "SEGURIDAD PASIVA Y ACTIVA": {
+            "Sistema Antibloqueo de Frenos (ABS)": "SI",
+            "Distribución Electrónica de Frenado (EBD)": "SI",
+            "Asistente de Frenado (BA)": "SI",
+            "6 Bolsas de aire (Frontales, Laterales y de cortina )": "SI",
+            "Cinturones se seguridad de 3 puntos en todos los asientos": "SI",
+            "Alerta sonora de cinturón de seguridad para conductor / pasajero / asiento trasero": "SI",
+            "Sistema de anclaje para silla de niños (ISOFIX)": "SI",
+            "Inmovilizador y alarma antirrobo": "SI",
+            "Control de estabilidad (VDC) con Control de trazo": "SI",
+            "Asistente de Ascenso de Pendientes (HSA)": "SI",
+            "Control de Descenso en Pendientes (HDC)": "SI",
+            "Asistente de Estabilidad del remolque (TSA)": "SI",
+            "Diferencial de deslizamiento limitado (B-LSD)": "SI",
+            "Bloqueo de Diferencial Trasero": "SI",
+            "Sensores de Retroceso": "SI",
+            "Cámara de Retroceso": "NO"
+          },
+          "NISSAN INTELLIGENT MOBILITY": {
+            "Monitor Inteligente de Visión 360° (I-AVM)": "SI",
+            "Frenado Inteligente de Emergencia (IEB)": "SI",
+            "Alerta Inteligente de Colisión Frontal IFCW": "SI",
+            "Alerta Inteligente de Atención al Conductor (I-DA)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta de Tráfico Cruzado Trasero (RCTA)": "SI",
+            "Alerta de Mantenimiento de Carril (LDW)": "SI",
+            "Asistente de Luces Altas en Carretera (HBA)": "SI"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "New Versa MY24",
+    "versiones": [
+      {
+        "nombre": "Sense MT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Tipo de motor": "HR16D",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Secuencial Multipunto",
+            "Cilindrada": "1.6L",
+            "Potencia (HP/rpm)": "118 / 6,300",
+            "Torque máximo (kgm / rpm)": "15.2 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "MT 5 velocidades",
+            "Tracción": "Delantera",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Tambores",
+            "Suspensión delantera": "Mc Pherson con barra estabilizadora",
+            "Suspensión trasera": "Eje de torsión rígido",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.620",
+            "Largo (mm)": "4.495",
+            "Ancho (mm)": "1.740",
+            "Alto (mm)": "1.465",
+            "Medida de neumáticos": "195/65 R15",
+            "Peso bruto vehicular (kg)": "1.532",
+            "Peso neto (kg)": "1.092",
+            "Carga útil (kg)": "440",
+            "Capacidad de la maletera": "466",
+            "Capacidad del tanque (gal)/(l)": "10.8 gal / 41L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD",
+            "Control dinámico de estabilidad (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (frontales, laterales y de cortina )": "SI",
+            "Sensores de retroceso": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX": "SI",
+            "Triángulo de seguridad": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Monitor de visión periférica 360° (AVM) + detector de objetos en movimiento (MOD)": "NO",
+            "Frenado inteligente de emergencia (FEB)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de punto ciego (BSW)": "NO",
+            "Alerta de traco cruzado (CTA)": "NO",
+            "Alerta inteligente de fatiga(DAA)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente iKey": "SI",
+            "Botón de encendido (engine start type)": "SI",
+            "Volante con controles de audio y velocidad crucero": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable en altura": "SI",
+            "Apoya brazos para el piloto": "NO",
+            "Consola Central": "NO",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda la abatible 60:40": "NO",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Elavalunas eléctricos (piloto One touch)": "SI",
+            "Sistema de audio con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "SI",
+            "Sistema de audio A-IVI con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Sistema de audio A-IVI con pantalla táctil a color de 8\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "USB x3": "SI",
+            "Parlantes": "4",
+            "Luz de salón": "SI",
+            "Pantalla con computadora de manejo a bordo": "3.5\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Vicera con espejo de vanidad": "SI",
+            "Contacto de 12V": "SI",
+            "Cargador Inalámbrico": "NO"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "15'' Acero",
+            "Neumático temporal de repuesto": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores ajuste eléctrico": "SI",
+            "Espejos exteriores del color de la carrocería": "NO",
+            "Espejos exteriores con direccional": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros automáticos": "NO",
+            "Faros neblineros": "NO",
+            "Limpiaparabrisas intermitentes con velocidad variable": "SI",
+            "Apertura y cierre a distancia de puertas": "SI",
+            "Apertura a distancia de maletera": "SI",
+            "Alarma con inmobilizador": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Antena de radio en el techo": "Tipo Normal",
+            "Tercera luz de freno": "SI",
+            "Spoiler Trasero": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "Sense CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Tipo de motor": "HR16D",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Secuencial Multipunto",
+            "Cilindrada": "1.6L",
+            "Potencia (HP/rpm)": "118 / 6,300",
+            "Torque máximo (kgm / rpm)": "15.2 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "Automático CVT",
+            "Tracción": "Delantera",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Tambores",
+            "Suspensión delantera": "Mc Pherson con barra estabilizadora",
+            "Suspensión trasera": "Eje de torsión rígido",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.620",
+            "Largo (mm)": "4.495",
+            "Ancho (mm)": "1.740",
+            "Alto (mm)": "1.465",
+            "Medida de neumáticos": "195/65 R15",
+            "Peso bruto vehicular (kg)": "1.644",
+            "Peso neto (kg)": "1.115",
+            "Carga útil (kg)": "529",
+            "Capacidad de la maletera": "466",
+            "Capacidad del tanque (gal)/(l)": "10.8 gal / 41L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD",
+            "Control dinámico de estabilidad (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (frontales, laterales y de cortina )": "SI",
+            "Sensores de retroceso": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX": "SI",
+            "Triángulo de seguridad": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Monitor de visión periférica 360° (AVM) + detector de objetos en movimiento (MOD)": "NO",
+            "Frenado inteligente de emergencia (FEB)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de punto ciego (BSW)": "NO",
+            "Alerta de traco cruzado (CTA)": "NO",
+            "Alerta inteligente de fatiga(DAA)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente iKey": "SI",
+            "Botón de encendido (engine start type)": "SI",
+            "Volante con controles de audio y velocidad crucero": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable en altura": "SI",
+            "Apoya brazos para el piloto": "SI",
+            "Consola Central": "NO",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda la abatible 60:40": "NO",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Elavalunas eléctricos (piloto One touch)": "SI",
+            "Sistema de audio con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "SI",
+            "Sistema de audio A-IVI con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Sistema de audio A-IVI con pantalla táctil a color de 8\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "USB x3": "SI",
+            "Parlantes": "4",
+            "Luz de salón": "SI",
+            "Pantalla con computadora de manejo a bordo": "3.5\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Vicera con espejo de vanidad": "SI",
+            "Contacto de 12V": "SI",
+            "Cargador Inalámbrico": "NO"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "15'' Acero",
+            "Neumático temporal de repuesto": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores ajuste eléctrico": "SI",
+            "Espejos exteriores del color de la carrocería": "NO",
+            "Espejos exteriores con direccional": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros automáticos": "NO",
+            "Faros neblineros": "NO",
+            "Limpiaparabrisas intermitentes con velocidad variable": "SI",
+            "Apertura y cierre a distancia de puertas": "SI",
+            "Apertura a distancia de maletera": "SI",
+            "Alarma con inmobilizador": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Antena de radio en el techo": "Tipo Normal",
+            "Tercera luz de freno": "SI",
+            "Spoiler Trasero": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "Advance MT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Tipo de motor": "HR16D",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Secuencial Multipunto",
+            "Cilindrada": "1.6L",
+            "Potencia (HP/rpm)": "118 / 6,300",
+            "Torque máximo (kgm / rpm)": "15.2 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "MT 5 velocidades",
+            "Tracción": "Delantera",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Tambores",
+            "Suspensión delantera": "Mc Pherson con barra estabilizadora",
+            "Suspensión trasera": "Eje de torsión rígido",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.620",
+            "Largo (mm)": "4.495",
+            "Ancho (mm)": "1.740",
+            "Alto (mm)": "1.465",
+            "Medida de neumáticos": "205/55 R16",
+            "Peso bruto vehicular (kg)": "1.532",
+            "Peso neto (kg)": "1.105",
+            "Carga útil (kg)": "427",
+            "Capacidad de la maletera": "482",
+            "Capacidad del tanque (gal)/(l)": "10.8 gal / 41L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD",
+            "Control dinámico de estabilidad (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (frontales, laterales y de cortina )": "SI",
+            "Sensores de retroceso": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX": "SI",
+            "Triángulo de seguridad": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Monitor de visión periférica 360° (AVM) + detector de objetos en movimiento (MOD)": "SI",
+            "Frenado inteligente de emergencia (FEB)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de punto ciego (BSW)": "NO",
+            "Alerta de traco cruzado (CTA)": "NO",
+            "Alerta inteligente de fatiga(DAA)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente iKey": "SI",
+            "Botón de encendido (engine start type)": "SI",
+            "Volante con controles de audio y velocidad crucero": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable en altura": "SI",
+            "Apoya brazos para el piloto": "NO",
+            "Consola Central": "NO",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda la abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Elavalunas eléctricos (piloto One touch)": "SI",
+            "Sistema de audio con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Sistema de audio A-IVI con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "SI",
+            "Sistema de audio A-IVI con pantalla táctil a color de 8\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "USB x3": "SI",
+            "Parlantes": "4",
+            "Luz de salón": "SI",
+            "Pantalla con computadora de manejo a bordo": "7\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Vicera con espejo de vanidad": "SI",
+            "Contacto de 12V": "SI",
+            "Cargador Inalámbrico": "NO"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "16''",
+            "Neumático temporal de repuesto": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores ajuste eléctrico": "SI",
+            "Espejos exteriores del color de la carrocería": "SI",
+            "Espejos exteriores con direccional": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros automáticos": "SI",
+            "Faros neblineros": "SI",
+            "Limpiaparabrisas intermitentes con velocidad variable": "SI",
+            "Apertura y cierre a distancia de puertas": "SI",
+            "Apertura a distancia de maletera": "SI",
+            "Alarma con inmobilizador": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Antena de radio en el techo": "Tipo Normal",
+            "Tercera luz de freno": "SI",
+            "Spoiler Trasero": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "Advance CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Tipo de motor": "HR16D",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Secuencial Multipunto",
+            "Cilindrada": "1.6L",
+            "Potencia (HP/rpm)": "118 / 6,300",
+            "Torque máximo (kgm / rpm)": "15.2 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "Automático CVT",
+            "Tracción": "Delantera",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Tambores",
+            "Suspensión delantera": "Mc Pherson con barra estabilizadora",
+            "Suspensión trasera": "Eje de torsión rígido",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.620",
+            "Largo (mm)": "4.495",
+            "Ancho (mm)": "1.740",
+            "Alto (mm)": "1.465",
+            "Medida de neumáticos": "205/55 R16",
+            "Peso bruto vehicular (kg)": "1.644",
+            "Peso neto (kg)": "1.131",
+            "Carga útil (kg)": "513",
+            "Capacidad de la maletera": "482",
+            "Capacidad del tanque (gal)/(l)": "10.8 gal / 41L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD",
+            "Control dinámico de estabilidad (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (frontales, laterales y de cortina )": "SI",
+            "Sensores de retroceso": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX": "SI",
+            "Triángulo de seguridad": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Monitor de visión periférica 360° (AVM) + detector de objetos en movimiento (MOD)": "SI",
+            "Frenado inteligente de emergencia (FEB)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de punto ciego (BSW)": "NO",
+            "Alerta de traco cruzado (CTA)": "NO",
+            "Alerta inteligente de fatiga(DAA)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente iKey": "SI",
+            "Botón de encendido (engine start type)": "SI",
+            "Volante con controles de audio y velocidad crucero": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable en altura": "SI",
+            "Apoya brazos para el piloto": "NO",
+            "Consola Central": "SI",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda la abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Elavalunas eléctricos (piloto One touch)": "SI",
+            "Sistema de audio con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Sistema de audio A-IVI con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "SI",
+            "Sistema de audio A-IVI con pantalla táctil a color de 8\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "USB x3": "SI",
+            "Parlantes": "4",
+            "Luz de salón": "SI",
+            "Pantalla con computadora de manejo a bordo": "7\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Vicera con espejo de vanidad": "SI",
+            "Contacto de 12V": "SI",
+            "Cargador Inalámbrico": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "16''",
+            "Neumático temporal de repuesto": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores ajuste eléctrico": "SI",
+            "Espejos exteriores del color de la carrocería": "SI",
+            "Espejos exteriores con direccional": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros automáticos": "SI",
+            "Faros neblineros": "SI",
+            "Limpiaparabrisas intermitentes con velocidad variable": "SI",
+            "Apertura y cierre a distancia de puertas": "SI",
+            "Apertura a distancia de maletera": "SI",
+            "Alarma con inmobilizador": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Antena de radio en el techo": "Tipo Normal",
+            "Tercera luz de freno": "SI",
+            "Spoiler Trasero": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "SR CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Tipo de motor": "HR16D",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Secuencial Multipunto",
+            "Cilindrada": "1.6L",
+            "Potencia (HP/rpm)": "118 / 6,300",
+            "Torque máximo (kgm / rpm)": "15.2 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "Automático CVT",
+            "Tracción": "Delantera",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Tambores",
+            "Suspensión delantera": "Mc Pherson con barra estabilizadora",
+            "Suspensión trasera": "Eje de torsión rígido",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.620",
+            "Largo (mm)": "4.495",
+            "Ancho (mm)": "1.740",
+            "Alto (mm)": "1.465",
+            "Medida de neumáticos": "205/55 R16",
+            "Peso bruto vehicular (kg)": "1.644",
+            "Peso neto (kg)": "1.131",
+            "Carga útil (kg)": "513",
+            "Capacidad de la maletera": "482",
+            "Capacidad del tanque (gal)/(l)": "10.8 gal / 41L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD",
+            "Control dinámico de estabilidad (VDC)": "SI",
+            "Asistente de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (frontales, laterales y de cortina )": "SI",
+            "Sensores de retroceso": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX": "SI",
+            "Triángulo de seguridad": "SI"
+          },
+          "NISSAN INTELLIGEN MOVILITY (ASISTENCIAS AVANZADAS A LA CONDUCCIÓN)": {
+            "Monitor de visión periférica 360° (AVM) + detector de objetos en movimiento (MOD)": "SI",
+            "Frenado inteligente de emergencia (FEB)": "SI",
+            "Alerta de colisión frontal (FCW)": "SI",
+            "Alerta de punto ciego (BSW)": "NO",
+            "Alerta de traco cruzado (CTA)": "NO",
+            "Alerta inteligente de fatiga(DAA)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente iKey": "SI",
+            "Botón de encendido (engine start type)": "SI",
+            "Volante con controles de audio y velocidad crucero": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable en altura": "SI",
+            "Apoya brazos para el piloto": "NO",
+            "Consola Central": "SI",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda la abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante manual": "SI",
+            "Elavalunas eléctricos (piloto One touch)": "SI",
+            "Sistema de audio con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Sistema de audio A-IVI con pantalla táctil a color de 7\" y funciones AM/FM/MP3/AUX/USB": "SI",
+            "Sistema de audio A-IVI con pantalla táctil a color de 8\" y funciones AM/FM/MP3/AUX/USB": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "USB x3": "SI",
+            "Parlantes": "4",
+            "Luz de salón": "SI",
+            "Pantalla con computadora de manejo a bordo": "7\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Vicera con espejo de vanidad": "SI",
+            "Contacto de 12V": "SI",
+            "Cargador Inalámbrico": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "16''",
+            "Neumático temporal de repuesto": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores ajuste eléctrico": "SI",
+            "Espejos exteriores del color de la carrocería": "NO",
+            "Espejos exteriores con direccional": "SI",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros automáticos": "SI",
+            "Faros neblineros": "SI",
+            "Limpiaparabrisas intermitentes con velocidad variable": "SI",
+            "Apertura y cierre a distancia de puertas": "SI",
+            "Apertura a distancia de maletera": "SI",
+            "Alarma con inmobilizador": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Antena de radio en el techo": "Tipo Normal",
+            "Tercera luz de freno": "SI",
+            "Spoiler Trasero": "SI"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "marca": "NISSAN",
+    "modelo": "SENTRA MY23",
+    "versiones": [
+      {
+        "nombre": "SENSE MT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "MR20DD",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Directa",
+            "Cilindrada (l)": "2,0",
+            "Potencia (hp / rpm)": "145 / 6,000",
+            "Torque máximo (kg m / rpm)": "20.1 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "MT 6 velocidades",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Discos",
+            "Suspensión delantera": "MacPhearson",
+            "Suspensión trasera": "Multi-link",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.710",
+            "Largo / Ancho (mm)": "4,640 / 1,815",
+            "Alto (mm)": "1,455",
+            "Medida de neumáticos": "205 / 60 R16",
+            "Peso bruto vehicular (kg)": "1,775",
+            "Peso en vacío (kg)": "1,320",
+            "Capacidad de la maletera (l)": "466",
+            "Capacidad del tanque": "12.4 gal / 47L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD, BA",
+            "Control dinámico de estabilidad (VDC) y Control de Tracción (TCS)": "SI",
+            "Asistento de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (Frontales, Laterales y de Cortina )": "SI",
+            "Sensores de estacionamiento delanteros y traseros": "SI",
+            "Cámara de retroceso": "SI",
+            "Cámara 360° con detector de objetos moviles (Intelligent Around View Monitor)": "NO",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alerta de conexión de cinturones de seguridad traseros": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX & TETHER": "SI",
+            "Frenado Inteligente de Emergencia con detección de peatones": "NO",
+            "Alerta inteligente de colisión frontal": "NO",
+            "Alerta Inteligente de Fatiga (DAA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta trasera de Tráfico Cruzado (RCTA)": "NO",
+            "Alerta de mantenimiento de Carril (LDW) con volante háptico": "NO",
+            "Corrección inteligente de carril autónoma (LDP)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente (iKey) / Botón de encendido": "SI",
+            "Control de apertura de puertas y maletera en iKey": "SI",
+            "Botón de encendido": "SI",
+            "Volante deportivo con Paddle Shift": "NO",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Volante y palanca de cambios forrados en cuero": "NO",
+            "Modo de conducción ECO": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable": "Manual",
+            "Ajuste lumbar piloto": "NO",
+            "Calefacción de asientos delanteros": "NO",
+            "Apoya brazos delantero": "SI",
+            "Bolsillo trasero en asiento copiloto": "NO",
+            "Segunda fila abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante": "Manual",
+            "Elevalunas eléctricos (función One touch para piloto)": "SI",
+            "Sistema de audio con pantalla táctil a color de 8\" y funciones AM/FM/AUX/USB/Bluetooth": "SI",
+            "Sistema de sonido Premium BOSE®": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Parlantes": "6",
+            "Puertos USB": "x3",
+            "Computadora de viaje a bordo con pantalla": "4.2\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Tapasol": "Con espejo de vanidad",
+            "Contacto de 12V": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "SI",
+            "Neumático temporal de repuesto (T125/70D16 96M)": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores eléctricos del color de la carrocería": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Espejos exteriores con luz direccional integrada": "NO",
+            "Sunroof": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros con encendido automático (High Beam Assist)": "NO",
+            "Faros neblineros delanteros": "Halógenos",
+            "Limpiaparabrisas intermitentes con velocidad variable y sensible a la velocidad": "SI",
+            "Kit estético SR: Parrilla deportiva, Tubo de escape visible, Faldones laterales deportivos, Umbrales iluminados, Spoiler trasero.": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "SENSE CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "MR20DD",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Directa",
+            "Cilindrada (l)": "2,0",
+            "Potencia (hp / rpm)": "145 / 6,000",
+            "Torque máximo (kg m / rpm)": "20.1 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "Automático CVT",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Discos",
+            "Suspensión delantera": "MacPhearson",
+            "Suspensión trasera": "Multi-link",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.710",
+            "Largo / Ancho (mm)": "4,640 / 1,815",
+            "Alto (mm)": "1,455",
+            "Medida de neumáticos": "205 / 60 R16",
+            "Peso bruto vehicular (kg)": "1,815",
+            "Peso en vacío (kg)": "1,350",
+            "Capacidad de la maletera (l)": "466",
+            "Capacidad del tanque": "12.4 gal / 47L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD, BA",
+            "Control dinámico de estabilidad (VDC) y Control de Tracción (TCS)": "SI",
+            "Asistento de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (Frontales, Laterales y de Cortina )": "SI",
+            "Sensores de estacionamiento delanteros y traseros": "SI",
+            "Cámara de retroceso": "SI",
+            "Cámara 360° con detector de objetos moviles (Intelligent Around View Monitor)": "NO",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alerta de conexión de cinturones de seguridad traseros": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX & TETHER": "SI",
+            "Frenado Inteligente de Emergencia con detección de peatones": "NO",
+            "Alerta inteligente de colisión frontal": "NO",
+            "Alerta Inteligente de Fatiga (DAA)": "NO",
+            "Alerta de Punto Ciego (BSW)": "NO",
+            "Alerta trasera de Tráfico Cruzado (RCTA)": "NO",
+            "Alerta de mantenimiento de Carril (LDW) con volante háptico": "NO",
+            "Corrección inteligente de carril autónoma (LDP)": "NO"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente (iKey) / Botón de encendido": "SI",
+            "Control de apertura de puertas y maletera en iKey": "SI",
+            "Botón de encendido": "SI",
+            "Volante deportivo con Paddle Shift": "NO",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Volante y palanca de cambios forrados en cuero": "NO",
+            "Modo de conducción ECO": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable": "Manual",
+            "Ajuste lumbar piloto": "NO",
+            "Calefacción de asientos delanteros": "NO",
+            "Apoya brazos delantero": "SI",
+            "Bolsillo trasero en asiento copiloto": "NO",
+            "Segunda fila abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante": "Manual",
+            "Elevalunas eléctricos (función One touch para piloto)": "SI",
+            "Sistema de audio con pantalla táctil a color de 8\" y funciones AM/FM/AUX/USB/Bluetooth": "SI",
+            "Sistema de sonido Premium BOSE®": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Parlantes": "6",
+            "Puertos USB": "x3",
+            "Computadora de viaje a bordo con pantalla": "4.2\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Tapasol": "Con espejo de vanidad",
+            "Contacto de 12V": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "SI",
+            "Neumático temporal de repuesto (T125/70D16 96M)": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores eléctricos del color de la carrocería": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Espejos exteriores con luz direccional integrada": "NO",
+            "Sunroof": "NO",
+            "Faros delanteros": "Halógenos",
+            "Faros delanteros con encendido automático (High Beam Assist)": "NO",
+            "Faros neblineros delanteros": "Halógenos",
+            "Limpiaparabrisas intermitentes con velocidad variable y sensible a la velocidad": "SI",
+            "Kit estético SR: Parrilla deportiva, Tubo de escape visible, Faldones laterales deportivos, Umbrales iluminados, Spoiler trasero.": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "ADVANCE MT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "MR20DD",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Directa",
+            "Cilindrada (l)": "2,0",
+            "Potencia (hp / rpm)": "145 / 6,000",
+            "Torque máximo (kg m / rpm)": "20.1 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "MT 6 velocidades",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Discos",
+            "Suspensión delantera": "MacPhearson",
+            "Suspensión trasera": "Multi-link",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.710",
+            "Largo / Ancho (mm)": "4,640 / 1,815",
+            "Alto (mm)": "1,455",
+            "Medida de neumáticos": "205 / 60 R16",
+            "Peso bruto vehicular (kg)": "1,775",
+            "Peso en vacío (kg)": "1,339",
+            "Capacidad de la maletera (l)": "466",
+            "Capacidad del tanque": "12.4 gal / 47L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD, BA",
+            "Control dinámico de estabilidad (VDC) y Control de Tracción (TCS)": "SI",
+            "Asistento de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (Frontales, Laterales y de Cortina )": "SI",
+            "Sensores de estacionamiento delanteros y traseros": "SI",
+            "Cámara de retroceso": "NO",
+            "Cámara 360° con detector de objetos moviles (Intelligent Around View Monitor)": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alerta de conexión de cinturones de seguridad traseros": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX & TETHER": "SI",
+            "Frenado Inteligente de Emergencia con detección de peatones": "SI",
+            "Alerta inteligente de colisión frontal": "SI",
+            "Alerta Inteligente de Fatiga (DAA)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta trasera de Tráfico Cruzado (RCTA)": "SI",
+            "Alerta de mantenimiento de Carril (LDW) con volante háptico": "SI",
+            "Corrección inteligente de carril autónoma (LDP)": "SI"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente (iKey) / Botón de encendido": "SI",
+            "Control de apertura de puertas y maletera en iKey": "SI",
+            "Botón de encendido": "SI",
+            "Volante deportivo con Paddle Shift": "NO",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Volante y palanca de cambios forrados en cuero": "SI",
+            "Modo de conducción ECO": "SI",
+            "Aire acondicionado": "Manual",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable": "Manual",
+            "Ajuste lumbar piloto": "NO",
+            "Calefacción de asientos delanteros": "NO",
+            "Apoya brazos delantero": "SI",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda fila abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Tela",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante": "Manual",
+            "Elevalunas eléctricos (función One touch para piloto)": "SI",
+            "Sistema de audio con pantalla táctil a color de 8\" y funciones AM/FM/AUX/USB/Bluetooth": "SI",
+            "Sistema de sonido Premium BOSE®": "NO",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Parlantes": "6",
+            "Puertos USB": "x3",
+            "Computadora de viaje a bordo con pantalla": "4.2\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Tapasol": "Con espejo de vanidad iluminado",
+            "Contacto de 12V": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "SI",
+            "Neumático temporal de repuesto (T125/70D16 96M)": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores eléctricos del color de la carrocería": "SI",
+            "Parachoques color de la carrocería": "SI",
+            "Espejos exteriores con luz direccional integrada": "SI",
+            "Sunroof": "NO",
+            "Faros delanteros": "LED",
+            "Faros delanteros con encendido automático (High Beam Assist)": "SI",
+            "Faros neblineros delanteros": "LED",
+            "Limpiaparabrisas intermitentes con velocidad variable y sensible a la velocidad": "SI",
+            "Kit estético SR: Parrilla deportiva, Tubo de escape visible, Faldones laterales deportivos, Umbrales iluminados, Spoiler trasero.": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "SR CVT",
+        "categorias": {
+          "CARACTERÍSTICAS TÉCNICAS": {
+            "Motor": "MR20DD",
+            "Disposición de cilindros": "4 Cilindros en línea, 16 Válvulas",
+            "Alimentación": "Inyección Directa",
+            "Cilindrada (l)": "2,0",
+            "Potencia (hp / rpm)": "145 / 6,000",
+            "Torque máximo (kg m / rpm)": "20.1 / 4,000",
+            "Tipo de dirección": "Eléctricamente Asistida",
+            "Transmisión": "Automático CVT",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Discos",
+            "Suspensión delantera": "MacPhearson",
+            "Suspensión trasera": "Multi-link",
+            "Combustible (tipo)": "Gasolina"
+          },
+          "DIMENSIONES": {
+            "Distancia entre ejes (batalla) (mm)": "2.710",
+            "Largo / Ancho (mm)": "4,640 / 1,815",
+            "Alto (mm)": "1,460",
+            "Medida de neumáticos": "215 / 45 R18",
+            "Peso bruto vehicular (kg)": "1,815",
+            "Peso en vacío (kg)": "1,386",
+            "Capacidad de la maletera (l)": "466",
+            "Capacidad del tanque": "12.4 gal / 47L"
+          },
+          "SEGURIDAD": {
+            "Sistema de frenos": "Sistema de frenos ABS, EBD, BA",
+            "Control dinámico de estabilidad (VDC) y Control de Tracción (TCS)": "SI",
+            "Asistento de ascenso en pendientes (HSA)": "SI",
+            "6 Airbags (Frontales, Laterales y de Cortina )": "SI",
+            "Sensores de estacionamiento delanteros y traseros": "SI",
+            "Cámara de retroceso": "NO",
+            "Cámara 360° con detector de objetos moviles (Intelligent Around View Monitor)": "SI",
+            "Cinturones de seguridad de 3 puntos (x5)": "SI",
+            "Alerta de conexión de cinturones de seguridad traseros": "SI",
+            "Alarma antirobo con inmobilizador": "SI",
+            "Anclaje para silla de niños ISOFIX & TETHER": "SI",
+            "Frenado Inteligente de Emergencia con detección de peatones": "SI",
+            "Alerta inteligente de colisión frontal": "SI",
+            "Alerta Inteligente de Fatiga (DAA)": "SI",
+            "Alerta de Punto Ciego (BSW)": "SI",
+            "Alerta trasera de Tráfico Cruzado (RCTA)": "SI",
+            "Alerta de mantenimiento de Carril (LDW) con volante háptico": "SI",
+            "Corrección inteligente de carril autónoma (LDP)": "SI"
+          },
+          "EQUIPO INTERIOR": {
+            "Control de velocidad crucero / Limitador de velocidad": "SI",
+            "Llave inteligente (iKey) / Botón de encendido": "SI",
+            "Control de apertura de puertas y maletera en iKey": "SI",
+            "Botón de encendido": "SI",
+            "Volante deportivo con Paddle Shift": "SI",
+            "Volante con ajuste de altura y profundidad": "SI",
+            "Volante y palanca de cambios forrados en cuero": "SI",
+            "Modo de conducción ECO": "SI",
+            "Aire acondicionado": "Automático Bi-zona",
+            "Asientos delanteros tipo butaca": "SI",
+            "Asiento piloto regulable": "Eléctrico",
+            "Ajuste lumbar piloto": "SI",
+            "Calefacción de asientos delanteros": "SI",
+            "Apoya brazos delantero": "SI",
+            "Bolsillo trasero en asiento copiloto": "SI",
+            "Segunda fila abatible 60:40": "SI",
+            "Apoyacabezas delanteros / traseros": "SI",
+            "Tapizado de asientos": "Cuero",
+            "Maletera con iluminación": "SI",
+            "Espejo interior antideslumbrante": "Eléctrico",
+            "Elevalunas eléctricos (función One touch para piloto)": "SI",
+            "Sistema de audio con pantalla táctil a color de 8\" y funciones AM/FM/AUX/USB/Bluetooth": "SI",
+            "Sistema de sonido Premium BOSE®": "SI",
+            "Conectividad Apple Carplay & Android Auto": "SI",
+            "Parlantes": "8",
+            "Puertos USB": "x3",
+            "Computadora de viaje a bordo con pantalla": "7\"",
+            "Tapa de combustible con apertura remota": "SI",
+            "Tapasol": "Con espejo de vanidad iluminado",
+            "Contacto de 12V": "SI"
+          },
+          "EQUIPO EXTERIOR": {
+            "Aros de aleación": "SI",
+            "Neumático temporal de repuesto (T125/70D16 96M)": "SI",
+            "Espejos exteriores abatibles manuales": "SI",
+            "Espejos exteriores eléctricos del color de la carrocería": "NO",
+            "Parachoques color de la carrocería": "SI",
+            "Espejos exteriores con luz direccional integrada": "Calefactable",
+            "Sunroof": "SI",
+            "Faros delanteros": "LED",
+            "Faros delanteros con encendido automático (High Beam Assist)": "SI",
+            "Faros neblineros delanteros": "LED",
+            "Limpiaparabrisas intermitentes con velocidad variable y sensible a la velocidad": "SI",
+            "Kit estético SR: Parrilla deportiva, Tubo de escape visible, Faldones laterales deportivos, Umbrales iluminados, Spoiler trasero.": "SI"
+          }
+        }
+      }
+    ]
+  }
+]

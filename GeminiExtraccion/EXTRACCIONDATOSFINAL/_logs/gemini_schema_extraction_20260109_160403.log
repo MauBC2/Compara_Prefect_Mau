@@ -1,0 +1,40 @@
+2026-01-09 16:04:04,413 | INFO | [chery] Procesando modelo: ARRIZO 5 PRO
+2026-01-09 16:04:04,414 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:04:52,667 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 16:04:52,670 | INFO | [chery] OK 48.26s
+2026-01-09 16:04:52,670 | INFO | [chery] Procesando modelo: NEW TIGGO 4
+2026-01-09 16:04:52,671 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 16:04:57,938 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-01-09 16:04:57,951 | ERROR | Traceback (most recent call last):
+  File "d:\EuroMotors\GeminiPDF\vertexExtraerDatosJSONV4_p2.py", line 168, in llamar_gemini
+    response = client.models.generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 5230, in generate_content
+    response = self._generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 4012, in _generate_content
+    response = self._api_client.request(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1388, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1224, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1201, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 121, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 146, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+

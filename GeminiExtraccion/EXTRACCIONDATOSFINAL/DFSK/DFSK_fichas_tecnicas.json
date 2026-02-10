@@ -1,0 +1,1171 @@
+[
+  {
+    "marca": "DFSK",
+    "modelo": "Glory 500",
+    "versiones": [
+      {
+        "nombre": "1.5 MT Comfort (M1)",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4385 / 1850 / 1645",
+            "Distancia entre ejes (mm)": "2655",
+            "Radio mínimo de giro (m)": "5.65",
+            "Distancia mínima al suelo (mm)": "215",
+            "Trocha delantera / posterior": "1580 / 1582",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "205 / 65R16",
+            "Máxima capacidad de maletera (L)": "318"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15A",
+            "Cilindrada (cc.)": "1498",
+            "Número de cilindros": "4",
+            "Válvulas": "16, DOHC DVVT",
+            "Tracción": "Delantera",
+            "Tipo de alimentación": "Inyección Electrónica",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "85KW / 114HP / 6000RPM",
+            "Torque (Nm/RPM)": "147.5 / 2800 - 3600",
+            "Transmisión": "5MT + Reversa",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "50",
+            "Velocidad máxima (KPH)": "170"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson Independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Discos delanteros y traseros"
+          },
+          "EXTERIOR": {
+            "Logo delantero / posterior": "NO",
+            "Parrilla delantera": "NO",
+            "Diseño de aros": "NO",
+            "Aros de aluminio": "16”",
+            "Faros delanteros": "Halógenos",
+            "Faros posteriores": "NO",
+            "Faros regulables en altura": "NO",
+            "Espejos laterales con regulación electrónica": "NO",
+            "Espejos laterales con luces led direccionales": "NO",
+            "Espejos laterales abatibles manualmente": "NO",
+            "Spoiler trasero con tercera luz de freno": "NO",
+            "Neblineros Posteriores": "NO",
+            "Maletera con botón de apertura": "NO",
+            "Plumillas posteriores": "NO",
+            "Desempañador trasero": "NO"
+          },
+          "INTERIOR": {
+            "PEPS (Encendido con boton)": "NO",
+            "Aire acondicionado": "NO",
+            "Toma de 12 voltios en consola central": "NO",
+            "Entrada USB/AUX": "NO",
+            "Apoyabrazos delantero central forrado en ecocuero con un compartimiento": "NO",
+            "Tapasoles con espejo - piloto y copiloto": "NO",
+            "Luz de Lectura": "NO",
+            "Lunas eléctricas en 4 puertas": "NO",
+            "Lunas eléctricas one touch down - piloto": "NO",
+            "Cierre centralizado": "NO",
+            "Volante regulable en altura": "NO",
+            "Volante multifunción (Control de audio en el volante, llamadas, radio, panel de instrumentos)": "NO",
+            "Posavasos integrados en 4 puertas": "NO",
+            "Posavasos en consola central": "NO",
+            "01 Guantera": "NO",
+            "Parlantes": "NO",
+            "Asientos": "Tela",
+            "Asiento conductor regulable en altura, reclinable y dezlizable": "NO",
+            "Asiento del copiloto reclinable y deslizable": "NO",
+            "Asientos posteriores reclinables": "NO",
+            "Apoyacabezas regulables": "NO",
+            "Revisteros": "NO",
+            "Llave con control remoto": "NO",
+            "Tablero de instrumentos (Pantalla LSD 3.5\" con indicadores de combustible, automnomía, temperatura, TPMS)": "NO",
+            "Equipo multimedia de 7\" touchscreen (Radio AM/FM, MP5, AUX, USB, Bluetooth, sistema mirror link mediante conectividad USB)": "AM / FM / bluetooth",
+            "Android Auto & Apple CarPlay": "NO",
+            "Estilo de manejo (Estándar, Secuencial y Sport)": "NO"
+          },
+          "SEGURIDAD": {
+            "Airbags Piloto y Copiloto": "NO",
+            "Control de estabilidad ESC": "NO",
+            "Frenos ABS": "NO",
+            "Frenos EBD": "NO",
+            "ISOFIX": "NO",
+            "TPMS": "NO",
+            "Inmovilizador de motor antirobo": "NO",
+            "Cinturones de seguridad de 3 puntos (todos los ocupantes)": "NO",
+            "Seguro de bloqueo de puertas traseras para niños": "NO",
+            "Cámara de retroceso": "NO",
+            "Control Crucero": "NO",
+            "Autohold": "NO",
+            "Control de arranque en pendiente HSC": "NO",
+            "Control de Descenso de Pendientes HDC": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 MT Full (M2)",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4385 / 1850 / 1645",
+            "Distancia entre ejes (mm)": "2655",
+            "Radio mínimo de giro (m)": "5.65",
+            "Distancia mínima al suelo (mm)": "215",
+            "Trocha delantera / posterior": "1580 / 1582",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "205 / 65R16",
+            "Máxima capacidad de maletera (L)": "318"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15A",
+            "Cilindrada (cc.)": "1498",
+            "Número de cilindros": "4",
+            "Válvulas": "16, DOHC DVVT",
+            "Tracción": "Delantera",
+            "Tipo de alimentación": "Inyección Electrónica",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "85KW / 114HP / 6000RPM",
+            "Torque (Nm/RPM)": "147.5 / 2800 - 3600",
+            "Transmisión": "5MT + Reversa",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "50",
+            "Velocidad máxima (KPH)": "170"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson Independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Discos delanteros y traseros"
+          },
+          "EXTERIOR": {
+            "Logo delantero / posterior": "NO",
+            "Parrilla delantera": "NO",
+            "Diseño de aros": "NO",
+            "Aros de aluminio": "16”",
+            "Faros delanteros": "Halógenos",
+            "Faros posteriores": "NO",
+            "Faros regulables en altura": "NO",
+            "Espejos laterales con regulación electrónica": "NO",
+            "Espejos laterales con luces led direccionales": "NO",
+            "Espejos laterales abatibles manualmente": "NO",
+            "Spoiler trasero con tercera luz de freno": "NO",
+            "Neblineros Posteriores": "NO",
+            "Maletera con botón de apertura": "NO",
+            "Plumillas posteriores": "NO",
+            "Desempañador trasero": "NO"
+          },
+          "INTERIOR": {
+            "PEPS (Encendido con boton)": "NO",
+            "Aire acondicionado": "NO",
+            "Toma de 12 voltios en consola central": "NO",
+            "Entrada USB/AUX": "NO",
+            "Apoyabrazos delantero central forrado en ecocuero con un compartimiento": "NO",
+            "Tapasoles con espejo - piloto y copiloto": "NO",
+            "Luz de Lectura": "NO",
+            "Lunas eléctricas en 4 puertas": "NO",
+            "Lunas eléctricas one touch down - piloto": "NO",
+            "Cierre centralizado": "NO",
+            "Volante regulable en altura": "NO",
+            "Volante multifunción (Control de audio en el volante, llamadas, radio, panel de instrumentos)": "NO",
+            "Posavasos integrados en 4 puertas": "NO",
+            "Posavasos en consola central": "NO",
+            "01 Guantera": "NO",
+            "Parlantes": "NO",
+            "Asientos": "Tela",
+            "Asiento conductor regulable en altura, reclinable y dezlizable": "NO",
+            "Asiento del copiloto reclinable y deslizable": "NO",
+            "Asientos posteriores reclinables": "NO",
+            "Apoyacabezas regulables": "NO",
+            "Revisteros": "NO",
+            "Llave con control remoto": "NO",
+            "Tablero de instrumentos (Pantalla LSD 3.5\" con indicadores de combustible, automnomía, temperatura, TPMS)": "NO",
+            "Equipo multimedia de 7\" touchscreen (Radio AM/FM, MP5, AUX, USB, Bluetooth, sistema mirror link mediante conectividad USB)": "AM / FM / bluetooth",
+            "Android Auto & Apple CarPlay": "NO",
+            "Estilo de manejo (Estándar, Secuencial y Sport)": "NO"
+          },
+          "SEGURIDAD": {
+            "Airbags Piloto y Copiloto": "NO",
+            "Control de estabilidad ESC": "NO",
+            "Frenos ABS": "NO",
+            "Frenos EBD": "NO",
+            "ISOFIX": "NO",
+            "TPMS": "NO",
+            "Inmovilizador de motor antirobo": "NO",
+            "Cinturones de seguridad de 3 puntos (todos los ocupantes)": "NO",
+            "Seguro de bloqueo de puertas traseras para niños": "NO",
+            "Cámara de retroceso": "NO",
+            "Control Crucero": "NO",
+            "Autohold": "NO",
+            "Control de arranque en pendiente HSC": "NO",
+            "Control de Descenso de Pendientes HDC": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 CVT Full (M3)",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4385 / 1850 / 1645",
+            "Distancia entre ejes (mm)": "2655",
+            "Radio mínimo de giro (m)": "5.65",
+            "Distancia mínima al suelo (mm)": "215",
+            "Trocha delantera / posterior": "1580 / 1582",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "215/60R17",
+            "Máxima capacidad de maletera (L)": "318"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15A",
+            "Cilindrada (cc.)": "1498",
+            "Número de cilindros": "4",
+            "Válvulas": "16, DOHC DVVT",
+            "Tracción": "Delantera",
+            "Tipo de alimentación": "Inyección Electrónica",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "85KW / 114HP / 6000RPM",
+            "Torque (Nm/RPM)": "147.5 / 2800 - 3600",
+            "Transmisión": "6CVT + Reversa",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "50",
+            "Velocidad máxima (KPH)": "145"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspending delantera": "McPherson Independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Discos delanteros y traseros"
+          },
+          "EXTERIOR": {
+            "Logo delantero / posterior": "NO",
+            "Parrilla delantera": "NO",
+            "Diseño de aros": "Color negro deportivo",
+            "Aros de aluminio": "17”",
+            "Faros delanteros": "LED",
+            "Faros posteriores": "LED",
+            "Faros regulables en altura": "SI",
+            "Espejos laterales con regulación electrónica": "SI",
+            "Espejos laterales con luces led direccionales": "SI",
+            "Espejos laterales abatibles manualmente": "SI",
+            "Spoiler trasero con tercera luz de freno": "SI",
+            "Neblineros Posteriores": "SI",
+            "Maletera con botón de apertura": "SI",
+            "Plumillas posteriores": "SI",
+            "Desempañador trasero": "SI"
+          },
+          "INTERIOR": {
+            "PEPS (Encendido con boton)": "NO",
+            "Aire acondicionado": "Manual",
+            "Toma de 12 voltios en consola central": "SI",
+            "Entrada USB/AUX": "SI",
+            "Apoyabrazos delantero central forrado en ecocuero con un compartimiento": "SI",
+            "Tapasoles con espejo - piloto y copiloto": "SI",
+            "Luz de Lectura": "SI",
+            "Lunas eléctricas en 4 puertas": "SI",
+            "Lunas eléctricas one touch down - piloto": "SI",
+            "Cierre centralizado": "SI",
+            "Volante regulable en altura": "SI",
+            "Volante multifunción (Control de audio en el volante, llamadas, radio, panel de instrumentos)": "NO",
+            "Posavasos integrados en 4 puertas": "SI",
+            "Posavasos en consola central": "SI",
+            "01 Guantera": "SI",
+            "Parlantes": "SI",
+            "Asientos": "Ecocuero",
+            "Asiento conductor regulable en altura, reclinable y dezlizable": "SI",
+            "Asiento del copiloto reclinable y deslizable": "SI",
+            "Asientos posteriores reclinables": "SI",
+            "Apoyacabezas regulables": "SI",
+            "Revisteros": "SI",
+            "Llave con control remoto": "SI",
+            "Tablero de instrumentos (Pantalla LSD 3.5\" con indicadores de combustible, automnomía, temperatura, TPMS)": "SI",
+            "Equipo multimedia de 7\" touchscreen (Radio AM/FM, MP5, AUX, USB, Bluetooth, sistema mirror link mediante conectividad USB)": "SI",
+            "Android Auto & Apple CarPlay": "NO",
+            "Estilo de manejo (Estándar, Secuencial y Sport)": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags Piloto y Copiloto": "SI",
+            "Control de estabilidad ESC": "NO",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "ISOFIX": "SI",
+            "TPMS": "SI",
+            "Inmovilizador de motor antirobo": "SI",
+            "Cinturones de seguridad de 3 puntos (todos los ocupantes)": "SI",
+            "Seguro de bloqueo de puertas traseras para niños": "SI",
+            "Cámara de retroceso": "SI",
+            "Control Crucero": "NO",
+            "Autohold": "NO",
+            "Control de arranque en pendiente HSC": "NO",
+            "Control de Descenso de Pendientes HDC": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 MT Turbo (M8)",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4385 / 1850 / 1645",
+            "Distancia entre ejes (mm)": "2655",
+            "Radio mínimo de giro (m)": "5.65",
+            "Distancia mínima al suelo (mm)": "215",
+            "Trocha delantera / posterior": "1580 / 1582",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "215/60R17",
+            "Máxima capacidad de maletera (L)": "318"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15TA",
+            "Cilindrada (cc.)": "1.5 TURBO",
+            "Número de cilindros": "4",
+            "Válvulas": "16, DOHC DVVT",
+            "Tracción": "Delantera",
+            "Tipo de alimentación": "Inyección Electrónica",
+            "Norma de emisión": "Euro 6",
+            "Potencia (KW/HP/RPM)": "110KW / 148HP / 6000RPM",
+            "Torque (Nm/RPM)": "220 / 1800 - 4000",
+            "Transmisión": "6MT + Reversa",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "50",
+            "Velocidad máxima (KPH)": "180"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson Independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Discos delanteros y traseros"
+          },
+          "EXTERIOR": {
+            "Logo delantero / posterior": "DFSK",
+            "Parrilla delantera": "Diseño deportivo",
+            "Diseño de aros": "Color negro deportivo",
+            "Aros de aluminio": "17”",
+            "Faros delanteros": "LED",
+            "Faros posteriores": "LED",
+            "Faros regulables en altura": "SI",
+            "Espejos laterales con regulación electrónica": "SI",
+            "Espejos laterales con luces led direccionales": "SI",
+            "Espejos laterales abatibles manualmente": "SI",
+            "Spoiler trasero con tercera luz de freno": "SI",
+            "Neblineros Posteriores": "SI",
+            "Maletera con botón de apertura": "SI",
+            "Plumillas posteriores": "SI",
+            "Desempañador trasero": "SI"
+          },
+          "INTERIOR": {
+            "PEPS (Encendido con boton)": "NO",
+            "Aire acondicionado": "Manual",
+            "Toma de 12 voltios en consola central": "SI",
+            "Entrada USB/AUX": "SI",
+            "Apoyabrazos delantero central forrado en ecocuero con un compartimiento": "SI",
+            "Tapasoles con espejo - piloto y copiloto": "SI",
+            "Luz de Lectura": "SI",
+            "Lunas eléctricas en 4 puertas": "SI",
+            "Lunas eléctricas one touch down - piloto": "SI",
+            "Cierre centralizado": "SI",
+            "Volante regulable en altura": "SI",
+            "Volante multifunción (Control de audio en el volante, llamadas, radio, panel de instrumentos)": "SI",
+            "Posavasos integrados en 4 puertas": "SI",
+            "Posavasos en consola central": "SI",
+            "01 Guantera": "SI",
+            "Parlantes": "SI",
+            "Asientos": "Ecocuero",
+            "Asiento conductor regulable en altura, reclinable y dezlizable": "SI",
+            "Asiento del copiloto reclinable y deslizable": "SI",
+            "Asientos posteriores reclinables": "SI",
+            "Apoyacabezas regulables": "SI",
+            "Revisteros": "SI",
+            "Llave con control remoto": "SI",
+            "Tablero de instrumentos (Pantalla LSD 3.5\" con indicadores de combustible, automnomía, temperatura, TPMS)": "SI",
+            "Equipo multimedia de 7\" touchscreen (Radio AM/FM, MP5, AUX, USB, Bluetooth, sistema mirror link mediante conectividad USB)": "SI",
+            "Android Auto & Apple CarPlay": "SI",
+            "Estilo de manejo (Estándar, Secuencial y Sport)": "NO"
+          },
+          "SEGURIDAD": {
+            "Airbags Piloto y Copiloto": "SI",
+            "Control de estabilidad ESC": "NO",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "ISOFIX": "SI",
+            "TPMS": "SI",
+            "Inmovilizador de motor antirobo": "SI",
+            "Cinturones de seguridad de 3 puntos (todos los ocupantes)": "SI",
+            "Seguro de bloqueo de puertas traseras para niños": "SI",
+            "Cámara de retroceso": "SI",
+            "Control Crucero": "NO",
+            "Autohold": "NO",
+            "Control de arranque en pendiente HSC": "NO",
+            "Control de Descenso de Pendientes HDC": "NO"
+          }
+        }
+      },
+      {
+        "nombre": "1.5 CVT Turbo (M8)",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4385 / 1850 / 1645",
+            "Distancia entre ejes (mm)": "2655",
+            "Radio mínimo de giro (m)": "5.65",
+            "Distancia mínima al suelo (mm)": "215",
+            "Trocha delantera / posterior": "1580 / 1582",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "215/60R17",
+            "Máxima capacidad de maletera (L)": "318"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15TA",
+            "Cilindrada (cc.)": "1.5 TURBO",
+            "Número de cilindros": "4",
+            "Válvulas": "16, DOHC DVVT",
+            "Tracción": "Delantera",
+            "Tipo de alimentación": "Inyección Electrónica",
+            "Norma de emisión": "Euro 6",
+            "Potencia (KW/HP/RPM)": "110KW / 148HP / 6000RPM",
+            "Torque (Nm/RPM)": "220 / 1800 - 4000",
+            "Transmisión": "6CVT + Reversa",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "50",
+            "Velocidad máxima (KPH)": "180"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson Independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Discos delanteros y traseros"
+          },
+          "EXTERIOR": {
+            "Logo delantero / posterior": "DFSK",
+            "Parrilla delantera": "Diseño deportivo",
+            "Diseño de aros": "Color negro deportivo",
+            "Aros de aluminio": "17”",
+            "Faros delanteros": "LED",
+            "Faros posteriores": "LED",
+            "Faros regulables en altura": "SI",
+            "Espejos laterales con regulación electrónica": "SI",
+            "Espejos laterales con luces led direccionales": "SI",
+            "Espejos laterales abatibles manualmente": "SI",
+            "Spoiler trasero con tercera luz de freno": "SI",
+            "Neblineros Posteriores": "SI",
+            "Maletera con botón de apertura": "SI",
+            "Plumillas posteriores": "SI",
+            "Desempañador trasero": "SI"
+          },
+          "INTERIOR": {
+            "PEPS (Encendido con boton)": "SI",
+            "Aire acondicionado": "Manual",
+            "Toma de 12 voltios en consola central": "SI",
+            "Entrada USB/AUX": "SI",
+            "Apoyabrazos delantero central forrado en ecocuero con un compartimiento": "SI",
+            "Tapasoles con espejo - piloto y copiloto": "SI",
+            "Luz de Lectura": "SI",
+            "Lunas eléctricas en 4 puertas": "SI",
+            "Lunas eléctricas one touch down - piloto": "SI",
+            "Cierre centralizado": "SI",
+            "Volante regulable en altura": "SI",
+            "Volante multifunción (Control de audio en el volante, llamadas, radio, panel de instrumentos)": "SI",
+            "Posavasos integrados en 4 puertas": "SI",
+            "Posavasos en consola central": "SI",
+            "01 Guantera": "SI",
+            "Parlantes": "SI",
+            "Asientos": "Ecocuero",
+            "Asiento conductor regulable en altura, reclinable y dezlizable": "SI",
+            "Asiento del copiloto reclinable y deslizable": "SI",
+            "Asientos posteriores reclinables": "SI",
+            "Apoyacabezas regulables": "SI",
+            "Revisteros": "SI",
+            "Llave con control remoto": "SI",
+            "Tablero de instrumentos (Pantalla LSD 3.5\" con indicadores de combustible, automnomía, temperatura, TPMS)": "SI",
+            "Equipo multimedia de 7\" touchscreen (Radio AM/FM, MP5, AUX, USB, Bluetooth, sistema mirror link mediante conectividad USB)": "SI",
+            "Android Auto & Apple CarPlay": "SI",
+            "Estilo de manejo (Estándar, Secuencial y Sport)": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags Piloto y Copiloto": "SI",
+            "Control de estabilidad ESC": "SI",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "ISOFIX": "SI",
+            "TPMS": "SI",
+            "Inmovilizador de motor antirobo": "SI",
+            "Cinturones de seguridad de 3 puntos (todos los ocupantes)": "SI",
+            "Seguro de bloqueo de puertas traseras para niños": "SI",
+            "Cámara de retroceso": "SI",
+            "Control Crucero": "SI",
+            "Autohold": "SI",
+            "Control de arranque en pendiente HSC": "SI",
+            "Control de Descenso de Pendientes HDC": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "500_glory_ft___actualizada.pdf"
+  },
+  {
+    "marca": "DFSK",
+    "modelo": "Glory 600",
+    "versiones": [
+      {
+        "nombre": "6AT M3 FULL",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo (mm)": "4720",
+            "Ancho (mm)": "1865",
+            "Altura (mm)": "1710",
+            "Distancia entre ejes (mm)": "2785",
+            "Despeje del suelo (mm)": "200",
+            "Neumáticos": "235/50 R19",
+            "Peso bruto (kg)": "2165",
+            "Peso neto (kg)": "1590",
+            "Carga útil (kg)": "575",
+            "N° de asientos": "7"
+          },
+          "MOTOR": {
+            "Motor": "HD15M1A / TURBO",
+            "Combustible": "GASOLINA",
+            "Cilindrada (L)": "1499",
+            "Transmisión": "6AT",
+            "Potencia máx.. (HP / RPM* CONSULTAR*)": "181 / 5500",
+            "Torque máx. (NM / RPM* CONSULTAR*)": "300 / 1600-4000",
+            "Sistema de inyección electrónica": "UMC MG1US"
+          },
+          "MECÁNICA": {
+            "Suspensión delantera": "McPherson",
+            "Suspensión posterior": "Multi-link",
+            "Dirección": "Eléctrica EPS",
+            "Freno delantero/trasero": "Disco ventilado / Disco solido"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Selección modo de manejo": "Deportivo / Económico / Normal",
+            "Color interior": "Bordeaux Red / Nissan Black",
+            "Material de asientos": "Microfibra de cuero",
+            "Ajuste eléctrico de asiento piloto": "SI (6 formas)",
+            "Tapete de piso": "Fieltro negro",
+            "Llaves inteligentes (Smart keys)": "2",
+            "Material de timón": "Cuero",
+            "Timón de conducción multifuncional": "SI",
+            "Timon ajustable en 4 direcciones": "Arriba / Abajo / Al frente / Atrás",
+            "Freno de estacionamiento eléctrico (EPB)": "SI",
+            "Panel instrumentos digital": "7\"",
+            "Pantalla de entretenimiento": "12.3\"",
+            "Equipo multimedia android - Car play": "SI",
+            "Bluetooth": "SI",
+            "Aire acondicionado automático": "SI",
+            "Altavoces / Subwoofer": "8",
+            "Sistema inteligente de purificador de aire": "SI",
+            "Cargadores usb": "2",
+            "12v punto de carga": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Faros delanteros (LED)": "SI",
+            "Luces diurnas (LED) autómaticas": "SI",
+            "Luces de direccionales (LED)": "SI",
+            "Faros traseros (LED)": "SI",
+            "Neblineros traseros (Halógenos)": "SI",
+            "Lampara de atmósfera": "7 Colores",
+            "Sunroof": "Panorámico abrible (2 cuerpos)",
+            "Rieles de techo": "SI",
+            "Spoiler": "SI",
+            "Antena de radio (Shark style)": "SI",
+            "Limpiaparabrisa delantero automático": "SI",
+            "Limpiaparabrisa trasero": "SI",
+            "Desempañador de parabrisas trasero": "SI",
+            "Vidrios eléctricos antipinzamiento (One touch)": "SI",
+            "Espejo retrovisor (Plegado y ajuste eléctrico )": "SI",
+            "Espejo retrovisor calefactado": "SI",
+            "Espejo interior manual y anti-deslumbramiento": "SI",
+            "Bocina": "2 Sonidos",
+            "Amplificador de potencia independiente (acústica de sonido)": "SI",
+            "Tanque de combustible": "58L"
+          },
+          "SEGURIDAD": {
+            "Airbags: Frontales / Laterales": "4",
+            "Radar de parqueo frontal y trasero (Sensor de proximidad)": "SI",
+            "Sistema antirrobo electrónico": "SI",
+            "Sistema inmovilizador de motor": "SI",
+            "Cierre central automático": "SI",
+            "Sistema ABS + EBD": "SI",
+            "Control crucero (CC)": "SI",
+            "Control de estabilidad electrónico (ESP/ESC)": "SI",
+            "Asistente electrónico de frenado (EBA/BAS/BA)": "SI",
+            "Sistema de control de tracción ( ASR/TCS/TEC)": "SI",
+            "Control de asistencia de arranque en pendiente (HAC)": "SI",
+            "Autohold": "SI",
+            "Control de descenso en pendiente (HDC)": "SI",
+            "Sistema de parqeo panorámico 360°": "SI",
+            "Grabación de funcionamiento de vehículo": "SI",
+            "Sistema de grabación de eventos (EDR)": "SI",
+            "Alarma de frenado de emergencia (Indicación visual de destello doble)": "SI",
+            "PEPS (Entrada pasiva y encendido pasivo)": "Passive Start (PS)",
+            "TPMS: Sistema de monitoreo de presión de neumáticos": "SI",
+            "Multiples modos de asistencia (el grado de fuerza necesario para la dirección)": "Deportivo / Confort / Normal",
+            "BSD: Detección de puntos ciegos": "SI",
+            "LCA: Asistencia de cambio de carril": "SI",
+            "RCW: Advertencia de tráfico cruzado posterior": "SI",
+            "LCTA: Centrado de carril y asistencias en atascos de tráfico": "SI",
+            "DOW: Advertencia de puerta abierta": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "ft_glory600_web (1).pdf"
+  },
+  {
+    "marca": "DFSK",
+    "modelo": "GLORY 560",
+    "versiones": [
+      {
+        "nombre": "1.8L",
+        "categorias": {
+          "MODELO": {
+            "Versión": "1.8L",
+            "Carrocería": "SUV"
+          },
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4515 / 1815 / 1735",
+            "Distancia entre ejes (mm)": "2690",
+            "Radio mínimo de giro (m)": "5.60",
+            "Trocha delantera / posterior": "1540 / 1530",
+            "Número de asientos": "7",
+            "Número de puertas": "5",
+            "Neumáticos": "215 / 60 R17"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG18",
+            "Cilindrada (cc)": "1798",
+            "Número de cilindros": "4 cilindros",
+            "Tipo de alimentación": "Inyección electrónica",
+            "Norma de emisión": "Euro 4",
+            "Potencia (kW/HP/RPM)": "102 KW (138 HP) / 6000 RPM",
+            "Torque (NM/RPM)": "187 NM / 3600-4400 RPM",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible (L)": "58",
+            "Velocidad máxima": "170 km/h"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Asistida Eléctrica",
+            "Suspensión delantera": "McPherson independiente",
+            "Suspensión posterior": "Muelle espiral de cinco barras con eje auxiliar",
+            "Sistema de frenos": "Sistema de frenado hidráulico de doble circuito"
+          },
+          "EXTERIOR": {
+            "Aros de aleación": "17”",
+            "Faros": "Ojo de Ángel",
+            "Espejos laterales": "Eléctricos",
+            "Llave con control": "SI",
+            "Spoiler trasero": "SI",
+            "Rieles de techo": "SI",
+            "Sensor de retroceso": "SI",
+            "Espejos retrovisores con luces led direccionales": "SI",
+            "Cámara de retroceso": "SI"
+          },
+          "INTERIOR": {
+            "Volante": "Comando de audio, llamada y menú",
+            "Panel de control electrónico": "Temperatura, autonomía, consumo combustible",
+            "Lunas Eléctricas": "Delanteras y posteriores",
+            "Aire Acondicionado independiente": "Delantero y posterior",
+            "Neblineros": "Delanteros y posteriores",
+            "Equipo multimedia touch screen": "Bluetooth, USB, Radio, Mp5, cámara de retroceso con sensor",
+            "Luz de Salón": "Delantero y posterior",
+            "Asientos": "Semi-butacas de ecocuero",
+            "Parlantes + Tweeters": "SI",
+            "Posavasos": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbag": "Piloto + copiloto",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "Control Crucero": "SI",
+            "Child lock": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "ft_glory_560_actualizada__web.pdf"
+  },
+  {
+    "marca": "DFSK",
+    "modelo": "GLORY 580 PLUS",
+    "versiones": [
+      {
+        "nombre": "1.8L MT PLUS",
+        "categorias": {
+          "VERSIONES": {
+            "Carrocería": "SUV",
+            "Largo / Ancho / Alto (mm)": "4680 / 1845 / 1715",
+            "Distancia entre ejes (mm)": "2780",
+            "Radio mínimo de giro (m)": "5.75",
+            "Trocha delantera / posterior": "1570 / 1572",
+            "Número de asientos": "7",
+            "Número de puertas": "5",
+            "Neumáticos": "225 / 55 R18"
+          },
+          "MOTOR": {
+            "Modelo": "SFG18",
+            "Cilindrada (cc)": "1794",
+            "Número de cilindros": "4 cilindros",
+            "Tipo de alimentación": "Inyección electrónica",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "97KW/131HP/6000RPM",
+            "Torque (Nm/RPM)": "176 Nm/3600 - 4400 RPM",
+            "Transmisión": "5 MT",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible": "58L",
+            "Velocidad máxima (KPH)": "160"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Sistema de frenado hidráulico de doble circuito"
+          },
+          "EXTERIOR": {
+            "Aros de aleación": "18\"",
+            "Faros": "Ojos de Ángel, Leds interactivos",
+            "Espejos laterales": "Eléctricos",
+            "Sunroof": "SI",
+            "Llave con control": "SI",
+            "Spoiler trasero": "SI",
+            "Rieles de techo": "SI",
+            "Sensor de retroceso": "SI",
+            "Espejos retrovisores con luces led direccionales": "SI",
+            "Cámara de retroceso": "SI",
+            "Nuevo Logo": "SI"
+          },
+          "INTERIOR": {
+            "Volante": "Comando de audio, llamada, menú y regulación vertical",
+            "Panel de control electrónico": "Dashboard digital LCD",
+            "Lunas Eléctricas": "Delanteras y posteriores",
+            "Aire Acondicionado": "Delantero y posterior",
+            "Neblineros": "Delanteros y Posteriores",
+            "Tamaño Pantalla": "Flotante 9\"",
+            "Equipo multimedia": "Táctil Android, Car Play, Bluetooth, USB, radio, mp5",
+            "Interconectividad Móvil": "MiuDrive Screen",
+            "Luz de Salón": "Delantero y Posterior",
+            "Asientos": "Semi-butacas de ecocuero",
+            "Parlantes": "6",
+            "Posavasos": "6",
+            "Máxima capacidad de maletera": "375-2215",
+            "Botón Start/Stop": "SI",
+            "Cámara frontal con grabadora": "SI",
+            "Primera fila de asientos con ajuste eléctrico (Piloto y Copiloto)": "SI",
+            "Sistema PEPS (Botón Start/Stop)": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags": "4",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "Control Anti derrape": "SI",
+            "HAC (Hill asistant control)": "SI",
+            "EPB freno de mano Electrónico": "SI",
+            "Imagen de reversa panorámica 360°": "SI",
+            "TPMS": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "1.8L CVT PLUS",
+        "categorias": {
+          "VERSIONES": {
+            "Carrocería": "SUV",
+            "Largo / Ancho / Alto (mm)": "4680 / 1845 / 1715",
+            "Distancia entre ejes (mm)": "2780",
+            "Radio mínimo de giro (m)": "5.75",
+            "Trocha delantera / posterior": "1570 / 1572",
+            "Número de asientos": "7",
+            "Número de puertas": "5",
+            "Neumáticos": "225 / 55 R18"
+          },
+          "MOTOR": {
+            "Modelo": "SFG18",
+            "Cilindrada (cc)": "1794",
+            "Número de cilindros": "4 cilindros",
+            "Tipo de alimentación": "Inyección electrónica",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "97KW/131HP/6000RPM",
+            "Torque (Nm/RPM)": "176 Nm/3600 - 4400 RPM",
+            "Transmisión": "CVT + Secuencial",
+            "Combustible": "Gasolina",
+            "Capacidad del tanque de combustible": "58L",
+            "Velocidad máxima (KPH)": "160"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson independiente",
+            "Suspensión posterior": "Barra de torsión",
+            "Sistema de frenos": "Sistema de frenado hidráulico de doble circuito"
+          },
+          "EXTERIOR": {
+            "Aros de aleación": "18\"",
+            "Faros": "Ojos de Ángel, Leds interactivos",
+            "Espejos laterales": "Eléctricos",
+            "Sunroof": "SI",
+            "Llave con control": "SI",
+            "Spoiler trasero": "SI",
+            "Rieles de techo": "SI",
+            "Sensor de retroceso": "SI",
+            "Espejos retrovisores con luces led direccionales": "SI",
+            "Cámara de retroceso": "SI",
+            "Nuevo Logo": "SI"
+          },
+          "INTERIOR": {
+            "Volante": "Comando de audio, llamada, menú y regulación vertical",
+            "Panel de control electrónico": "Dashboard digital LCD",
+            "Lunas Eléctricas": "Delanteras y posteriores",
+            "Aire Acondicionado": "Delantero y posterior",
+            "Neblineros": "Delanteros y Posteriores",
+            "Tamaño Pantalla": "Flotante 9\"",
+            "Equipo multimedia": "Táctil Android, Car Play, Bluetooth, USB, radio, mp5",
+            "Interconectividad Móvil": "MiuDrive Screen",
+            "Luz de Salón": "Delantero y Posterior",
+            "Asientos": "Semi-butacas de ecocuero",
+            "Parlantes": "6",
+            "Posavasos": "6",
+            "Máxima capacidad de maletera": "375-2215",
+            "Botón Start/Stop": "SI",
+            "Cámara frontal con grabadora": "SI",
+            "Primera fila de asientos con ajuste eléctrico (Piloto y Copiloto)": "SI",
+            "Sistema PEPS (Botón Start/Stop)": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags": "4",
+            "Frenos ABS": "SI",
+            "Frenos EBD": "SI",
+            "Control Anti derrape": "SI",
+            "HAC (Hill asistant control)": "SI",
+            "EPB freno de mano Electrónico": "SI",
+            "Imagen de reversa panorámica 360°": "SI",
+            "TPMS": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "ft_glory_580_plus_digital__1_.pdf"
+  },
+  {
+    "marca": "DFSK",
+    "modelo": "IX5 SPORT SUV",
+    "versiones": [
+      {
+        "nombre": "M1",
+        "categorias": {
+          "VERSIONES": {
+            "Versión": "CVT"
+          },
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4685/1865/1645",
+            "Distancia entre ejes (mm)": "2790",
+            "Radio mínimo de giro (m)": "5.2m",
+            "Trocha delantera / posterior": "1580 / 1570",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "235/50 R18",
+            "Peso neto registrado en aduanas": "1570",
+            "Carga útil": "525",
+            "Peso bruto": "2095"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "SFG15T",
+            "Cilindrada (cc.)": "1498ml",
+            "Número de cilindros": "4",
+            "Tipo de alimentación": "Inyección secuencial multipunto, control eléctrico",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "110KW/148HP/5600RPM",
+            "Torque (Nm/RPM)": "220Nm/2000-4000RPM",
+            "Combustible": "Gasolina",
+            "Transmisión": "CVT + Secuencial",
+            "Capacidad de tanque": "58L",
+            "Velocidad máxima": "160Km/hr"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson independiente",
+            "Suspensión posterior": "Multibrazo independiente",
+            "Sistema de frenos": "Sistema de frenado hidráulico de doble circuito"
+          },
+          "EXTERIOR": {
+            "Aros de aleación": "18”",
+            "Faros": "Halógenos",
+            "Espejos eléctricos laterales": "No abatibles",
+            "Sunroof": "Eléctrico de 2 piezas",
+            "Llave con control": "Control central remoto",
+            "Spoiler trasero": "LED",
+            "Sensor de retroceso": "SI",
+            "Espejos retrovisores con luces led direccionales": "SI",
+            "Cámara de retroceso": "SI",
+            "Radar de estacionamiento": "Trasero"
+          },
+          "INTERIOR": {
+            "Volante": "Multifuncional",
+            "Tablero de instrumentos": "Mecánico + 3.5 TFT",
+            "Panel de control electrónico": "Temperatura, autonomía, consumo combustible, TPMS",
+            "Lunas Eléctricas": "4",
+            "Aire acondicionado": "Automático + climatizador HVAC",
+            "Neblineros": "Delanteros y posterior",
+            "Equipo multimedia": "10.25”-inch HD Touch Screen ( Audio/video radio,FM/AM, puerto USB/AUX)",
+            "Luz de Salón": "Luz de puertas, luz de lectura, interruptor de techo solar",
+            "Estilo de acabado interior": "Negro",
+            "Asientos": "Ecocuero",
+            "Parlantes": "6",
+            "ISOFIX": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags": "Conductor + Copiloto",
+            "Cierre centralizado": "SI",
+            "Sistema PEPS": "SI",
+            "Motor inmovilizador electrónico antirrobo EAS": "SI",
+            "ABS+EBD": "SI",
+            "ASR/TCS/TRC/ATC/Asistente de control de tracción": "SI",
+            "Freno de mano electrónico": "EPB"
+          }
+        }
+      },
+      {
+        "nombre": "M6",
+        "categorias": {
+          "VERSIONES": {
+            "Versión": "CVT"
+          },
+          "DIMENSIONES": {
+            "Largo / Ancho / Alto (mm)": "4685/1865/1645",
+            "Distancia entre ejes (mm)": "2790",
+            "Radio mínimo de giro (m)": "5.2m",
+            "Trocha delantera / posterior": "1580 / 1570",
+            "Número de asientos": "5",
+            "Número de puertas": "5",
+            "Neumáticos": "245/ 45 R19",
+            "Peso neto registrado en aduanas": "1630",
+            "Carga útil": "525",
+            "Peso bruto": "2155"
+          },
+          "MOTOR / TRANSMISIÓN": {
+            "Modelo": "HD15 1.5 GDI",
+            "Cilindrada (cc.)": "1498ml",
+            "Número de cilindros": "4",
+            "Tipo de alimentación": "Inyección secuencial multipunto, control eléctrico",
+            "Norma de emisión": "Euro 5",
+            "Potencia (KW/HP/RPM)": "130KW/174HP/6000RPM",
+            "Torque (Nm/RPM)": "270Nm/1500~4000RPM",
+            "Combustible": "Gasolina",
+            "Transmisión": "CVT + Secuencial",
+            "Capacidad de tanque": "58L",
+            "Velocidad máxima": "170 km/hr"
+          },
+          "DIRECCIÓN / SUSPENSIÓN / FRENOS": {
+            "Dirección": "Eléctrica Asistida",
+            "Suspensión delantera": "McPherson independiente",
+            "Suspensión posterior": "Multibrazo independiente",
+            "Sistema de frenos": "Sistema de frenado hidráulico de doble circuito"
+          },
+          "EXTERIOR": {
+            "Aros de aleación": "19”",
+            "Faros": "LED + faros regulables",
+            "Espejos eléctricos laterales": "Abatibles",
+            "Sunroof": "Eléctrico de 2 piezas",
+            "Llave con control": "Control central remoto",
+            "Spoiler trasero": "LED",
+            "Sensor de retroceso": "SI",
+            "Espejos retrovisores con luces led direccionales": "SI",
+            "Cámara de retroceso": "SI",
+            "Radar de estacionamiento": "Trasero"
+          },
+          "INTERIOR": {
+            "Volante": "Multifuncional",
+            "Tablero de instrumentos": "Digital",
+            "Panel de control electrónico": "Temperatura, autonomía, consumo combustible, TPMS",
+            "Lunas Eléctricas": "4",
+            "Aire acondicionado": "Automático + climatizador HVAC",
+            "Neblineros": "Delanteros y posterior",
+            "Equipo multimedia": "10.25”-inch HD Touch Screen ( Audio/video radio,FM/AM, puerto USB/AUX)",
+            "Luz de Salón": "Luz de puertas, luz de lectura, interruptor de techo solar",
+            "Estilo de acabado interior": "Rojo",
+            "Asientos": "Ecocuero",
+            "Parlantes": "6",
+            "ISOFIX": "SI"
+          },
+          "SEGURIDAD": {
+            "Airbags": "Conductor + Copiloto",
+            "Cierre centralizado": "SI",
+            "Sistema PEPS": "SI",
+            "Motor inmovilizador electrónico antirrobo EAS": "SI",
+            "ABS+EBD": "SI",
+            "ASR/TCS/TRC/ATC/Asistente de control de tracción": "SI",
+            "Freno de mano electrónico": "EPB"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "ft_ix5_actualizada.pdf"
+  },
+  {
+    "marca": "DFSK",
+    "modelo": "PICK UP D1",
+    "versiones": [
+      {
+        "nombre": "4X2 MT",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo (mm)": "5290",
+            "Ancho (mm)": "1850",
+            "Altura (mm)": "1810",
+            "Medida int. Tolva (mm)": "1510X1562X475",
+            "Distancia entre ejes (mm)": "3150",
+            "Despeje del suelo (mm)": "207",
+            "Neumáticos": "255/70R16",
+            "Peso bruto (kg)": "2625",
+            "Peso neto (kg)": "1810"
+          },
+          "MOTOR Y MECÁNICA": {
+            "Modo de manejo": "4X2 MT",
+            "Motor": "ZD25T5",
+            "Cilindrada (l)": "2.5L",
+            "Sistema turbo": "TURBOCHARGED IC",
+            "Combustible": "DIESEL",
+            "Transmisión": "(5 MT + Reversa)",
+            "Potencia máx. (hp/rpm)": "138 HP / 4600 - 5000 RPM",
+            "Torque máx. (nm)": "305 NM / 1800-2600 RPM",
+            "Doble filtro de combustible": "SI",
+            "Suspensión delantera": "Suspensión independiente McPherson con doble bandeja",
+            "Suspensión posterior": "Ballestas y amortiguador de doble efecto",
+            "Dirección": "Asistencia Hidráulica",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Frenos tipo tambor",
+            "Carga útil (kg)": "810 - 1000 Kg"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Equipo multimedia android - car play": "SI",
+            "Bluetooth + voice control + wifi module + OBD display": "SI",
+            "Smart key (encendido con boton & inmovilizador)": "SI",
+            "Keyless entry (apertura sin llave)": "SI",
+            "Altavoces": "4",
+            "Alzalunas eléctricos": "SI",
+            "Aire acondicionado automático (filtro de polen)": "SI",
+            "Asiento de piloto regulable (6-ajustes)": "SI",
+            "Asientos de cuero": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Máscara delantera (negro mate )": "SI",
+            "Revestimiento anticorrosión": "SI",
+            "Aros de aluminio negros": "SI",
+            "Protector de caja de carga (bedliner)": "SI",
+            "Estructura protectora para carga Trasera (gancho exterior)": "SI",
+            "Estribos laterales (pedal)": "SI",
+            "Portaequipaje (roof rack)": "SI",
+            "Luz diurna led": "SI",
+            "Faro delantero ajustable electronicamente en altura": "SI",
+            "Neblineros (del/tras)": "SI",
+            "Direccionales led": "SI",
+            "Barras antivuelco": "SI",
+            "Manijas cromadas": "SI"
+          },
+          "SEGURIDAD": {
+            "Doble airbag frontal (piloto y copiloto)": "SI",
+            "Sistema de frenos (ABS + EBD)": "SI",
+            "ESP (control electrónico de estabilidad)": "SI",
+            "Sistema de monitoreo de presión de neumáticos": "SI",
+            "VDC (control dinámico del vehículo)": "SI",
+            "HBA (asistencia de frenado hidráulico)": "SI",
+            "HHC (asistencia de arranque en pendiente)": "SI",
+            "RMI (reparto de momento de inercia)": "SI",
+            "Cámara de retroceso": "SI",
+            "Sensor de retroceso": "SI",
+            "Reposacabezas en asientos delanteros y traseros": "SI",
+            "Encedido automático de faros delanteros": "SI",
+            "Espejo retrovisor interior antideslumbrante": "SI",
+            "Cinturones de seguridad (tres puntos & ajustables en altura)": "SI",
+            "Protector de motor (resina)": "SI",
+            "Seguro de niños": "SI",
+            "Alarma de seguridad de uso de cinturón de conductor": "SI",
+            "Columna de dirección colapsable": "SI",
+            "Carrocería con deformación programada": "SI",
+            "Inmovilizador antirobo": "SI",
+            "TPMS (sistema de monitoreo de presión de neumáticos)": "SI"
+          }
+        }
+      },
+      {
+        "nombre": "4X4 MT",
+        "categorias": {
+          "DIMENSIONES": {
+            "Largo (mm)": "5290",
+            "Ancho (mm)": "1850",
+            "Altura (mm)": "1810",
+            "Medida int. Tolva (mm)": "1510X1562X475",
+            "Distancia entre ejes (mm)": "3150",
+            "Despeje del suelo (mm)": "207",
+            "Neumáticos": "255/70R16",
+            "Peso bruto (kg)": "2715",
+            "Peso neto (kg)": "1900"
+          },
+          "MOTOR Y MECÁNICA": {
+            "Modo de manejo": "4X4 MT",
+            "Motor": "ZD25T5",
+            "Cilindrada (l)": "2.5L",
+            "Sistema turbo": "TURBOCHARGED IC",
+            "Combustible": "DIESEL",
+            "Transmisión": "(5 MT + Reversa)",
+            "Potencia máx. (hp/rpm)": "138 HP / 4600 - 5000 RPM",
+            "Torque máx. (nm)": "305 NM / 1800-2600 RPM",
+            "Doble filtro de combustible": "SI",
+            "Suspensión delantera": "Suspensión independiente McPherson con doble bandeja",
+            "Suspensión posterior": "Ballestas y amortiguador de doble efecto",
+            "Dirección": "Asistencia Hidráulica",
+            "Frenos delanteros": "Discos ventilados",
+            "Frenos traseros": "Frenos tipo tambor",
+            "Carga útil (kg)": "810 - 1000 Kg"
+          },
+          "EQUIPAMIENTO INTERIOR": {
+            "Equipo multimedia android - car play": "SI",
+            "Bluetooth + voice control + wifi module + OBD display": "SI",
+            "Smart key (encendido con boton & inmovilizador)": "SI",
+            "Keyless entry (apertura sin llave)": "SI",
+            "Altavoces": "4",
+            "Alzalunas eléctricos": "SI",
+            "Aire acondicionado automático (filtro de polen)": "SI",
+            "Asiento de piloto regulable (6-ajustes)": "SI",
+            "Asientos de cuero": "SI"
+          },
+          "EQUIPAMIENTO EXTERIOR": {
+            "Máscara delantera (negro mate )": "SI",
+            "Revestimiento anticorrosión": "SI",
+            "Aros de aluminio negros": "SI",
+            "Protector de caja de carga (bedliner)": "SI",
+            "Estructura protectora para carga Trasera (gancho exterior)": "SI",
+            "Estribos laterales (pedal)": "SI",
+            "Portaequipaje (roof rack)": "SI",
+            "Luz diurna led": "SI",
+            "Faro delantero ajustable electronicamente en altura": "SI",
+            "Neblineros (del/tras)": "SI",
+            "Direccionales led": "SI",
+            "Barras antivuelco": "SI",
+            "Manijas cromadas": "SI"
+          },
+          "SEGURIDAD": {
+            "Doble airbag frontal (piloto y copiloto)": "SI",
+            "Sistema de frenos (ABS + EBD)": "SI",
+            "ESP (control electrónico de estabilidad)": "SI",
+            "Sistema de monitoreo de presión de neumáticos": "SI",
+            "VDC (control dinámico del vehículo)": "SI",
+            "HBA (asistencia de frenado hidráulico)": "SI",
+            "HHC (asistencia de arranque en pendiente)": "SI",
+            "RMI (reparto de momento de inercia)": "SI",
+            "Cámara de retroceso": "SI",
+            "Sensor de retroceso": "SI",
+            "Reposacabezas en asientos delanteros y traseros": "SI",
+            "Encedido automático de faros delanteros": "SI",
+            "Espejo retrovisor interior antideslumbrante": "SI",
+            "Cinturones de seguridad (tres puntos & ajustables en altura)": "SI",
+            "Protector de motor (resina)": "SI",
+            "Seguro de niños": "SI",
+            "Alarma de seguridad de uso de cinturón de conductor": "SI",
+            "Columna de dirección colapsable": "SI",
+            "Carrocería con deformación programada": "SI",
+            "Inmovilizador antirobo": "SI",
+            "TPMS (sistema de monitoreo de presión de neumáticos)": "SI"
+          }
+        }
+      }
+    ],
+    "archivo_fuente": "ft_pick_up_d1__actualizada_.pdf"
+  }
+]

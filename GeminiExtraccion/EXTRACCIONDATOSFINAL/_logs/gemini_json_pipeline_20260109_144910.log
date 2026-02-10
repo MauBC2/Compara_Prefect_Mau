@@ -1,0 +1,124 @@
+2026-01-09 14:49:10,505 | INFO | === INICIO PIPELINE JSON -> GEMINI -> JSON NORMALIZADO ===
+2026-01-09 14:49:10,954 | INFO | [JAC] Procesando modelo: e-30X
+2026-01-09 14:49:10,955 | INFO | JSON enviado | Modelo=e-30X | Chars=3590
+2026-01-09 14:49:10,955 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:49:43,526 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:49:43,528 | INFO | [JAC] OK | e-30X | 32.57s
+2026-01-09 14:49:43,528 | INFO | [JAC] Procesando modelo: e-JS1
+2026-01-09 14:49:43,528 | INFO | JSON enviado | Modelo=e-JS1 | Chars=3028
+2026-01-09 14:49:43,532 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:50:03,734 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:50:03,736 | INFO | [JAC] OK | e-JS1 | 20.20s
+2026-01-09 14:50:03,737 | INFO | [JAC] Procesando modelo: e-JS4
+2026-01-09 14:50:03,737 | INFO | JSON enviado | Modelo=e-JS4 | Chars=3845
+2026-01-09 14:50:03,738 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:50:05,854 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-01-09 14:50:05,856 | ERROR | ClientError("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}")
+2026-01-09 14:50:05,870 | ERROR | Traceback (most recent call last):
+  File "d:\EuroMotors\GeminiPDF\vertexExtraerDatosJSONV4_p1.py", line 411, in llamar_gemini
+    response = client.models.generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 5230, in generate_content
+    response = self._generate_content(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\models.py", line 4012, in _generate_content
+    response = self._api_client.request(
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1388, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1224, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\_api_client.py", line 1201, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 121, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\MSI\miniconda3\envs\gemini_pdf\lib\site-packages\google\genai\errors.py", line 146, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+
+2026-01-09 14:50:05,870 | ERROR | [JAC] Error intento 1/2 | 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-01-09 14:50:45,883 | INFO | JSON enviado | Modelo=e-JS4 | Chars=3845
+2026-01-09 14:50:45,884 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:51:07,899 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:51:07,902 | INFO | [JAC] OK | e-JS4 | 22.02s
+2026-01-09 14:51:07,902 | INFO | [JAC] Procesando modelo: e-T8
+2026-01-09 14:51:07,902 | INFO | JSON enviado | Modelo=e-T8 | Chars=3051
+2026-01-09 14:51:07,902 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:51:31,390 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:51:31,394 | INFO | [JAC] OK | e-T8 | 23.49s
+2026-01-09 14:51:31,395 | INFO | [JAC] Procesando modelo: JS2
+2026-01-09 14:51:31,396 | INFO | JSON enviado | Modelo=JS2 | Chars=5894
+2026-01-09 14:51:31,396 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:52:02,825 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:52:02,826 | INFO | [JAC] OK | JS2 | 31.43s
+2026-01-09 14:52:02,827 | INFO | [JAC] Procesando modelo: JS3
+2026-01-09 14:52:02,827 | INFO | JSON enviado | Modelo=JS3 | Chars=18130
+2026-01-09 14:52:02,828 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:53:08,001 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:53:08,002 | INFO | [JAC] OK | JS3 | 65.17s
+2026-01-09 14:53:08,002 | INFO | [JAC] Procesando modelo: JS4
+2026-01-09 14:53:08,003 | INFO | JSON enviado | Modelo=JS4 | Chars=10518
+2026-01-09 14:53:08,003 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:53:46,710 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:53:46,711 | INFO | [JAC] OK | JS4 | 38.71s
+2026-01-09 14:53:46,711 | INFO | [JAC] Procesando modelo: JS6
+2026-01-09 14:53:46,713 | INFO | JSON enviado | Modelo=JS6 | Chars=14474
+2026-01-09 14:53:46,713 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:54:29,251 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:54:29,253 | INFO | [JAC] OK | JS6 | 42.54s
+2026-01-09 14:54:29,253 | INFO | [JAC] Procesando modelo: JS8 PRO
+2026-01-09 14:54:29,253 | INFO | JSON enviado | Modelo=JS8 PRO | Chars=9119
+2026-01-09 14:54:29,254 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:54:58,877 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:54:58,880 | INFO | [JAC] OK | JS8 PRO | 29.63s
+2026-01-09 14:54:58,881 | INFO | [JAC] Procesando modelo: JS8
+2026-01-09 14:54:58,881 | INFO | JSON enviado | Modelo=JS8 | Chars=12228
+2026-01-09 14:54:58,882 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:56:05,264 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:56:05,268 | INFO | [JAC] OK | JS8 | 66.39s
+2026-01-09 14:56:05,269 | INFO | [JAC] Procesando modelo: REFINE
+2026-01-09 14:56:05,269 | INFO | JSON enviado | Modelo=REFINE | Chars=9880
+2026-01-09 14:56:05,271 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:57:10,943 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:57:10,946 | INFO | [JAC] OK | REFINE | 65.68s
+2026-01-09 14:57:10,948 | INFO | [JAC] Procesando modelo: T8 2.5
+2026-01-09 14:57:10,948 | INFO | JSON enviado | Modelo=T8 2.5 | Chars=2522
+2026-01-09 14:57:10,948 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:57:33,076 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:57:33,078 | INFO | [JAC] OK | T8 2.5 | 22.13s
+2026-01-09 14:57:33,078 | INFO | [JAC] Procesando modelo: T8 PRO AUTOMÁTICA
+2026-01-09 14:57:33,078 | INFO | JSON enviado | Modelo=T8 PRO AUTOMÁTICA | Chars=7441
+2026-01-09 14:57:33,079 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:58:03,545 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:58:03,548 | INFO | [JAC] OK | T8 PRO AUTOMÁTICA | 30.47s
+2026-01-09 14:58:03,548 | INFO | [JAC] Procesando modelo: T8 PRO
+2026-01-09 14:58:03,549 | INFO | JSON enviado | Modelo=T8 PRO | Chars=14538
+2026-01-09 14:58:03,549 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:59:01,588 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:59:01,589 | INFO | [JAC] OK | T8 PRO | 58.04s
+2026-01-09 14:59:01,590 | INFO | [JAC] Procesando modelo: T8
+2026-01-09 14:59:01,590 | INFO | JSON enviado | Modelo=T8 | Chars=4783
+2026-01-09 14:59:01,590 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 14:59:33,557 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 14:59:33,559 | INFO | [JAC] OK | T8 | 31.97s
+2026-01-09 14:59:33,560 | INFO | [JAC] Procesando modelo: T9
+2026-01-09 14:59:33,561 | INFO | JSON enviado | Modelo=T9 | Chars=9546
+2026-01-09 14:59:33,562 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 15:00:09,572 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 15:00:09,574 | INFO | [JAC] OK | T9 | 36.01s
+2026-01-09 15:00:09,574 | INFO | [JAC] Procesando modelo: X200
+2026-01-09 15:00:09,575 | INFO | JSON enviado | Modelo=X200 | Chars=1489
+2026-01-09 15:00:09,575 | INFO | AFC is enabled with max remote calls: 10.
+2026-01-09 15:00:29,276 | INFO | HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/project-3275a620-9965-4a34-918/locations/global/publishers/google/models/gemini-2.5-pro:generateContent "HTTP/1.1 200 OK"
+2026-01-09 15:00:29,277 | INFO | [JAC] OK | X200 | 19.70s
